@@ -1,0 +1,16 @@
+# Changelog
+
+## 2026-12-04 — corrected 7 mm hook
+
+- Preserved the previous miniature-hook catalogue, coupon render, femur comparison and validation table as revision evidence.
+- Reconstructed the hook with a lower-right opening, continuous upper arc and stem at the lower endpoint. Added a 7 mm coupon and branch insertion-path checks.
+- Added engineering documentation and instructions for future agents.
+- Generated all 20 corrected STLs; 12 pass geometry screening and 8 remain REVIEW, documented in the report. The 13-month cranium retains two source components.
+
+## 2026-12-04 — superseded upward-opening miniature revision
+
+- Scaled 20 existing anatomical meshes and created a first 7/8/9 mm miniature hook family. A geometry screen passed 15 ornaments and flagged 5 for review. The previous default 8 mm hook opened upwards; it is superseded.
+
+## 2026-12-04 — initial production
+
+- Produced a first set using the supplied larger hook. The previous 80 mm femur is preserved privately for comparison.

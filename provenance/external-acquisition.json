@@ -1,0 +1,36 @@
+{
+  "sphenoid": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "input/originals/19_sphenoid.stl",
+    "source_page": "https://commons.wikimedia.org/wiki/File:BodyParts3D_FJ6485_Sphenoid_bone.stl",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/BodyParts3D_FJ6485_Sphenoid_bone.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "bytes": 401784,
+    "sha1": "67528161b2b6b5f3c6ed8c0454a2f57e3c1c8061",
+    "reported_size": 401784,
+    "mime": null,
+    "content_type": "application/sla",
+    "artist_html": "Database Center for Life Science (DBCLS)<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://dbcls.rois.ac.jp/en/\">[1]</a>.",
+    "license": "CC BY-SA 2.1 jp",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+    "attribution_html": null,
+    "credit_html": "BodyParts3D <a rel=\"nofollow\" class=\"external free\" href=\"http://lifesciencedb.jp/bp3d/\">http://lifesciencedb.jp/bp3d/</a>",
+    "description_html": "<a href=\"https://en.wikipedia.org/wiki/en:Sphenoid_bone\" class=\"extiw\" title=\"w:en:Sphenoid bone\">Sphenoid bone</a>"
+  },
+  "newborn_skull": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "input/originals/20_newborn_skull.stl",
+    "source_page": "https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl",
+    "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/3DPX-003169_Baby_cranium_NevitDilmen.stl?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "bytes": 33041584,
+    "sha1": "4f9778fe075023fb524dd505a58e94d9d24e2bf3",
+    "reported_size": 33041584,
+    "mime": null,
+    "content_type": "application/sla",
+    "artist_html": "<a href=\"//commons.wikimedia.org/wiki/User:Nevit\" title=\"User:Nevit\">Nevit Dilmen</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Nevit\" title=\"User talk:Nevit\"><span class=\"signature-talk\">talk</span></a>)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "attribution_html": "\u00a9 Nevit Dilmen",
+    "credit_html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+    "description_html": "Baby cranium, 13m"
+  }
+}

@@ -1,0 +1,17 @@
+# Attribution and license record for versioned assets
+
+## BoneHub anatomical meshes and derivatives
+
+Alavi, S. H. and Asseln, M., *Visible-Human-3d-Models* dataset, https://doi.org/10.57967/hf/10464, snapshot `9cdfccfc74a42ea657c2adf055513e6371239f49`. Dataset license: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/. Source: https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49 . Individual mesh paths and SHA-256 hashes appear in the per-piece QA JSON. Derivatives have been uniformly scaled, rotated and fused with a hook; some rendered previews simplify the surface for display.
+
+## Sphenoid
+
+BodyParts3D, Database Center for Life Science (DBCLS), `BodyParts3D_FJ6485_Sphenoid_bone.stl`, https://commons.wikimedia.org/wiki/File:BodyParts3D_FJ6485_Sphenoid_bone.stl. The file's Commons metadata states CC BY-SA 2.1 Japan, https://creativecommons.org/licenses/by-sa/2.1/jp/. This project's derivative is uniformly scaled, rotated and fused with a hook. The applicable share-alike license applies to the derivative.
+
+## Infant cranium
+
+Nevit Dilmen, *3DPX-003169 Baby cranium, 13m*, https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl. The file's Commons metadata states CC BY-SA 3.0 Unported, https://creativecommons.org/licenses/by-sa/3.0/. This project's derivative is uniformly scaled, rotated and fused with a hook. The applicable share-alike license applies to the derivative. This is a 13-month specimen rather than a neonatal specimen.
+
+## Other assets
+
+The project's original hook designs, scripts and documentation use the repository's [MIT license](LICENSE) unless otherwise identified. Third-party anatomical models, derivatives and renders retain their individual terms above; the MIT license does not supersede those terms. The earlier supplied hook is retained as versioned reference. Original third-party models are retrieved from their sources and are not necessary to include in the git history.
