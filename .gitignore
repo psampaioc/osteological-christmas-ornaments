@@ -70,3 +70,8 @@ Thumbs.db
 !revisions/
 !revisions/**
 !revisions/**/*.stl
+
+# License-checked ornament derivatives, with provenance in ATTRIBUTION.md
+!assets/
+!assets/ornaments/
+!assets/ornaments/*.stl
