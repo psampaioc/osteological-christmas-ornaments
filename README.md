@@ -38,3 +38,5 @@ Representative prior-run BoneHub derivative images: Alavi and Asseln, *Visible-H
 The tracked [attribution record](ATTRIBUTION.md) identifies source-specific license terms and changes. The final package includes all 20 individual STLs, 7 mm coupon, catalogues and detailed validation; models identified as REVIEW need further design or print assessment. A branch-insertion sweep checks a short, finite region around the hook; branch curvature and surrounding geometry still need physical testing.
 
 Individual license-checked derivatives are versioned in [`assets/ornaments/`](assets/ornaments/). Consult the corrected [validation report](revisions/2026-12-04-legacy-7mm/VALIDATION_REPORT.md) before choosing a file.
+
+[Compare the original and corrected femur at the same scale](revisions/2026-12-04-legacy-7mm/femur_previous_vs_corrected.png).

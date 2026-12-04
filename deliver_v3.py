@@ -28,6 +28,7 @@ for rec in records:
 render_catalogue(records,D/'Catalogue')
 for fname in ('hook_coupon_7mm_lower_right.stl','canonical_views_branch.png','canonical_validation.json'):
  shutil.copy2(R/'output'/'hook_v3'/fname,D/'Hook_Test'/fname)
+shutil.copy2(R/'revisions'/'2026-12-04-legacy-7mm'/'femur_previous_vs_corrected.png', D/'Revision_Comparison'/'femur_previous_vs_corrected.png')
 for fname in ('femur_previous_vs_revised.png','VALIDATION_REPORT.md','validation.csv'):
  shutil.copy2(R/'revisions'/'2026-12-04-upward-hook'/fname,D/'Revision_Comparison'/('prior_'+fname))
 flat=[report_row(r) for r in records]
