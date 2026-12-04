@@ -1,0 +1,40 @@
+[
+  {
+    "file": "input/hook_v2.stl",
+    "bytes": 218673,
+    "sha256": "0eaafbb3103561a092cb671a8d3dd783335f215798f61a885b3013d9155e3ba2",
+    "dimensions_mm": [
+      19.19467,
+      25.6,
+      3.2
+    ],
+    "faces": 1332,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "volume_mm3": 535.9305129489616,
+    "components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "status": "GEOMETRY_SCREEN_PASS"
+  },
+  {
+    "file": "input/hook_v2_test_coupon.stl",
+    "bytes": 199933,
+    "sha256": "49e0d0d33f5c7fcd9d4a22f804db23c59a154b4c7c96ca5fa96167bc0163a2c7",
+    "dimensions_mm": [
+      19.19467,
+      27.6,
+      3.2
+    ],
+    "faces": 1224,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "volume_mm3": 697.8468610219857,
+    "components": 1,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "status": "GEOMETRY_SCREEN_PASS"
+  }
+]
