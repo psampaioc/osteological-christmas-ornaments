@@ -37,3 +37,7 @@ A watertight single connected solid, nonzero union intersection, preserved 2 mm 
 ## Printer
 
 The Bambu Lab A1 mini has a 180 × 180 × 180 mm build volume and stock 0.4 mm nozzle. The geometry pipeline uses a conservative 160 mm envelope. Slicing and physical printing are separate steps; slender details and supports require inspection in the slicer.
+
+## 2026-12-05 — experimental split after infant print failure
+
+The existing infant cranium remains a single-piece, structural REVIEW model. After a reported failure around 13% with lifted or fallen parts, a separate `y=10 mm` cut was tested to place each half's cut face on the bed and preserve the original eyelet on the upper piece. This cut produced two connected, watertight volumes in digital checks; several tested sagittal cuts created disconnected fragments. The halves have no locating pins and require adhesive. Their geometric cut-face area does not establish joint strength, and the original fragile shell and possible seam remain. A 0.4 mm test plate is provided as an experiment, not a proven correction. The current ornament and the 19 other models were not changed.

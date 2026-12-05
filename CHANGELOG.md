@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — experimental two-piece infant retry
+
+- Recorded a reported 0.4 mm infant print failure around 13%; the cause and physical joint strength remain unresolved.
+- Added a separately versioned, connected two-piece infant trial with a matching cut and preserved eyelet, plus a sliced A1 mini test plate and first-layer comparison.
+- Preserved the existing one-piece infant and collection; the trial requires physical testing and adhesive assembly.
+
 ## 2026-12-05 — infant cranium 0.2 mm test and support review
 
 - Verified support paths in the existing 0.4 mm slice and preserved simplified support-path diagrams.
