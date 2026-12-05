@@ -65,3 +65,20 @@ Thumbs.db
 !input/hook_v2.stl
 !input/hook_v2_test_coupon.stl
 !qa/hook_mesh_audit.json
+
+# Versioned evidence and project-owned hook examples
+!revisions/
+!revisions/**
+!revisions/**/*.stl
+
+# License-checked ornament derivatives, with provenance in ATTRIBUTION.md
+!assets/
+!assets/ornaments/
+!assets/ornaments/*.stl
+
+# License-checked, byte-for-byte anatomical source meshes and user delivery
+!sources/
+!sources/originals/
+!sources/originals/*.stl
+!deliverables/
+!deliverables/*.zip

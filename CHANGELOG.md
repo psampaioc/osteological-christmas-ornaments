@@ -1,0 +1,35 @@
+# Changelog
+
+## 2026-12-05 — infant cranium local reinforcement
+
+- Added a small internal backing beneath the eyelet and enlarged the local bridge between the infant source shells, keeping all other geometry and 19 other ornament STLs unchanged.
+- Retained structural REVIEW because fine skull features and physical joint strength still need slicer and print inspection.
+- Added byte-for-byte license-checked source meshes and an organized downloadable current package to the GitHub repository.
+
+## 2026-12-05 — v4.1 rounded micro eyelet
+
+- Reduced the axial eyelet depth from 2.4 to 2.0 mm and added 0.35 mm inner and outer edge fillets; the midplane retains 5 mm outside diameter, 2 mm bore and 1.5 mm radial wall. The end-face radial flat is 0.8 mm.
+- Replaced only the eyelet at each saved transform; preserved the previous bone geometry and archived the v4 STLs and evidence.
+- Rechecked the actual fused volumes, bores, thread access and affected balance. The infant cranium remains in structural review.
+
+## 2026-12-04 — v4 Micro Eyelet
+
+- Replaced all active open hooks with a 5 mm closed eyelet and a single coupon; the collection is rebuilt from the 20 original anatomical meshes.
+- Changed suspension assumptions to flexible thread and a 5° long-bone inclination target.
+- Connected the infant cranium shells with a small local bridge; its thin shell and bridge overlap remain under structural review.
+- Added v4 STLs, catalogues, close-ups, hanging views, source attribution and QA, preserving the previous designs as archived revisions.
+
+## 2026-12-04 — corrected 7 mm hook
+
+- Preserved the previous miniature-hook catalogue, coupon render, femur comparison and validation table as revision evidence.
+- Reconstructed the hook with a lower-right opening, continuous upper arc and stem at the lower endpoint. Added a 7 mm coupon and branch insertion-path checks.
+- Added engineering documentation and instructions for future agents.
+- Generated all 20 corrected STLs; 12 pass geometry screening and 8 remain REVIEW, documented in the report. The 13-month cranium retains two source components.
+
+## 2026-12-04 — superseded upward-opening miniature revision
+
+- Scaled 20 existing anatomical meshes and created a first 7/8/9 mm miniature hook family. A geometry screen passed 15 ornaments and flagged 5 for review. The previous default 8 mm hook opened upwards; it is superseded.
+
+## 2026-12-04 — initial production
+
+- Produced a first set using the supplied larger hook. The previous 80 mm femur is preserved privately for comparison.

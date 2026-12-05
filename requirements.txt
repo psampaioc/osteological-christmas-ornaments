@@ -1,4 +1,9 @@
 numpy
+scipy
 trimesh[easy]
 manifold3d
+shapely
+mapbox-earcut
 huggingface_hub
+matplotlib
+fast-simplification
