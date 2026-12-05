@@ -18,4 +18,4 @@ id,name,source,subject,folder,label,target_max_mm,suspension,priority
 17,calcaneus,BoneHub,01_Male,FOOT_LEFT,CALCANEUS,45,robust_superior_edge,2
 18,talus,BoneHub,01_Male,FOOT_LEFT,TALUS,45,robust_superior_edge,2
 19,sphenoid,BodyParts3D,FJ6485,Wikimedia_Commons,SPHENOID,62,central_robust_bone,3
-20,newborn_skull,NIH_3D,3DPX-003169,Public_model,BABY_CRANIUM_13M,55,superior,3
+20,infant_cranium_13_months,NIH_3D,3DPX-003169,Public_model,INFANT_CRANIUM_13_MONTHS,55,superior,3

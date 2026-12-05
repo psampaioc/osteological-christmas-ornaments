@@ -1,18 +1,26 @@
 # Design decisions
 
+## Active v4 — Micro Eyelet
+
+A single 5.0 mm outer, 2.0 mm inner, 2.4 mm deep closed annulus with 1.5 mm radial wall replaces every open hook. Its bottom is embedded 0.7 mm at the sampled surface and a rounded 4.1 mm-wide foot reinforces the direct union; there is no stem. Each output starts from the original bone. A nominal 2 mm bore probe checks anatomical intrusion, and a 1.99 mm probe checks the final exported mesh with tolerance for polygon approximation. A 0.4–0.8 mm flexible thread is modeled against the upper inner wall. Long-bone inclination up to 5 degrees is accepted; large 3D rotations of irregular structures are presentation notes.
+
+The infant cranium retains both original anatomical shells, connected by a locally added 0.55 mm radius sphere. Its very small overlap with the main thin shell remains a structural review concern.
+
+The following sections document superseded or continuing general decisions.
+
 ## Sources and anatomy
 
 Use existing anatomical meshes, with uniform scaling to the dimensions in `collection.csv`. Do not create anatomical geometry from scratch. Source versions, attribution and permitted uses must be recorded before distribution. The available infant cranium is labelled by its source as a 13-month specimen, not a neonate.
 
-## Hook revisions
+## Historical hook revisions (superseded)
 
 The supplied legacy hook has its gap at lower right and stem connected to its bottom endpoint. The 2026-12-04 miniature revision initially put the opening at the top; its results are preserved under `revisions/2026-12-04-upward-hook/` and are superseded. The corrected design reconstructs the legacy concept with a 7 mm outer diameter, 4 mm internal diameter, 1.5 mm radial wall, 2.8 mm depth, and 2.5 mm clear gap. The upper arc is continuous. The gap centre is 316.66 degrees in the front XY view, with +Y up, and the root is attached to the bottom endpoint. The surface root must overlap the bone and the branch insertion sweep must remain clear.
 
-The 7 mm hook is used without 8 mm and 9 mm variants in the corrected run. Retaining a minimal stem can restrict the opening path alongside a broad bone; such cases need a geometry check rather than being silently approved.
+The 7 mm hook was used without 8 mm and 9 mm variants in the archived v3 run. Retaining a minimal stem can restrict the opening path alongside a broad bone; such cases need a geometry check rather than being silently approved.
 
 ## Validation and balance
 
-A watertight single connected solid, nonzero union intersection, preserved opening and build envelope are geometry checks, not a physical strength test. The centre of mass changes with print infill. Simulations use a PLA shell/infill approximation and a 1–2 mm branch; they are illustrative and cannot establish actual print strength, real contact friction or slicer behaviour. The corrected lower-right hook is supported by its upper inner arc; the earlier top-opening hook's lower-contact balance results are historical only. Flag unresolved orientation, mesh or printable-feature issues.
+A watertight single connected solid, nonzero union intersection, preserved 2 mm bore and build envelope are geometry checks, not a physical strength test. The centre of mass changes with print infill. V4 simulates 0.4–0.8 mm flexible thread and PLA shell/infill variation; the model cannot establish printed strength, thread fit, contact friction or slicer behaviour. Historical v3 branch-contact calculations apply only to the archived open hooks. Flag unresolved orientation, mesh or printable-feature issues.
 
 ## Printer
 

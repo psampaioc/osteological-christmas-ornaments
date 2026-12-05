@@ -1,29 +1,38 @@
-# Osteological Christmas ornaments
+# Osteological Christmas ornaments — Micro Eyelet v4
 
-This project makes small anatomical Christmas-tree ornaments from existing CT-derived meshes. Each bone is uniformly scaled and fused with an open, printable hook. The target collection contains 20 bones and skull models; the available infant cranium is from a 13-month-old specimen. A cyclopia skull and display stand are outside the collection.
+Twenty ornaments made from existing anatomical meshes, scaled uniformly and fused directly to a single closed eyelet for hanging from 0.4–0.8 mm thread. The active design has a 5.0 mm outer diameter, 2.0 mm nominal bore, 1.5 mm radial wall, 2.4 mm depth and no exposed stem. The separate infant specimen is a **13-month infant cranium**.
 
-![The 7 mm hook with a simulated branch](revisions/2026-12-04-legacy-7mm/canonical_views_branch.png)
+![Eyelet on the femur](revisions/2026-12-04-v4-micro-eyelet/closeups/femur_attachment.png)
 
-The corrected hook has a 7 mm outer diameter, a 4 mm inner diameter, a 2.5 mm opening in the lower-right quadrant and a continuous upper arc. It is an independent reconstruction of the supplied legacy hook concept. The earlier upward-opening miniature hook is preserved as a documented revision, and is superseded.
+[Front catalogue](revisions/2026-12-04-v4-micro-eyelet/catalogue/catalogue_front.png) · [Simulated hanging catalogue](revisions/2026-12-04-v4-micro-eyelet/catalogue/catalogue_hanging_front.png) · [Previous vs v4 femur](revisions/2026-12-04-v4-micro-eyelet/femur_v3_vs_v4.png) · [Validation report](revisions/2026-12-04-v4-micro-eyelet/VALIDATION_REPORT.md)
 
-[Previous run's front catalogue](revisions/2026-12-04-upward-hook/catalogue_front.png) · [Earlier femur comparison](revisions/2026-12-04-upward-hook/femur_previous_vs_revised.png) · [Prior validation](revisions/2026-12-04-upward-hook/VALIDATION_REPORT.md)
+Individual v4 files are in [`assets/ornaments/`](assets/ornaments/). The one eyelet test coupon is in the v4 revision directory. Reports identify structural REVIEW items and separately describe cosmetic orientation concerns. Legacy open-hook STLs, scripts, visual evidence and reports are archived under `revisions/` and are not the current design.
 
 ## Reproduction
 
-Use Python 3 and the dependencies in `requirements.txt`. Acquisition and usage terms for third-party inputs must be checked first. Source records, including the BoneHub pinned revision and external model credits, are described in [SOURCES.md](SOURCES.md) and [ENGINEERING_JOURNAL.md](ENGINEERING_JOURNAL.md). Place the required existing STLs under `input/originals/` using the names in `collection.csv`; the external source models are not fetched by `fetch_atlas.py`.
+Use the previously acquired original meshes in `input/originals/` and the existing provenance records. The infant's source filename is historically `20_newborn_skull.stl`; its export and labels use `infant_cranium_13_months`. The active pipeline never uses the archived ornament STLs as anatomical inputs.
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
-python fetch_atlas.py
-python generate_legacy_mini_hook.py
-python render_canonical_hook.py
-python refine_v3.py --only femur
-python refine_v3.py
+python generate_eyelet_v4.py
+python produce_eyelet_v4.py --only femur
+python produce_eyelet_v4.py
+python rerender_v4.py
+python render_eyelet_details_v4.py
+python render_thread_hanging_v4.py
+python render_femur_comparison_v4.py
+python deliver_eyelet_v4.py
 ```
 
-The pipeline scales only the anatomical model, searches root locations, checks overlap and branch insertion, runs Manifold3D union, and records mesh, dimension, mass and balance information. Geometry screening is not a slicer check or physical strength test. The Bambu Lab A1 mini envelope is 180 mm per axis; inspect each STL, supports, small features and actual toolpaths in Bambu Studio before printing. Print the 7 mm coupon to assess the real branch fit.
+The builder writes a ZIP outside the git working tree. Original sources and their licenses are identified in [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](SOURCES.md) and `provenance/`; download any missing source directly under its recorded terms. The archived femur STL is used only for the comparison image.
+
+## Printing and validation
+
+The complete model bounds are screened against a 160 mm practical envelope, within the Bambu Lab A1 mini's 180 mm build volume. The design is intended for its 0.4 mm nozzle and 0.12 mm layers. Try positioning the eyelet plane parallel to the build plate and inspect first-layer contact and anatomical supports in Bambu Studio. A geometry pass does not establish slicer toolpaths, hole fit, attachment strength or physical print performance. The sampled anatomy thickness is not an exhaustive minimum.
+
+The infant cranium contains a small added bridge joining its original two shells. Its very thin shell and small bridge overlap are a structural REVIEW item. The mandible and some vertebrae have substantial simulated hanging rotation; those are described as presentation concerns, not a separate structural failure.
 
 ## Engineering records
 
@@ -31,12 +40,7 @@ The pipeline scales only the anatomical model, searches root locations, checks o
 - [Design decisions](DESIGN_DECISIONS.md)
 - [Changelog](CHANGELOG.md)
 - [Agent instructions](AGENTS.md)
-- [Sources and licensing](SOURCES.md)
+- [Source attribution and license terms](ATTRIBUTION.md)
+- [Source acquisition notes](SOURCES.md)
 
-Representative prior-run BoneHub derivative images: Alavi and Asseln, *Visible-Human-3d-Models* dataset, CC BY 4.0, https://doi.org/10.57967/hf/10464; scaled, reoriented and fused to a hook. The historical catalogue also depicts BodyParts3D/DBCLS sphenoid (CC BY-SA 2.1 JP; https://commons.wikimedia.org/wiki/File:BodyParts3D_FJ6485_Sphenoid_bone.stl) and Nevit Dilmen's *Baby cranium, 13m* (CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl). See the linked file pages for full license terms. The catalogue images depict modified, scaled models.
-
-The tracked [attribution record](ATTRIBUTION.md) identifies source-specific license terms and changes. The final package includes all 20 individual STLs, 7 mm coupon, catalogues and detailed validation; models identified as REVIEW need further design or print assessment. A branch-insertion sweep checks a short, finite region around the hook; branch curvature and surrounding geometry still need physical testing.
-
-Individual license-checked derivatives are versioned in [`assets/ornaments/`](assets/ornaments/). Consult the corrected [validation report](revisions/2026-12-04-legacy-7mm/VALIDATION_REPORT.md) before choosing a file.
-
-[Compare the original and corrected femur at the same scale](revisions/2026-12-04-legacy-7mm/femur_previous_vs_corrected.png).
+The anatomical derivatives and renderings have source-specific Creative Commons terms, including share-alike requirements for the sphenoid and infant cranium; see [ATTRIBUTION.md](ATTRIBUTION.md). Project code and original eyelet geometry are licensed under [MIT](LICENSE).

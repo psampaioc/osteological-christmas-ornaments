@@ -1,11 +1,17 @@
 # Source register
 
-Primary source: BoneHub Educational Atlas, https://bonehub.github.io/Educational-Atlas/ . The atlas lists 285 individual bone meshes (142 male, 143 female), sourced from CT. Individual STL downloads are preferable to STEP or whole dataset. The dataset explicitly offers CC BY 4.0 adaptation with attribution; check any additional source-specific use restrictions for the proposed personal ornament application. Dataset https://huggingface.co/datasets/BoneHub/visible-human-3d-models . Verify exact label and path against the live file listing. Sacrum includes coccyx; adult cranial model combines maxilla and cranium; note documented anatomical limitations. Prioritize robust structures; avoid the documented incomplete elbow region for this first collection. The 18 atlas entries are candidate names, not locally acquired or tested meshes. Some target dimensions and repository label spellings may require verification. No source binary download succeeded in the preparation sandbox.
+The v4 collection reuses the 20 source STL meshes acquired for prior revisions. Every active ornament begins from an unmodified source mesh. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
 
-Credits: Alavi, S. H., & Asseln, M. (2026). visible-human-3d-models [Dataset]. https://doi.org/10.57967/hf/10464 ; Andreassen, T. E., Hume, D. R., Hamilton, L. D., Walker, K. E., Higinbotham, S. E., & Shelburne, K. B. (2023). Three Dimensional Lower Extremity Musculoskeletal Geometry of the Visible Human Female and Male. Scientific Data 10, 34. https://doi.org/10.1038/s41597-022-01905-2 . Credit the original source and identify changes in distribution of derived files.
+## BoneHub CT meshes — 18 ornaments
 
-Secondary optional source 19: Sam Webster, BodyParts3D sphenoid bone with pterygoid canal and foramen spinosum, https://cults3d.com/en/3d-model/various/bodyparts3d-sphenoid-bone-with-pterygoid-canal-and-foramen-spinosum . Confirm cost zero, source license, permissions and actual file. Upstream https://lifesciencedb.jp/bp3d/ .
+The 18 individual anatomical models are from BoneHub's *Visible-Human-3d-Models* dataset, revision `9cdfccfc74a42ea657c2adf055513e6371239f49`: https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49. The dataset states CC BY 4.0. Alavi, S. H., & Asseln, M. (2026), https://doi.org/10.57967/hf/10464. Related source: Andreassen et al. (2023), *Scientific Data* 10, 34, https://doi.org/10.1038/s41597-022-01905-2. The sacrum source includes coccyx; the adult cranial source combines maxilla and cranium.
 
-Secondary optional source 20: Skeleton Dan, Newborn Baby Skull, https://www.printables.com/model/898169-newborn-baby-skull . Normal infant cranium, NOT a cyclopia reconstruction. Confirm free access and modification/gifting permission, provenance and any AI restrictions. Do not send restricted model to a generative service. If unavailable, skip or request the original from the user. No purchases.
+## Sphenoid
 
-Cloud setup: https://help.openai.com/en/articles/20001545-using-codex-cloud . Boolean workflow: https://trimesh.org/install.html ; https://pypi.org/project/manifold3d/ . Onshape mixed modeling only for optional manual fixes: https://cad.onshape.com/help/Content/PartStudio/mixed_modeling.htm .
+BodyParts3D / Database Center for Life Science, `BodyParts3D_FJ6485_Sphenoid_bone.stl`: https://commons.wikimedia.org/wiki/File:BodyParts3D_FJ6485_Sphenoid_bone.stl. Wikimedia Commons describes the file as CC BY-SA 2.1 JP. The prior Cults listing was not the file used in this collection.
+
+## Infant cranium, 13 months
+
+Nevit Dilmen, *3DPX-003169 Baby cranium, 13m*: https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl. Wikimedia Commons lists CC BY-SA 3.0. This source is a 13-month infant cranium, not a neonatal skull. Its historically named local source file `20_newborn_skull.stl` remains byte-for-byte unchanged; active labels and exports use `infant_cranium_13_months`. The v4 model adds a small local bridge between the two source shells, described in the validation report. The previously researched Printables listing was not the file used.
+
+See [ATTRIBUTION.md](ATTRIBUTION.md) for links to license terms, derivative changes and credits. The archived and v4 STLs retain the respective source terms; the repository MIT license applies to project code and original design, not to third-party anatomy.

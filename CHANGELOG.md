@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 — v4 Micro Eyelet
+
+- Replaced all active open hooks with a 5 mm closed eyelet and a single coupon; the collection is rebuilt from the 20 original anatomical meshes.
+- Changed suspension assumptions to flexible thread and a 5° long-bone inclination target.
+- Connected the infant cranium shells with a small local bridge; its thin shell and bridge overlap remain under structural review.
+- Added v4 STLs, catalogues, close-ups, hanging views, source attribution and QA, preserving the previous designs as archived revisions.
+
 ## 2026-12-04 — corrected 7 mm hook
 
 - Preserved the previous miniature-hook catalogue, coupon render, femur comparison and validation table as revision evidence.

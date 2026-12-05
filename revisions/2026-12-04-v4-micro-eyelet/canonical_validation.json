@@ -1,0 +1,19 @@
+{
+  "design": "Micro Eyelet v4",
+  "outer_diameter_mm": 5.0,
+  "inner_diameter_mm": 2.0,
+  "radial_wall_mm": 1.5,
+  "extrusion_depth_mm": 2.4,
+  "ring_embedment_mm": 0.7,
+  "foot_width_mm": 4.1,
+  "foot_lowest_y_mm": -0.68,
+  "foot_top_y_mm": 0.62,
+  "exposed_stem_mm": 0,
+  "eyelet_components": 1,
+  "coupon_components": 1,
+  "eyelet_watertight": true,
+  "coupon_watertight": true,
+  "eyelet_hole_probe_1_99mm_intersection_mm3": 0.0,
+  "coupon_hole_probe_1_99mm_intersection_mm3": 0.0,
+  "note": "Polygonal circular approximations; nominal 2 mm opening. Inspect actual toolpaths and physical clearance."
+}
