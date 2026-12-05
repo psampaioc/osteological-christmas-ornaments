@@ -1,5 +1,7 @@
 # Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
+[Five prepared A1 mini plates — 19 remaining ornaments (ZIP)](deliverables/Remaining_Ornaments_5_Plates_A1_Mini.zip) · [Print settings, plate contents and limitations](revisions/2026-12-05-a1-mini-batch-plates/PRINT_README.md)
+
 [Infant cranium and eyelet coupon — A1 mini test plate ZIP](deliverables/Infant_Cranium_and_Eyelet_A1_Mini_Test_Plate.zip) · [Print notes and individual 3MF project](revisions/2026-12-05-infant-first-print/PRINT_README.md)
 
 Twenty anatomical ornaments, each a single fused STL with a closed eyelet for 0.4–0.8 mm thread. V4.1 refines the existing v4 eyelet in place: 5.0 mm maximum outer diameter, 2.0 mm minimum bore, 1.5 mm radial wall at the midplane, 2.0 mm axial depth, 0.35 mm front and rear fillets, and a broad integrated root without a stem. The fillets widen each bore entrance to 2.7 mm and leave a nominal 0.8 mm radial flat at the faces.

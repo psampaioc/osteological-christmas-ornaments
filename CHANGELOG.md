@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — A1 mini batch print preparation
+
+- Sliced the remaining 19 ornaments on five plates; preserved the separate infant and coupon test plate.
+- Reoriented the adult cranium to clear a reported unsupported overhang and repositioned the clavicle to avoid a sixth batch; no tracked ornament geometry changed.
+- Saved the sliced project, validation results, instructions and attribution. Physical print, eyelet fit and support removal remain untested.
+
 ## 2026-12-05 — infant cranium local reinforcement
 
 - Added a small internal backing beneath the eyelet and enlarged the local bridge between the infant source shells, keeping all other geometry and 19 other ornament STLs unchanged.
