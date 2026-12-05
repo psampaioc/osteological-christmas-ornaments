@@ -75,3 +75,10 @@ Thumbs.db
 !assets/
 !assets/ornaments/
 !assets/ornaments/*.stl
+
+# License-checked, byte-for-byte anatomical source meshes and user delivery
+!sources/
+!sources/originals/
+!sources/originals/*.stl
+!deliverables/
+!deliverables/*.zip

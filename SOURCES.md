@@ -1,6 +1,6 @@
 # Source register
 
-The v4.1 refinement reuses the 20 source STL meshes acquired for prior revisions. Each active ornament retains the original mesh and the recorded v4 transform; source geometry is reconstructed only to replace the overlapping eyelet without cutting bone. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
+The v4.1 refinement reuses the 20 source STL meshes acquired for prior revisions, now preserved byte-for-byte in `sources/originals/`. Each active ornament retains the recorded v4 transform; source geometry is reconstructed only to replace the overlapping eyelet without cutting bone. The current infant model additionally has the documented local bridge and eyelet backing. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
 
 ## BoneHub CT meshes — 18 ornaments
 
@@ -12,6 +12,6 @@ BodyParts3D / Database Center for Life Science, `BodyParts3D_FJ6485_Sphenoid_bon
 
 ## Infant cranium, 13 months
 
-Nevit Dilmen, *3DPX-003169 Baby cranium, 13m*: https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl. Wikimedia Commons lists CC BY-SA 3.0. This source is a 13-month infant cranium, not a neonatal skull. Its historically named local source file `20_newborn_skull.stl` remains byte-for-byte unchanged; active labels and exports use `infant_cranium_13_months`. The v4 model adds a small local bridge between the two source shells, described in the validation report. The previously researched Printables listing was not the file used.
+Nevit Dilmen, *3DPX-003169 Baby cranium, 13m*: https://commons.wikimedia.org/wiki/File:3DPX-003169_Baby_cranium_NevitDilmen.stl. Wikimedia Commons lists CC BY-SA 3.0. This source is a 13-month infant cranium, not a neonatal skull. Its historically named local source file `20_newborn_skull.stl` is preserved byte-for-byte in `sources/originals/20_infant_cranium_13_months.stl`; active labels and exports use `infant_cranium_13_months`. The v4 model adds a local bridge between the two source shells; the later reinforced infant adds a larger local bridge and eyelet backing, as described in the validation report. The previously researched Printables listing was not the file used.
 
 See [ATTRIBUTION.md](ATTRIBUTION.md) for links to license terms, derivative changes and credits. The archived and v4 STLs retain the respective source terms; the repository MIT license applies to project code and original design, not to third-party anatomy.

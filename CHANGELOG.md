@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — infant cranium local reinforcement
+
+- Added a small internal backing beneath the eyelet and enlarged the local bridge between the infant source shells, keeping all other geometry and 19 other ornament STLs unchanged.
+- Retained structural REVIEW because fine skull features and physical joint strength still need slicer and print inspection.
+- Added byte-for-byte license-checked source meshes and an organized downloadable current package to the GitHub repository.
+
 ## 2026-12-05 — v4.1 rounded micro eyelet
 
 - Reduced the axial eyelet depth from 2.4 to 2.0 mm and added 0.35 mm inner and outer edge fillets; the midplane retains 5 mm outside diameter, 2 mm bore and 1.5 mm radial wall. The end-face radial flat is 0.8 mm.

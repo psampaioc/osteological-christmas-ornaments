@@ -1,5 +1,9 @@
 # Design decisions
 
+## Active infant cranium reinforcement
+
+The 13-month infant source has two thin shells and a delicate eyelet attachment. A locally oriented ellipsoid, mostly inside the scalp, adds backing under the original v4.1 eyelet; a 1.6 mm-radius sphere enlarges the existing bridge between the two original shells. The original v4.1 STL is preserved, and all other ornaments are unchanged. Neither the eyelet position nor the 2 mm nominal bore is altered. These are targeted local unions, not a global thickening or remeshing of the skull. The bridge and fine shell remain a structural REVIEW until physical testing.
+
 ## Active v4.1 — rounded micro eyelet
 
 V4.1 replaces only the v4 eyelet geometry at the saved placement transform. The unchanged original source bone is reconstructed using its saved rotation and scale because subtracting the old fused eyelet would cut away bone in the overlap region. The previous v4 bone dimensions, source hash, attachment location, and infant bridge recipe are checked; no search or acquisition is repeated.

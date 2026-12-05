@@ -1,40 +1,33 @@
-# Osteological Christmas ornaments — Micro Eyelet v4.1
+# Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
 Twenty anatomical ornaments, each a single fused STL with a closed eyelet for 0.4–0.8 mm thread. V4.1 refines the existing v4 eyelet in place: 5.0 mm maximum outer diameter, 2.0 mm minimum bore, 1.5 mm radial wall at the midplane, 2.0 mm axial depth, 0.35 mm front and rear fillets, and a broad integrated root without a stem. The fillets widen each bore entrance to 2.7 mm and leave a nominal 0.8 mm radial flat at the faces.
 
 ![V4.1 femur attachment](revisions/2026-12-05-v41-micro-eyelet/closeups/femur_attachment.png)
 
-[Updated catalogue](revisions/2026-12-05-v41-micro-eyelet/catalogue/catalogue_front.png) · [Simulated hanging](revisions/2026-12-05-v41-micro-eyelet/catalogue/catalogue_hanging_front.png) · [V4 versus v4.1 comparison](revisions/2026-12-05-v41-micro-eyelet/comparison/femur_eyelet_v4_vs_v41.png) · [Validation report](revisions/2026-12-05-v41-micro-eyelet/VALIDATION_REPORT.md)
+[Updated catalogue](revisions/2026-12-05-infant-reinforcement/catalogue/catalogue_front.png) · [Simulated hanging](revisions/2026-12-05-infant-reinforcement/catalogue/catalogue_hanging_front.png) · [V4 versus v4.1 comparison](revisions/2026-12-05-v41-micro-eyelet/comparison/femur_eyelet_v4_vs_v41.png) · [Validation report](revisions/2026-12-05-infant-reinforcement/VALIDATION_REPORT.md)
 
-The individual current STLs are in [`assets/ornaments/`](assets/ornaments/); the single eyelet test coupon is in the v4.1 revision directory. Each ornament is a single fused piece, with no assembly or glue required. Supports may need removal after printing.
+The complete print package is in [`deliverables/Christmas_Ornaments_Infant_Reinforced.zip`](deliverables/Christmas_Ornaments_Infant_Reinforced.zip); individual STLs are in [`assets/ornaments/`](assets/ornaments/). The single eyelet test coupon is in the v4.1 revision directory. Each ornament is a single fused piece, with no assembly or glue required. Supports may need removal after printing.
 
-## Targeted reproduction
+## Rebuilding the package
 
-The active refinement reuses each original bone, the exact recorded v4 pose, scale and eyelet transform. It reconstructs the same bone surface only because removing the fused old eyelet directly could also cut away overlapping anatomy; it does not search for new attachment points or re-acquire models. The source filenames, including the historic infant source name, remain unchanged; the output is correctly named `infant_cranium_13_months`.
+The 20 license-checked original meshes are stored byte-for-byte in [`sources/originals/`](sources/originals/), and the current STLs and visual evidence are committed. To assemble the ZIP again from those tracked artifacts:
 
 ```sh
 python -m venv .venv
 . .venv/bin/activate
 pip install -r requirements.txt
-python generate_eyelet_v41.py
-python render_eyelet_v41.py
-python refine_eyelet_v41.py --only femur --only sacrum --only talus
-python refine_eyelet_v41.py
-python render_collection_v41.py
-python render_eyelet_details_v41.py
-python render_thread_hanging_v41.py
-python render_femur_comparison_v41.py
-python render_eyelet_comparisons_v41.py
-python deliver_eyelet_v41.py
+python assemble_current_collection.py
 ```
 
-The builder writes the ZIP outside the git working tree. Source terms and identifiers are in [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](SOURCES.md) and `provenance/`; missing originals must be obtained under their recorded terms. Previous v4 and hook STLs, scripts, reports and renderings remain in `revisions/`.
+To regenerate just the infant reinforcement for inspection, run `python improve_infant_cranium.py`. It starts from the archived v4.1 infant STL and the saved source pose and bridge. The output is written to `output/infant_reinforced/`; check it before replacing the tracked current asset. The rendering scripts and historical v4 pipeline remain available for reproducing visual evidence. No model download or collection-wide optimization is needed.
+
+Source terms and identifiers are in [ATTRIBUTION.md](ATTRIBUTION.md), [SOURCES.md](SOURCES.md) and `provenance/`. Previous v4 and hook STLs, scripts, reports and renderings remain in `revisions/`.
 
 ## Printability and review
 
 All current STL bounds fit the Bambu Lab A1 mini's 180 mm build volume. The 2 mm bore and local 0.8 mm thread-access corridor are checked digitally. The 0.8 mm face land is approximately two stock 0.4 mm nozzle widths; inspect the actual 0.12 mm layer toolpaths, supports and first-layer contact in Bambu Studio. A geometry pass does not establish slicer acceptance, physical hole fit or strength.
 
-The **infant cranium (13 months)** remains a structural REVIEW item: its source had two separate thin shells; the small bridge joining them has only about 0.0026 mm³ overlap with the main shell, and the eyelet's sampled local supporting chord is about 0.42 mm. Its one-piece STL needs a physical test or a stronger local bridge before relying on it. Some other fine anatomical details may be below nozzle resolution. The mandible and some vertebrae have substantial simulated hanging rotation, recorded separately as presentation concerns.
+The **infant cranium (13 months)** remains a structural REVIEW item. A local backing and an enlarged bridge improve its sampled eyelet support chord from about 0.42 to 1.98 mm and the bridge overlap with the main shell from about 0.0026 to 0.112 mm³. These are local geometry checks; much of the original skull remains thin, and the printed bridge and eyelet still need a slicer inspection and physical test before relying on them. The 19 other ornament STLs are unchanged. Some other fine anatomical details may be below nozzle resolution. The mandible and some vertebrae have substantial simulated hanging rotation, recorded separately as presentation concerns.
 
 ## Engineering records
 

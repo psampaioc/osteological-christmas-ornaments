@@ -13,7 +13,9 @@ R=Path(__file__).resolve().parent
 LONG={'femur','clavicle','tibia','fibula'}
 
 def bone_from_v4(record):
- src=R/record['source_path']
+ src=R/'sources'/'originals'/f"{record['id']}_{record['name']}.stl"
+ if not src.exists():src=R/record['source_path']
+ if not src.exists():raise FileNotFoundError(f'Original source missing: {src}')
  if mc.sha256(src)!=record['source_sha256']:raise ValueError('source hash differs from saved v4 source')
  bone=mc.load_mesh(src)
  transform=np.eye(4);transform[:3,:3]=np.asarray(record['pose']['rotation_matrix'])
