@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — infant cranium 0.2 mm test and support review
+
+- Verified support paths in the existing 0.4 mm slice and preserved simplified support-path diagrams.
+- Added a separate 0.2 mm nozzle, 0.08 mm layer A1 mini test project and coupon with tree supports; the existing anatomy and 0.4 mm project are unchanged.
+- Retained physical testing and thin-shell concerns; the new project requires a physically installed 0.2 mm nozzle.
+
 ## 2026-12-05 — A1 mini batch print preparation
 
 - Sliced the remaining 19 ornaments on five plates; preserved the separate infant and coupon test plate.

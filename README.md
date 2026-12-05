@@ -1,5 +1,7 @@
 # Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
+[Infant cranium and coupon — 0.2 mm nozzle alternative (ZIP)](deliverables/Infant_Cranium_Coupon_A1Mini_0.2_Nozzle.zip) · [Print notes and support-path evidence](revisions/2026-12-05-infant-nozzle-02/PRINT_README.md)
+
 [Five prepared A1 mini plates — 19 remaining ornaments (ZIP)](deliverables/Remaining_Ornaments_5_Plates_A1_Mini.zip) · [Print settings, plate contents and limitations](revisions/2026-12-05-a1-mini-batch-plates/PRINT_README.md)
 
 [Infant cranium and eyelet coupon — A1 mini test plate ZIP](deliverables/Infant_Cranium_and_Eyelet_A1_Mini_Test_Plate.zip) · [Print notes and individual 3MF project](revisions/2026-12-05-infant-first-print/PRINT_README.md)
