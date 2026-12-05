@@ -1,30 +1,26 @@
-# Osteological ornaments: active v4 instructions
+# Osteological ornaments: active v4.1 instructions
 
-## Scope and deliverables
+## Scope and inputs
 
-Produce the 20 anatomically faithful ornaments described by `collection.csv` using existing original source meshes only. Preserve each source unchanged, the latest uniform target size, and the established anatomical display orientation. Do not invent bones, include the cyclopia skull, or create a display stand. The infant source is a **13-month infant cranium**, never a neonatal specimen. Do not repeat acquisition when the recorded originals are available.
+The active collection contains the 20 existing anatomical source meshes in `collection.csv`. Preserve their recorded v4 dimensions, poses and eyelet placement transforms for v4.1 refinements; do not generate bones, re-acquire available models or rerun attachment optimization for this revision. The infant is a **13-month infant cranium**, never a neonatal specimen. Do not include a cyclopia skull or display stand.
 
-Every current ornament must start from its original bone mesh and have exactly one **Micro Eyelet v4**, fused directly into the bone. The prior supplied and 7 mm open hooks are historical designs only: never load an old fused ornament as v4 input, attach a new eyelet to an old hook, or deliver open-hook geometry as the active design. Historical scripts, STLs, images and reports live under `revisions/` and are not the current pipeline.
+Use the source SHA-256, pose, uniform scale, saved attachment point and infant bridge recipe from `revisions/2026-12-04-v4-micro-eyelet/qa/`. To replace an old fused eyelet without subtracting bone material, `refine_eyelet_v41.py` reconstructs the same bone from its unchanged original and recorded transform, then unions only the replacement eyelet at the stored position. It compares bone dimensions and volume against the v4 record. It does not search for a new position. No prior open-hook STL is used as anatomy input. Archived STL and code remain under `revisions/` as historical evidence.
 
-## Active eyelet
+## Active eyelet and suspension
 
-Use `generate_eyelet_v4.py`: 5.0 mm outer diameter, 2.0 mm nominal through-hole, 1.5 mm radial wall, 2.4 mm extrusion depth, approximately 0.6–0.8 mm initial annulus embedment, approximately 3–4 mm connection footprint, no exposed stem. The ring and rounded root must overlap the bone as a volume. Measure the overlap and local solid substrate, and verify that neither the bone nor root obstructs the hole. Use one eyelet size and one test coupon. Do not generate alternative sizes unless requested.
+Use `generate_eyelet_v41.py`: nominal 5.0 mm outside diameter, 2.0 mm minimum bore, 1.5 mm radial wall at the unfilleted midplane, 2.0 mm axial depth and 0.35 mm front/rear fillets. Both inner and outer edge fillets leave a nominal 0.8 mm radial flat at the faces and widen the face entrances to 2.7 mm. Preserve the broad 4.1 mm integrated root, nominal 0.7 mm initial embedment and no exposed stem. Generate one eyelet size and one coupon.
 
-A flexible 0.4–0.8 mm thread passes through the eyelet; model the contact at the upper inner wall, with a transparent range of contact and infill assumptions. Validate free 3D equilibrium. For femur, tibia, fibula and clavicle, worst estimated long-axis inclination at or below 5° is the target. For other anatomy do not apply an arbitrary tilt limit; describe large rotations and use the rendered hanging view to review recognizability. Distinguish cosmetic presentation issues from mesh integrity and structural concerns.
+Use a flexible 0.4–0.8 mm thread model and re-evaluate the fused mass and equilibrium when the eyelet changes. For femur, tibia, fibula and clavicle, worst estimated long-axis inclination at or below 5° is the target. For other anatomy prioritize stable recognizable hanging views; treat presentation concerns separately from structural failures.
 
-## Workflow and quality
+## Checks and delivery
 
-1. Run `.venv/bin/python generate_eyelet_v4.py` and `.venv/bin/python produce_eyelet_v4.py --only femur` first after geometry changes. Inspect the coupon and femur views, boolean overlap, 2 mm hole, dimensions, equilibrium, watertightness and connected components before the batch.
-2. Run `.venv/bin/python produce_eyelet_v4.py` to process source meshes, then `render_eyelet_details_v4.py` and the delivery builder. Uniformly scale only the anatomical mesh. The 13-month infant file may have a legacy source filename; exports and reports must use `infant_cranium_13_months`.
-3. An anatomical source can have multiple shells. Preserve it unchanged and record any minimally invasive connection as a separate geometric operation, including bridge dimensions, overlap with each shell and added volume. Do not quietly hide a fragile bridge or fill natural openings.
-4. Check finite vertices, consistent winding, watertight positive solid, non-manifold edges, component count, actual eyelet/bone intersection, union volume, clear through-hole, scale and full model envelope. Reopen every STL for validation. A closed watertight mesh does not prove a strong printed root. Flag sub-nozzle features, thin supporting substrate and weak connections explicitly.
-5. The A1 mini envelope is 180 × 180 × 180 mm with a stock 0.4 mm nozzle. Screen 0.12 mm layers, eyelet wall widths, feasible orientation and supports. Only claim actual slicer acceptance or physical strength when a real slicer or physical test has been performed. Report finite ray sampling, estimated mass and simplified contact assumptions.
-6. Produce one STL per collection item, a 5 mm eyelet coupon, front/lateral/perspective and hanging views, close-up attachments, a same-scale catalogue, previous-versus-final femur comparison, dimension/mass/mesh validation, attribution and a verified ZIP. Clearly label any REVIEW files.
+1. Run `.venv/bin/python generate_eyelet_v41.py` and the targeted `refine_eyelet_v41.py --only femur --only sacrum --only talus` before the remaining saved placements after any geometry change. Inspect front, lateral and perspective close-ups.
+2. Verify actual volumetric union, unchanged bone transform and prepared-bone volume, root overlap, a 1.99 mm reimported bore probe, a 0.8 mm by 20 mm local thread-access probe, connected components, finite vertices, consistent winding, watertight positive volume and boolean volume accounting. Do not silently accept blocked or disconnected parts. Preserve the infant structural REVIEW: its thin shell and tiny bridge overlap are unproven for physical strength.
+3. The A1 mini envelope is 180 × 180 × 180 mm with a stock 0.4 mm nozzle. Screen the 2 mm depth and fine rounded edges for 0.12 mm layers. Inspect actual toolpaths only when a compatible slicer is available; distinguish geometric screening from a physical print, hole-fit, load or hanging test.
+4. Provide all 20 individual STLs, one coupon, comparison images, close-ups, catalogue and validation report in a verified ZIP. All ornaments are designed as single fused pieces; supports may require removal. Clearly identify structural concerns and sampling limitations.
 
-## Source rights and repository
+## Repository and engineering record
 
-Preserve `ATTRIBUTION.md`, pinned source provenance, applicable CC BY and CC BY-SA terms, and notices for changes to source anatomy. Verify source-specific redistribution before adding assets to the public repository. Commit permitted derivative STLs under `assets/ornaments/`; keep restricted material separately private. Preserve prior STLs as archived revisions. Update the existing draft PR rather than merging it automatically.
+Keep prior v4 and hook STLs, code and images archived under `revisions/`. Commit license-compatible v4.1 STLs under `assets/ornaments/` with source-specific CC BY and CC BY-SA attribution in `ATTRIBUTION.md`; keep any restricted data private. Update the existing draft PR without merging.
 
-## Engineering record
-
-Keep `ENGINEERING_JOURNAL.md`, `DESIGN_DECISIONS.md` and `CHANGELOG.md` current. Record timestamps, commands, software versions, source hashes, decisions, failures, quantitative QA, honest limitations and links to representative evidence. Do not invent unavailable history. Version renders, per-piece QA and comparison evidence under a new `revisions/` directory before regenerating outputs. Keep historical specifications clearly labelled as superseded and maintain active documentation for v4 only.
+Maintain `ENGINEERING_JOURNAL.md`, `DESIGN_DECISIONS.md` and `CHANGELOG.md` with dates, actual commands, transforms, material decisions, failed checks, quantitative results, remaining limitations and visual evidence. Do not invent missing history. Version comparison images, QA, coupon and catalogue for each revision. Historical design dimensions are not active specifications.

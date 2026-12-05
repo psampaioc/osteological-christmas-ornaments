@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-05 — v4.1 rounded micro eyelet
+
+- Reduced the axial eyelet depth from 2.4 to 2.0 mm and added 0.35 mm inner and outer edge fillets; the midplane retains 5 mm outside diameter, 2 mm bore and 1.5 mm radial wall. The end-face radial flat is 0.8 mm.
+- Replaced only the eyelet at each saved transform; preserved the previous bone geometry and archived the v4 STLs and evidence.
+- Rechecked the actual fused volumes, bores, thread access and affected balance. The infant cranium remains in structural review.
+
 ## 2026-12-04 — v4 Micro Eyelet
 
 - Replaced all active open hooks with a 5 mm closed eyelet and a single coupon; the collection is rebuilt from the 20 original anatomical meshes.

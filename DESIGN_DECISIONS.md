@@ -1,6 +1,14 @@
 # Design decisions
 
-## Active v4 — Micro Eyelet
+## Active v4.1 — rounded micro eyelet
+
+V4.1 replaces only the v4 eyelet geometry at the saved placement transform. The unchanged original source bone is reconstructed using its saved rotation and scale because subtracting the old fused eyelet would cut away bone in the overlap region. The previous v4 bone dimensions, source hash, attachment location, and infant bridge recipe are checked; no search or acquisition is repeated.
+
+The refined annulus is 2.0 mm deep with 0.35 mm inner and outer edge fillets at the front and back. Its unfilleted midplane retains a 5.0 mm outside diameter, 2.0 mm minimum bore and 1.5 mm radial wall. The fillets necessarily widen the bore to 2.7 mm at the faces and leave a nominal 0.8 mm radial flat at those faces. The broad 4.1 mm foot and no-stem attachment remain. The reduced depth changes the overlap volume and mass slightly, so those quantities and thread balance are recalculated.
+
+## Historical v4 — initial micro eyelet (superseded)
+
+### Initial v4 design
 
 A single 5.0 mm outer, 2.0 mm inner, 2.4 mm deep closed annulus with 1.5 mm radial wall replaces every open hook. Its bottom is embedded 0.7 mm at the sampled surface and a rounded 4.1 mm-wide foot reinforces the direct union; there is no stem. Each output starts from the original bone. A nominal 2 mm bore probe checks anatomical intrusion, and a 1.99 mm probe checks the final exported mesh with tolerance for polygon approximation. A 0.4–0.8 mm flexible thread is modeled against the upper inner wall. Long-bone inclination up to 5 degrees is accepted; large 3D rotations of irregular structures are presentation notes.
 

@@ -1,6 +1,6 @@
 # Source register
 
-The v4 collection reuses the 20 source STL meshes acquired for prior revisions. Every active ornament begins from an unmodified source mesh. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
+The v4.1 refinement reuses the 20 source STL meshes acquired for prior revisions. Each active ornament retains the original mesh and the recorded v4 transform; source geometry is reconstructed only to replace the overlapping eyelet without cutting bone. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
 
 ## BoneHub CT meshes — 18 ornaments
 
