@@ -1,5 +1,7 @@
 # Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
+[Extra-support remaining collection and femur test (ZIP)](deliverables/Remaining_Ornaments_Extra_Support_A1Mini.zip) · [Print order, risk review and eyelet location](revisions/2026-12-06-extra-support-trays/PRINT_README.md)
+
 [Experimental two-piece infant retry — 0.4 mm nozzle (ZIP)](deliverables/Infant_Cranium_Two_Piece_Trial_04mm.zip) · [Failure investigation and print notes](revisions/2026-12-05-infant-two-piece-trial/PRINT_README.md)
 
 [Infant cranium and coupon — 0.2 mm nozzle alternative (ZIP)](deliverables/Infant_Cranium_Coupon_A1Mini_0.2_Nozzle.zip) · [Print notes and support-path evidence](revisions/2026-12-05-infant-nozzle-02/PRINT_README.md)

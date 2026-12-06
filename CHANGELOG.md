@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-06 — extra-support collection trials
+
+- Recorded the user's second infant print result and clarified that topology PASS does not establish physical printability.
+- Added more-supported five-plate 0.4 mm projects, a separate femur/coupon trial and an alternate tray without a duplicate femur; retained all existing geometry.
+- Screened for central eyelet toolpath intrusions and adjusted the substitute tray after support was detected in the tibia eyelet core; retained the failed experiment and noted the screen's limits.
+- Flagged sampled sub-nozzle features and preserved an annotated rendering of the infant eyelet; no new plate is physically validated.
+
 ## 2026-12-05 — experimental two-piece infant retry
 
 - Recorded a reported 0.4 mm infant print failure around 13%; the cause and physical joint strength remain unresolved.
