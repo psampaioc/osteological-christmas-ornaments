@@ -1,0 +1,15 @@
+{
+  "name": "sphenoid",
+  "rays": 2998,
+  "old_min_mm": 0.4659315098951863,
+  "new_min_mm": 0.036787425169371,
+  "old_below_04": 0,
+  "new_below_04": 3,
+  "added_volume_percent": 2.6275142387797157,
+  "external_shift_p95": 0.1970094602536268,
+  "external_shift_max": 0.4905424925767745,
+  "external_shift_gt_005": 829,
+  "neg_voids_total_mm3": 0,
+  "positive_components": 1,
+  "watertight": true
+}

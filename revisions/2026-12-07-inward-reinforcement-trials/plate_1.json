@@ -1,0 +1,111 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "sacrum",
+        "center_mm": [
+          24.48447979559303,
+          149.36653668452774,
+          21.138053661655476
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 1
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 20.12,
+            "line": "G3 X24.115 Y148.586 I-.162 J.086 E.01402"
+          }
+        }
+      },
+      {
+        "name": "scapula",
+        "center_mm": [
+          85.26431254498566,
+          70.67960338697372,
+          19.081804215527782
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 4
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 18.08,
+            "line": "G1 X84.956 Y70.538 E.00104"
+          }
+        }
+      },
+      {
+        "name": "adult_cranium",
+        "center_mm": [
+          87.09351536873604,
+          122.29117520944057,
+          18.157954256505814
+        ],
+        "axis": [
+          -0.29380005199108505,
+          0.940361123050431,
+          -0.171471534
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "talus",
+        "center_mm": [
+          146.24035211112894,
+          14.499954383789376,
+          22.8614444732666
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "rib_1",
+        "center_mm": [
+          14.499865553508709,
+          54.54692966152079,
+          4.990820428809522
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "fibula",
+        "center_mm": [
+          155.77272813066344,
+          117.3132851983274,
+          3.4617991616684747
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

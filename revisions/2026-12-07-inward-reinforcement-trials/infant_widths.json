@@ -1,0 +1,79 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Support",
+        "segments": 72927,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Outer wall",
+        "segments": 255500,
+        "nominal_width_min_mm": 0.249762,
+        "lt_04_segments": 12871,
+        "lt_04_filament_mm": 39.01576999999945
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Inner wall",
+        "segments": 142405,
+        "nominal_width_min_mm": 0.269412,
+        "lt_04_segments": 5562,
+        "lt_04_filament_mm": 51.62576999999995
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Support interface",
+        "segments": 1523,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Overhang wall",
+        "segments": 2581,
+        "nominal_width_min_mm": 0.224772,
+        "lt_04_segments": 347,
+        "lt_04_filament_mm": 0.8196099999999996
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Internal solid infill",
+        "segments": 2375,
+        "nominal_width_min_mm": 0.345562,
+        "lt_04_segments": 225,
+        "lt_04_filament_mm": 1.67158
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Gap infill",
+        "segments": 95,
+        "nominal_width_min_mm": 0.0720049,
+        "lt_04_segments": 95,
+        "lt_04_filament_mm": 0.16826000000000002
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Top surface",
+        "segments": 72,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_radial_sweep_cleaned.stl",
+        "feature": "Bridge",
+        "segments": 59,
+        "nominal_width_min_mm": 0.435292,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

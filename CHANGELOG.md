@@ -64,3 +64,9 @@
 ## 2026-12-04 — initial production
 
 - Produced a first set using the supplied larger hook. The previous 80 mm femur is preserved privately for comparison.
+
+### 2026-12-07 — inward reinforcement investigation (experimental)
+
+- Preserved a one-piece infant cranium inward-sweep experiment, frontal/side/perspective comparisons, sampled thickness, balance and slicer results. It remains unapproved because sub-0.4 mm regions and support/adhesion concerns persist.
+- Added separate width-aware eyelet support screening and saved rejected support-threshold trials. No production model or print tray was replaced.
+- Recorded rejected generic thickening experiments that modified outside surfaces and did not reliably resolve thin features.

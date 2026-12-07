@@ -1,5 +1,8 @@
 # Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
+> **Latest print-quality investigation (2026-12-07):** The compact trays and inward-reinforced one-piece infant remain experimental. The universal 0.4 mm minimum, eyelet support clearance and infant print reliability are not established. See the [independent reinforcement and eyelet results](revisions/2026-12-07-inward-reinforcement-trials/README.md) before printing.
+
+
 [Four compact plate trials (ZIP)](deliverables/Compact_Ornament_Four_Plate_Trials.zip) · [Print notes and 0.4 mm limitations](revisions/2026-12-07-compact-trials/PRINT_README.md) · [Optional femur test](deliverables/Femur_and_Coupon_Compact_Profile_Test.zip)
 
 > **Eyelet QA correction:** The 2026-12-06 five-plate project’s eyelet screen used incorrect coordinates on plates 2–5. Do not rely on its clearance claim; see [the correction](revisions/2026-12-06-extra-support-trays/EYELET_SCREEN_CORRECTION.md).
