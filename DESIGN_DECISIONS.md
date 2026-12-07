@@ -63,3 +63,7 @@ The 19 other pieces are packed on four separate trial projects, with the infant 
 ## 2026-12-07 — Connections and removable supports
 
 The user's physical test showed a detached infant mandible, attached spine, thin-wall holes and difficult support removal. Added paired jaw connections and small internal junctions; retained prior hub, six braces and visible anatomy. An inward dome liner increased volume by 8.43%; selected over a normal-based alternative with greater sampled outward changes. Rejected a visible scapula reinforcement when its effect was not convincingly demonstrated. A discrete adult skull connection was retained as a digital precaution. The new structures and thinner removable supports require physical testing; plate 03 normal supports and mandible bore need special care.
+
+## 2026-12-07 — complete skull and full pelvis
+
+The user chose a combined adult skull, plus a full pelvis as the tenth ornament. Rather than resize the independently prepared mandible ornament, apply the skull source's registered transform and scale to the original jaw and add paired permanent connections. The full pelvis uses matching original CT left and right hips and sacrum. Its 90 mm width is a provisional ornament-scale choice. Five permanent joint connectors and a v4.1 eyelet preserve recognizability. The initial pelvic eyelet simulation tilted 24.52°; an alternative yielded 3.51° nominal and was selected. The rendered models and the initial experiment remain archived. CAD and suspension simulations do not prove physical strength, fitting or supports.

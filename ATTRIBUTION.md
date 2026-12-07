@@ -15,3 +15,7 @@ Nevit Dilmen, *3DPX-003169 Baby cranium, 13m*, https://commons.wikimedia.org/wik
 ## Other assets
 
 The project's original eyelet and historical hook designs, scripts and documentation use the repository's [MIT license](LICENSE) unless otherwise identified. Third-party anatomical models, derivatives and renders retain their individual terms above; the MIT license does not supersede those terms. The earlier supplied hook is retained as versioned reference. The 20 original third-party meshes are included byte-for-byte in `sources/originals/` with their source-specific terms and provenance; the infant source is renamed without altering its contents.
+
+## Complete-pelvis addition (2026-12-07)
+
+The right hip is a further BoneHub Visible-Human-3d-Models segmentation (Alavi & Asseln, 2026, DOI 10.57967/hf/10464), pinned source and CC BY 4.0 terms as documented in [SOURCES.md](SOURCES.md). The complete-pelvis derivative combines this right hip with the previously attributed left hip and sacrum, preserving common CT registration and adding connectors and an eyelet. The adult complete skull combines the previously attributed BoneHub cranium and mandible with permanent connectors; the standalone jaw ornament eyelet is not included.

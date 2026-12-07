@@ -81,3 +81,9 @@
 
 - Added seven local infant junctions, inward dome liner and one adult inferior junction, preserving archived comparisons.
 - Prepared five A1 mini 0.4 mm 3MF projects with easier-removal support settings; documented remaining mandible-eyelet support risk and lack of physical validation.
+
+## 2026-12-07 — selection of ten and combined adult skull / pelvis
+
+- Preserved source registration to fuse the adult jaw to the cranium with two permanent connections and one eyelet.
+- Added a complete pelvis from matching left and right hip and sacrum meshes, with five permanent anatomical-joint connections and one eyelet.
+- Recorded the ten selected STL candidates; new supported plate layouts and physical testing remain outstanding.

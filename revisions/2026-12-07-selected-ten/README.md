@@ -1,0 +1,7 @@
+# Selection of ten — 2026-12-07
+
+The user selected these ten ornaments: infant cranium, adult cranium **with its mandible permanently joined**, femur, left hip bone, C2, sphenoid, sacrum, T6, L4, and complete pelvis. A standalone mandible and first rib are excluded. The isolated left hip and sacrum intentionally remain separate ornaments in addition to the complete pelvis. All remain trial models; digital checks are not a physical print or strength guarantee.
+
+The [new adult skull](../2026-12-07-adult-complete/README.md) and [full pelvis](../2026-12-07-full-pelvis/README.md) have not yet been sliced into prepared plates. The earlier 20-piece projects still contain unwanted objects and the old adult skull: **do not use those projects as the revised selection**. The previously supplied infant-only 05 project is unchanged and remains the selected infant print, subject to its own trial and support-removal caveats. Configure and inspect supports in Bambu Studio before printing any individual STL; STL files carry no slicer settings. No new optimized plate layout or supported 3MF for the other nine is claimed here.
+
+The [collection ZIP](../../deliverables/SELECTED_TEN_STLS_REVIEW.zip) contains the ten individual STL candidates, front views of the new pieces, and attribution. BoneHub anatomical meshes, including the newly acquired right hip, are CC BY 4.0; the infant cranium derivative is CC BY-SA 3.0. See `ATTRIBUTION.md`.

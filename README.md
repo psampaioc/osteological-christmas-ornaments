@@ -3,6 +3,10 @@
 > **Print status:** The enlarged candidates and their 3MF projects remain digital trials. A universal 0.4 mm minimum, complete eyelet support clearance and physical print reliability have not been established.
 
 
+## Latest: selected ten and complete adult skull / pelvis
+
+The current selection has ten ornaments. See the [selection and download instructions](revisions/2026-12-07-selected-ten/README.md), [complete adult skull](revisions/2026-12-07-adult-complete/README.md), and [complete pelvis](revisions/2026-12-07-full-pelvis/README.md). The two new meshes pass digital geometry and eyelet checks, but they have not been physically tested or packaged into supported print trays. The prior 20-piece trays include unwanted pieces; only the infant-only project remains applicable without changes.
+
 ## Latest: connected infant and easier-removal support trials
 
 The latest five A1 mini projects, 20 STLs, catalogue, engineering results and printing instructions are in the [connected-supports revision](revisions/2026-12-07-connected-supports/README.md). [Printing order and notes](revisions/2026-12-07-connected-supports/PRINT_README.md) · [plates 01–02](deliverables/CONNECTED_120_PLATES_01_02.zip) · [plates 03–05](deliverables/CONNECTED_120_PLATES_03_04_05.zip) · [20 individual STLs](deliverables/CONNECTED_120_20_STLS.zip).
