@@ -1,0 +1,62 @@
+{
+  "method": "Bambu Studio 02.09.02.62 automatic arrange, preserved existing STL poses with adult print orientation; no independent slice of this experiment",
+  "printer": "A1 mini 0.4 mm",
+  "bed_mm": [
+    180,
+    180
+  ],
+  "objects": 20,
+  "plates": [
+    {
+      "plate": 1,
+      "models": [
+        "infant_cranium_13_months_ornament.stl",
+        "mandible_ornament.stl",
+        "sacrum_ornament.stl",
+        "axis_C2_ornament.stl"
+      ]
+    },
+    {
+      "plate": 2,
+      "models": [
+        "scapula_ornament.stl",
+        "adult_cranium_ornament.stl",
+        "hip_bone_ornament.stl",
+        "vertebra_L4_ornament.stl"
+      ]
+    },
+    {
+      "plate": 3,
+      "models": [
+        "talus_ornament.stl",
+        "vertebra_T6_ornament.stl",
+        "calcaneus_ornament.stl",
+        "sphenoid_ornament.stl"
+      ]
+    },
+    {
+      "plate": 4,
+      "models": [
+        "sternum_ornament.stl",
+        "femur_ornament.stl",
+        "tibia_ornament.stl"
+      ]
+    },
+    {
+      "plate": 5,
+      "models": [
+        "clavicle_ornament.stl",
+        "patella_ornament.stl",
+        "atlas_C1_ornament.stl",
+        "rib_1_ornament.stl"
+      ]
+    },
+    {
+      "plate": 6,
+      "models": [
+        "fibula_ornament.stl"
+      ]
+    }
+  ],
+  "interpretation": "6-plate automatic layout is not a proof of minimum or printable approval; infant remains REVIEW"
+}
