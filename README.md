@@ -1,7 +1,19 @@
-# Osteological Christmas ornaments — v4.1 with reinforced infant cranium
+# Osteological Christmas ornaments — 120% trial collection
 
-> **Latest print-quality investigation (2026-12-07):** The compact trays and inward-reinforced one-piece infant remain experimental. The universal 0.4 mm minimum, eyelet support clearance and infant print reliability are not established. See the [independent reinforcement and eyelet results](revisions/2026-12-07-inward-reinforcement-trials/README.md) before printing.
+> **Print status:** The enlarged candidates and their 3MF projects remain digital trials. A universal 0.4 mm minimum, complete eyelet support clearance and physical print reliability have not been established.
 
+
+## Latest: enlarged collection and one-piece infant trial
+
+[Download plates 1–2 (ZIP)](deliverables/120_PERCENT_PLATES_01_02_TRIAL.zip) · [Download plates 3–5 (ZIP)](deliverables/120_PERCENT_PLATES_03_04_05_TRIAL.zip) · [Download all 20 individual STLs (ZIP)](deliverables/120_PERCENT_20_INDIVIDUAL_STLS_TRIAL.zip)
+
+The newest candidates enlarge the anatomy by 20% while retaining a single 5 mm eyelet. The infant cranium has six discreet permanent internal braces and remains one piece. The 20 reimported STL meshes are watertight single volumes; print reliability and support removal still need physical testing. Some cosmetic and structural regions may remain too thin. The five 3MF trial projects, per-piece STLs, catalogue, first-layer evidence and limitations are in the [120% revision](revisions/2026-12-07-120-percent-minimal/README.md); read its [print instructions](revisions/2026-12-07-120-percent-minimal/PRINT_README.md) before use. The prior physical infant test is encouraging, but it does not validate these new files.
+
+![120% trial catalogue](revisions/2026-12-07-120-percent-minimal/renders/catalogue_120_front_trial.png)
+
+## Historical v4.1 releases and trials
+
+The following links and descriptions document earlier sizes, projects and results; they do not describe the 120% candidate.
 
 [Four compact plate trials (ZIP)](deliverables/Compact_Ornament_Four_Plate_Trials.zip) · [Print notes and 0.4 mm limitations](revisions/2026-12-07-compact-trials/PRINT_README.md) · [Optional femur test](deliverables/Femur_and_Coupon_Compact_Profile_Test.zip)
 

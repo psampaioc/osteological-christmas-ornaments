@@ -1,0 +1,6 @@
+{
+  "method": "Support extrusion endpoint bounding boxes compared with neighboring model XY bounding boxes; no z or full arc geometry; overflags and underflags possible",
+  "plates": {
+    "1": []
+  }
+}

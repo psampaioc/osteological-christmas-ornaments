@@ -1,0 +1,122 @@
+[
+  {
+    "plate": 1,
+    "name": "sacrum",
+    "stl_faces": 171772,
+    "slicer_faces": 171772
+  },
+  {
+    "plate": 1,
+    "name": "vertebra_L4",
+    "stl_faces": 82178,
+    "slicer_faces": 82178
+  },
+  {
+    "plate": 1,
+    "name": "talus",
+    "stl_faces": 55034,
+    "slicer_faces": 55034
+  },
+  {
+    "plate": 1,
+    "name": "calcaneus",
+    "stl_faces": 68044,
+    "slicer_faces": 68044
+  },
+  {
+    "plate": 1,
+    "name": "sternum",
+    "stl_faces": 97864,
+    "slicer_faces": 97864
+  },
+  {
+    "plate": 2,
+    "name": "hip_bone",
+    "stl_faces": 234632,
+    "slicer_faces": 234632
+  },
+  {
+    "plate": 2,
+    "name": "axis_C2",
+    "stl_faces": 50422,
+    "slicer_faces": 50422
+  },
+  {
+    "plate": 2,
+    "name": "femur",
+    "stl_faces": 249076,
+    "slicer_faces": 249076
+  },
+  {
+    "plate": 2,
+    "name": "tibia",
+    "stl_faces": 183452,
+    "slicer_faces": 183452
+  },
+  {
+    "plate": 2,
+    "name": "fibula",
+    "stl_faces": 89474,
+    "slicer_faces": 89474
+  },
+  {
+    "plate": 2,
+    "name": "clavicle",
+    "stl_faces": 61432,
+    "slicer_faces": 61432
+  },
+  {
+    "plate": 3,
+    "name": "mandible",
+    "stl_faces": 99504,
+    "slicer_faces": 99504
+  },
+  {
+    "plate": 3,
+    "name": "vertebra_T6",
+    "stl_faces": 57652,
+    "slicer_faces": 57652
+  },
+  {
+    "plate": 3,
+    "name": "adult_cranium",
+    "stl_faces": 629898,
+    "slicer_faces": 629898
+  },
+  {
+    "plate": 3,
+    "name": "patella",
+    "stl_faces": 45526,
+    "slicer_faces": 45526
+  },
+  {
+    "plate": 4,
+    "name": "scapula",
+    "stl_faces": 161658,
+    "slicer_faces": 161658
+  },
+  {
+    "plate": 4,
+    "name": "sphenoid",
+    "stl_faces": 38406,
+    "slicer_faces": 38406
+  },
+  {
+    "plate": 4,
+    "name": "atlas_C1",
+    "stl_faces": 49562,
+    "slicer_faces": 49562
+  },
+  {
+    "plate": 4,
+    "name": "rib_1",
+    "stl_faces": 45846,
+    "slicer_faces": 45846
+  },
+  {
+    "plate": 5,
+    "name": "infant_cranium_13_months",
+    "stl_faces": 695968,
+    "slicer_faces": 695968
+  }
+]

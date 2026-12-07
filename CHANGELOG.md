@@ -70,3 +70,9 @@
 - Preserved a one-piece infant cranium inward-sweep experiment, frontal/side/perspective comparisons, sampled thickness, balance and slicer results. It remains unapproved because sub-0.4 mm regions and support/adhesion concerns persist.
 - Added separate width-aware eyelet support screening and saved rejected support-threshold trials. No production model or print tray was replaced.
 - Recorded rejected generic thickening experiments that modified outside surfaces and did not reliably resolve thin features.
+
+### 2026-12-07 — 120% anatomy and minimal internal infant braces (digital trial)
+
+- Reconstructed and uniformly enlarged all 20 source anatomies by 20%; kept the closed eyelets at 5 mm. Preserved previous sizes and revisions.
+- Added six discreet, permanent internal braces to the one-piece infant candidate and a small thread-access correction; recorded the geometry, images, physical test history and limits.
+- Prepared four A1 mini trial projects for the other 19 and one separate infant project; recorded nozzle, support, plate, line-width and eyelet screening evidence. The projects are not physically certified.

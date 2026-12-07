@@ -86,3 +86,7 @@ Thumbs.db
 # Python caches inside versioned revision folders
 **/__pycache__/
 **/*.py[cod]
+
+# Full 120% collection archive exceeds GitHub's 100 MiB per-file limit;
+# its split download archives and every individual 3MF/STL are tracked.
+/deliverables/120_PERCENT_5_PLATES_COMPLETE_TRIAL.zip

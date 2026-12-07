@@ -1,0 +1,118 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "hip_bone",
+        "center_mm": [
+          14.82052300976325,
+          129.8529793947932,
+          21.29052398209383
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 12
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 20.24,
+            "line": "G2 X14.78 Y129.364 I-.366 J.163 E.00992"
+          }
+        }
+      },
+      {
+        "name": "axis_C2",
+        "center_mm": [
+          119.69054338519973,
+          141.8944353087797,
+          44.037605193749805
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 1
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 43.04,
+            "line": "G3 X120.069 Y141.329 I-.095 J-.013 E.00743"
+          }
+        }
+      },
+      {
+        "name": "femur",
+        "center_mm": [
+          68.10557465519994,
+          98.87828528761597,
+          5.212333476282557
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 16
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 4.16,
+            "line": "G1 X67.992 Y98.39 E.00076"
+          }
+        }
+      },
+      {
+        "name": "tibia",
+        "center_mm": [
+          82.50543365478515,
+          29.054266966106887,
+          7.8604727151611336
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "fibula",
+        "center_mm": [
+          72.2779306814971,
+          62.41171371834106,
+          4.154158900634737
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          153.1202569738159,
+          56.357661919707354,
+          12.016954161268556
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}
