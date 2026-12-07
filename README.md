@@ -1,5 +1,9 @@
 # Osteological Christmas ornaments — v4.1 with reinforced infant cranium
 
+[Four compact plate trials (ZIP)](deliverables/Compact_Ornament_Four_Plate_Trials.zip) · [Print notes and 0.4 mm limitations](revisions/2026-12-07-compact-trials/PRINT_README.md) · [Optional femur test](deliverables/Femur_and_Coupon_Compact_Profile_Test.zip)
+
+> **Eyelet QA correction:** The 2026-12-06 five-plate project’s eyelet screen used incorrect coordinates on plates 2–5. Do not rely on its clearance claim; see [the correction](revisions/2026-12-06-extra-support-trays/EYELET_SCREEN_CORRECTION.md).
+
 [Extra-support remaining collection and femur test (ZIP)](deliverables/Remaining_Ornaments_Extra_Support_A1Mini.zip) · [Print order, risk review and eyelet location](revisions/2026-12-06-extra-support-trays/PRINT_README.md)
 
 [Experimental two-piece infant retry — 0.4 mm nozzle (ZIP)](deliverables/Infant_Cranium_Two_Piece_Trial_04mm.zip) · [Failure investigation and print notes](revisions/2026-12-05-infant-two-piece-trial/PRINT_README.md)

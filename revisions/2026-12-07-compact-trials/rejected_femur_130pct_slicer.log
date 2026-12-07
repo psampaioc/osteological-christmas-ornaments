@@ -1,0 +1,7 @@
+[2026-12-07 13:54:46.999484] [0x00007fa8ce6b16c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:54:46.999553] [0x00007fa8ce6b16c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:54:48.362297] [0x00007fa8ce6b16c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:54:48.362399] [0x00007fa8ce6b16c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[2026-12-07 13:54:54.152632] [0x00007fa8ce6b16c0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65544, description: Wayland: Failed to connect to display
+[2026-12-07 13:54:54.152651] [0x00007fa8ce6b16c0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65544

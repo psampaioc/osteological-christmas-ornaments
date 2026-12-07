@@ -1,0 +1,112 @@
+{
+  "method": "plate-local coordinates; coarse extrusion centerline screen, radial < 0.65 mm, axial < 0.8 mm; G2/G3 sampled along arcs; no nozzle width, no physical testing",
+  "plates": {
+    "1": [
+      {
+        "name": "hip_bone",
+        "center_mm": [
+          21.618185422266283,
+          135.3636763243129,
+          17.742102710690574
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "axis_C2",
+        "center_mm": [
+          106.99413397942517,
+          133.58601569419008,
+          36.69800434356674
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "vertebra_L4",
+        "center_mm": [
+          81.37212966018876,
+          18.81644815472211,
+          28.862109936245492
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "calcaneus",
+        "center_mm": [
+          14.499976577638858,
+          20.044775532812167,
+          21.647025193354033
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "tibia",
+        "center_mm": [
+          68.21050279905481,
+          123.823400949575,
+          6.511070533307912
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "patella",
+        "center_mm": [
+          123.88885521680918,
+          31.616934502205744,
+          6.334638899512787
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "atlas_C1",
+        "center_mm": [
+          118.38575355062154,
+          83.42526295293119,
+          26.291879403331087
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

@@ -19,6 +19,12 @@ Use a flexible 0.4–0.8 mm thread model and re-evaluate the fused mass and equi
 3. The A1 mini envelope is 180 × 180 × 180 mm with a stock 0.4 mm nozzle. Screen the 2 mm depth and fine rounded edges for 0.12 mm layers. Inspect actual toolpaths only when a compatible slicer is available; distinguish geometric screening from a physical print, hole-fit, load or hanging test.
 4. Provide all 20 individual STLs, one coupon, comparison images, close-ups, catalogue and validation report in a verified ZIP. All ornaments are designed as single fused pieces; supports may require removal. Clearly identify structural concerns and sampling limitations.
 
+## Plate-local and thickness verification
+
+A nozzle diameter or minimum-bead setting is not proof of a minimum physical wall thickness. Record whether the model geometry was actually reinforced, whether features can be omitted or widened, the nominal G-code line-width evidence, and which details remain untested. Do not mark the infant cranium or any print physically approved without a physical test.
+
+When checking eyelet paths in a multi-plate project, transform model and toolpaths into the same plate-local coordinates before comparing them. The 2026-12-06 five-plate centerline report did not do this for plates 2–5 and its no-hit claim is withdrawn; see `revisions/2026-12-06-extra-support-trays/EYELET_SCREEN_CORRECTION.md`. A centerline-only screen ignores bead width and is never a full hole-fit or support-removal test. Preserve rejected slicing experiments and geometry errors; a success exit code does not erase internal log errors. Treat headless results as digital trials, inspect actual slicer Preview when available, and do not claim physical validation.
+
 ## Repository and engineering record
 
 Keep prior v4 and hook STLs, code and images archived under `revisions/`. Commit license-compatible source meshes under `sources/originals/`, current STLs under `assets/ornaments/`, and the current package under `deliverables/` when GitHub accepts it with source-specific CC BY and CC BY-SA attribution in `ATTRIBUTION.md`; keep any restricted data private. Update the existing draft PR without merging.

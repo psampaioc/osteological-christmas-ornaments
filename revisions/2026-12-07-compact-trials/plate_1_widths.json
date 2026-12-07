@@ -1,0 +1,551 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Support",
+        "segments": 59997,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 80524,
+        "nominal_width_min_mm": 0.373712,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.0015799999999999998
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Support",
+        "segments": 52238,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Support interface",
+        "segments": 1045,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Brim",
+        "segments": 83,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 148993,
+        "nominal_width_min_mm": 0.325822,
+        "lt_04_segments": 272,
+        "lt_04_filament_mm": 1.9637900000000001
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 180477,
+        "nominal_width_min_mm": 0.312032,
+        "lt_04_segments": 450,
+        "lt_04_filament_mm": 5.2097799999999985
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Bottom surface",
+        "segments": 13,
+        "nominal_width_min_mm": 0.53588,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Support",
+        "segments": 9963,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 8192,
+        "nominal_width_min_mm": 0.392592,
+        "lt_04_segments": 4,
+        "lt_04_filament_mm": 0.03412
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Support",
+        "segments": 23507,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 28293,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Support",
+        "segments": 51111,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 50350,
+        "nominal_width_min_mm": 0.416362,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Support",
+        "segments": 21832,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Support interface",
+        "segments": 1991,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 21547,
+        "nominal_width_min_mm": 0.417812,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 15028,
+        "nominal_width_min_mm": 0.405332,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 2003,
+        "nominal_width_min_mm": 0.344443,
+        "lt_04_segments": 7,
+        "lt_04_filament_mm": 0.004790000000000001
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Bridge",
+        "segments": 597,
+        "nominal_width_min_mm": 0.40001,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 32316,
+        "nominal_width_min_mm": 0.267768,
+        "lt_04_segments": 3133,
+        "lt_04_filament_mm": 33.59925999999992
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 445,
+        "nominal_width_min_mm": 0.392762,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.02478
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 9722,
+        "nominal_width_min_mm": 0.348612,
+        "lt_04_segments": 11,
+        "lt_04_filament_mm": 0.10109
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 37895,
+        "nominal_width_min_mm": 0.421862,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 309,
+        "nominal_width_min_mm": 0.414222,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 69789,
+        "nominal_width_min_mm": 0.315892,
+        "lt_04_segments": 180,
+        "lt_04_filament_mm": 1.9251799999999983
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 329,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 1710,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 95270,
+        "nominal_width_min_mm": 0.339502,
+        "lt_04_segments": 26,
+        "lt_04_filament_mm": 0.03393
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Support interface",
+        "segments": 248,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 11332,
+        "nominal_width_min_mm": 0.268121,
+        "lt_04_segments": 967,
+        "lt_04_filament_mm": 10.734309999999994
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 16074,
+        "nominal_width_min_mm": 0.266854,
+        "lt_04_segments": 1340,
+        "lt_04_filament_mm": 15.773570000000003
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 5595,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 3162,
+        "nominal_width_min_mm": 0.345392,
+        "lt_04_segments": 210,
+        "lt_04_filament_mm": 3.1509399999999994
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 4921,
+        "nominal_width_min_mm": 0.327735,
+        "lt_04_segments": 841,
+        "lt_04_filament_mm": 14.67771999999997
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Support interface",
+        "segments": 157,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 31446,
+        "nominal_width_min_mm": 0.257126,
+        "lt_04_segments": 4246,
+        "lt_04_filament_mm": 55.17936000000021
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Support interface",
+        "segments": 462,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Support interface",
+        "segments": 833,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 12195,
+        "nominal_width_min_mm": 0.268793,
+        "lt_04_segments": 1924,
+        "lt_04_filament_mm": 20.14253999999996
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 439,
+        "nominal_width_min_mm": 0.0733983,
+        "lt_04_segments": 438,
+        "lt_04_filament_mm": 0.8408600000000008
+      },
+      {
+        "name": "adult_cranium_ornament.stl",
+        "feature": "Top surface",
+        "segments": 361,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 5534,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 1050,
+        "nominal_width_min_mm": 0.366288,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.00216
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 6395,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 32635,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 12523,
+        "nominal_width_min_mm": 0.292695,
+        "lt_04_segments": 2283,
+        "lt_04_filament_mm": 27.986169999999962
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Bridge",
+        "segments": 669,
+        "nominal_width_min_mm": 0.4075,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 7994,
+        "nominal_width_min_mm": 0.262516,
+        "lt_04_segments": 1061,
+        "lt_04_filament_mm": 12.040579999999991
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Bridge",
+        "segments": 413,
+        "nominal_width_min_mm": 0.40554,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 253,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 15227,
+        "nominal_width_min_mm": 0.254817,
+        "lt_04_segments": 3688,
+        "lt_04_filament_mm": 60.671040000000126
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 28730,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 1331,
+        "nominal_width_min_mm": 0.309772,
+        "lt_04_segments": 171,
+        "lt_04_filament_mm": 2.873160000000001
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Top surface",
+        "segments": 19,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 24,
+        "nominal_width_min_mm": 0.0776327,
+        "lt_04_segments": 24,
+        "lt_04_filament_mm": 0.06880000000000001
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Top surface",
+        "segments": 63,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 25,
+        "nominal_width_min_mm": 0.0734635,
+        "lt_04_segments": 25,
+        "lt_04_filament_mm": 0.038079999999999996
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 44216,
+        "nominal_width_min_mm": 0.254632,
+        "lt_04_segments": 7539,
+        "lt_04_filament_mm": 93.93487000000013
+      },
+      {
+        "name": "fibula_ornament.stl",
+        "feature": "Bridge",
+        "segments": 29,
+        "nominal_width_min_mm": 0.41608,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 415,
+        "nominal_width_min_mm": 0.0737982,
+        "lt_04_segments": 413,
+        "lt_04_filament_mm": 0.7020000000000004
+      },
+      {
+        "name": "rib_1_ornament.stl",
+        "feature": "Top surface",
+        "segments": 308,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 154,
+        "nominal_width_min_mm": 0.0748876,
+        "lt_04_segments": 152,
+        "lt_04_filament_mm": 0.31011999999999995
+      },
+      {
+        "name": "sacrum_ornament.stl",
+        "feature": "Top surface",
+        "segments": 87,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "scapula_ornament.stl",
+        "feature": "Bridge",
+        "segments": 35,
+        "nominal_width_min_mm": 0.44391,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Bridge",
+        "segments": 56,
+        "nominal_width_min_mm": 0.42502,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 4,
+        "nominal_width_min_mm": 0.0812914,
+        "lt_04_segments": 4,
+        "lt_04_filament_mm": 0.0036
+      },
+      {
+        "name": "talus_ornament.stl",
+        "feature": "Top surface",
+        "segments": 13,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

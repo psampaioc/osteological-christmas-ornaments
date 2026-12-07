@@ -1,0 +1,22 @@
+{
+  "method": "coarse extrusion centerline screen, radial < 0.65 mm, axial < 0.8 mm; G2/G3 sampled along arcs; no nozzle width, no physical testing",
+  "plates": {
+    "1": [
+      {
+        "name": "infant_upper",
+        "center_mm": [
+          103.62752506108883,
+          63.244107210368455,
+          16.762900000598144
+        ],
+        "axis": [
+          0.995926577,
+          -0.0901679166,
+          0.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

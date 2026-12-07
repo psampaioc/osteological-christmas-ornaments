@@ -1,3 +1,5 @@
+> **Correction, 2026-12-07:** The five-plate eyelet screen had a coordinate-system error for plates 2–5; its clearance claim is withdrawn. See [the correction](EYELET_SCREEN_CORRECTION.md). The original ZIP retains its historical report.
+
 # Remaining ornaments — extra-support test and trays
 
 These are **digitally sliced test projects, not physically approved prints**. The first and second infant-cranium print attempts demonstrated that the model can fail or deform even when it slices. Do not assume the rest will all print correctly on the first attempt. The adult cranium, atlas C1, vertebra T6 and sphenoid have sampled details below 0.4 mm; other thin or slender features can also break or be omitted. The femur, tibia and solid foot bones have thicker sampled sections, but still need physical testing. `print_risk_summary.csv` contains the sampled data; it is not an exhaustive minimum-thickness measurement.

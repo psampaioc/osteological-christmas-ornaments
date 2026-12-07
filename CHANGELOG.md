@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 — compact plate and thickness trials
+
+- Packed the 19 other ornaments into three separately sliced, supported plates and kept the previously unsuccessful infant as an unproven fourth, two-piece trial.
+- Tested a 0.4 mm nominal minimum-wall setting and documented remaining sub-0.4 mm nominal paths; no universal geometry thickness or physical printability is claimed.
+- Corrected the 2026-12-06 multi-plate eyelet-screen coordinate error and retained the rejected experiments and prior outputs.
+
 ## 2026-12-06 — extra-support collection trials
 
 - Recorded the user's second infant print result and clarified that topology PASS does not establish physical printability.
