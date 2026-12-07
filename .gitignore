@@ -82,3 +82,7 @@ Thumbs.db
 !sources/originals/*.stl
 !deliverables/
 !deliverables/*.zip
+
+# Python caches inside versioned revision folders
+**/__pycache__/
+**/*.py[cod]
