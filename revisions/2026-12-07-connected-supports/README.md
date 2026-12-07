@@ -1,0 +1,23 @@
+# 120% collection — internal connections and removable-support trial
+
+This revision responds to the user's photographs of the earlier infant test: its jaw fell off, spinal column remained attached, skull walls showed holes and temporary supports were hard to remove. The eyelet is visible on the crown in the user's photo. Exact settings of that physical print are not independently established. The 120% revision here has not been physically printed.
+
+[Print instructions and five-plate inventory](PRINT_README.md) · [20 individual STLs](ornaments/) · [Five 3MF projects](plate_trials/) · [Same-scale catalogue](renders/catalogue_front.png) · [Internal connection render](renders/infant_permanent_connections.png) · [Reimport checks](qa/reimport_checks.json)
+
+## Minimal anatomical changes
+
+The previous 120% model and its six 1.6 mm internal braces and 4 mm hub are preserved. Seven local rounded unions join the jaw (two 2.5 mm diameter connectors), posterior base (two 2.2 mm), spine (two 2.4 mm), and one cranial area (2 mm). Together they add 23.27 mm³; before the liner the extents were unchanged. The previously printed physical spine was already attached; these small additions are not proof it needed correction. The seven-joint, no-liner variant is in `previous/`, and the 120% baseline is in the preceding revision.
+
+To address holes in the physical dome, an inward sweep restricted to the cranium and guarded around the eyelet adds 1037.57 mm³ (8.43% versus the seven-joint input). A tiny disconnected shard was removed and tiny enclosed voids filled; source volume loss after boolean comparison was approximately 0.000002 mm³. Its bounds including eyelet remain 44.24 × 67.95 × 64.40 mm. Outer appearance was compared in three rendered views; see `renders/infant_baseline_*` and `renders/infant_liner_trial_*`. In 2,666 sampled outward-facing dome rays, samples under 0.4 mm fell from 43 to 10 and the fifth percentile normal chord rose from 0.589 to 0.923 mm. One sampled exterior moved over 0.05 mm (0.093 mm). These measurements do not certify every wall, corner, unsupported span, or any physical result. A normal-based alternative was assessed separately and rejected in favour of less outward change.
+
+A small 3.3 mm diameter, 7.89 mm long local connector was also added to an adult cranium inferior region (net +31.01 mm³) after a coarse eroded-voxel test indicated a fragile connection; this is a digital precaution. A conspicuous scapula test was rejected and the pre-existing scapula retained. Other meshes retain the previous 120% anatomy. Sampling-based voxel erosion cannot prove a physical failure or guarantee strength. Thin cosmetic and functional detail remains and there is no universal minimum-wall certification.
+
+## Validation and print limitations
+
+All 20 reimported STL files are one watertight, consistently oriented positive volume with no non-two-face edges, and their 1.99 mm bore and 0.8 mm × 20 mm thread-corridor CAD probes have intersection below 0.0001 mm³. The seven infant connector regions have model extrusion paths in the new slice, but this test includes underlying mesh and does not prove bonding or durability. The liner candidate's calculated flexible-thread equilibrium rotation is about 11.6° under the recorded assumptions; aesthetics and real infill may differ.
+
+All five 3MF files were CRC checked, contain parseable model settings and sliced in Bambu Studio 02.09.02.62 for A1 mini, 0.4 mm nozzle, 0.12 mm layers, generic PLA and Textured PEI. Slicer returned success without geometric warning; headless Wayland display warnings were logged. The requested infant brim was not separately identified; check in Preview. Approximate plate-local bore screens found no possible paths in the 0.8 mm core except 43 flagged support segments for the separate mandible on plate 03 (may include false positives). The CAD bore is open; check or carefully remove support. Simplified support-versus-neighbour XY bounding-box screens found no crossings in plates 01–04, but ignore 3D and full arc geometry. The screens are not proof of hole clearance, adhesion, support removal, load capacity or final surface finish. See `PRINT_README.md` and `qa/`.
+
+## Reproduction and history
+
+Recorded experiment scripts under `scripts/` use the checkout and `/workspace/scratch/connection-audit` paths used in this Cloud session. They are research records rather than a portable one-command rebuild; dependencies and source provenance are in the repository. Preserve all earlier revisions and raw measurements. This revision does not download anatomy or replace archived assets. All derivatives retain source attribution and applicable share-alike terms in `ATTRIBUTION.md`.

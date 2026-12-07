@@ -1,0 +1,423 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 10011,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 5166,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 46053,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 18804,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Support transition",
+        "segments": 2708,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 634,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 187082,
+        "nominal_width_min_mm": 0.311636,
+        "lt_04_segments": 250,
+        "lt_04_filament_mm": 2.1835
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 226692,
+        "nominal_width_min_mm": 0.320452,
+        "lt_04_segments": 345,
+        "lt_04_filament_mm": 3.8848400000000023
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Bottom surface",
+        "segments": 7,
+        "nominal_width_min_mm": 0.55506,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 3137,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Support transition",
+        "segments": 11,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 3583,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 152,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 28227,
+        "nominal_width_min_mm": 0.449992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 17949,
+        "nominal_width_min_mm": 0.2985,
+        "lt_04_segments": 3,
+        "lt_04_filament_mm": 3.0000000000000004e-05
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Bottom surface",
+        "segments": 15,
+        "nominal_width_min_mm": 0.5559,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 2265,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 11342,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Support transition",
+        "segments": 52,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 37,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 73348,
+        "nominal_width_min_mm": 0.317452,
+        "lt_04_segments": 118,
+        "lt_04_filament_mm": 1.33124
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 54745,
+        "nominal_width_min_mm": 0.416462,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 41859,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 2640,
+        "nominal_width_min_mm": 0.301072,
+        "lt_04_segments": 9,
+        "lt_04_filament_mm": 0.006690000000000001
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 833,
+        "nominal_width_min_mm": 0.40021,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 46713,
+        "nominal_width_min_mm": 0.262339,
+        "lt_04_segments": 3969,
+        "lt_04_filament_mm": 44.918270000000106
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 1228,
+        "nominal_width_min_mm": 0.301617,
+        "lt_04_segments": 3,
+        "lt_04_filament_mm": 0.00134
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 299,
+        "nominal_width_min_mm": 0.41126,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 12824,
+        "nominal_width_min_mm": 0.253977,
+        "lt_04_segments": 1347,
+        "lt_04_filament_mm": 22.148209999999963
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 454,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 13133,
+        "nominal_width_min_mm": 0.28338,
+        "lt_04_segments": 1860,
+        "lt_04_filament_mm": 24.406259999999968
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 43,
+        "nominal_width_min_mm": 0.42047,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 52561,
+        "nominal_width_min_mm": 0.356432,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.0008500000000000001
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 608,
+        "nominal_width_min_mm": 0.381204,
+        "lt_04_segments": 1,
+        "lt_04_filament_mm": 0.00066
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 17330,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 34740,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 69376,
+        "nominal_width_min_mm": 0.252762,
+        "lt_04_segments": 10133,
+        "lt_04_filament_mm": 155.59464000000003
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 15009,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 12990,
+        "nominal_width_min_mm": 0.326367,
+        "lt_04_segments": 1721,
+        "lt_04_filament_mm": 19.968829999999958
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 566,
+        "nominal_width_min_mm": 0.0737097,
+        "lt_04_segments": 565,
+        "lt_04_filament_mm": 1.2269500000000009
+      },
+      {
+        "name": "adult_cranium_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 469,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 23106,
+        "nominal_width_min_mm": 0.267931,
+        "lt_04_segments": 5533,
+        "lt_04_filament_mm": 91.99554999999992
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 14893,
+        "nominal_width_min_mm": 0.263412,
+        "lt_04_segments": 2634,
+        "lt_04_filament_mm": 60.02624000000007
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 60,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 39,
+        "nominal_width_min_mm": 0.0809112,
+        "lt_04_segments": 39,
+        "lt_04_filament_mm": 0.09639999999999999
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 23022,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Support transition",
+        "segments": 368,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 22848,
+        "nominal_width_min_mm": 0.265099,
+        "lt_04_segments": 4419,
+        "lt_04_filament_mm": 56.780040000000234
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 160,
+        "nominal_width_min_mm": 0.42454,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 1,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 6,
+        "nominal_width_min_mm": 0.0854323,
+        "lt_04_segments": 6,
+        "lt_04_filament_mm": 0.00496
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 2,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

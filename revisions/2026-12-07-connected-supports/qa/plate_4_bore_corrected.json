@@ -1,0 +1,67 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "scapula",
+        "center_mm": [
+          37.07092551451011,
+          83.09463516084853,
+          22.898163080103068
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          125.58341291741944,
+          49.28535866367575,
+          18.483178407296585
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "atlas_C1",
+        "center_mm": [
+          131.67986380235544,
+          128.96386892335437,
+          31.550256026936758
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "rib_1",
+        "center_mm": [
+          53.724280471947296,
+          163.55167317529697,
+          5.988984702571427
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

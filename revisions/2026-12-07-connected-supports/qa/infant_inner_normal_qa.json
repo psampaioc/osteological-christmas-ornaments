@@ -1,0 +1,39 @@
+{
+  "source_volume_mm3": 12304.701540116555,
+  "result_volume_mm3": 13953.043022262946,
+  "added_mm3": 1648.3414821463903,
+  "removed_mm3": 0.00018168047395287582,
+  "probes_mm3": [
+    0,
+    0.0
+  ],
+  "valid_rays": 9320,
+  "dome_rays": 3503,
+  "external_shift_gt_005_count": 1787,
+  "external_shift_max_mm": 1.867672988152501,
+  "external_shift_p99_mm": 0.5098429051019898,
+  "dome_old_below_04": 57,
+  "dome_new_below_04": 28,
+  "dome_old_p05_mm": 0.6260098246984345,
+  "dome_new_p05_mm": 1.0142868990096632,
+  "integrity": {
+    "vertices": 350734,
+    "faces": 702128,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 13953.043022262946,
+    "surface_area_mm2": 21817.669318596178,
+    "extents_mm": [
+      44.238813400268555,
+      67.95080947875977,
+      64.39507675170898
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "elapsed": 118.68020844459534
+}

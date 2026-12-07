@@ -1,0 +1,31 @@
+{
+  "source_volume_mm3": 12304.701540116555,
+  "result_volume_mm3": 13342.27592930531,
+  "added_mm3": 1037.5743891887541,
+  "source_removed_mm3": 1.562268910978067e-06,
+  "probes_mm3": [
+    0,
+    0.0
+  ],
+  "integrity": {
+    "vertices": 394427,
+    "faces": 789586,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 13342.27592930531,
+    "surface_area_mm2": 21569.279879902468,
+    "extents_mm": [
+      44.238813400268555,
+      67.95080947875977,
+      64.39507675170898
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "method": "Keep the largest positive watertight shell, discarding a disconnected 0.385 mm3 positive shard and filling tiny enclosed negative cavities totaling under 0.01 mm3; then reimport and compare original geometry.",
+  "elapsed": 14.381691217422485
+}

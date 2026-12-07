@@ -1,0 +1,155 @@
+{
+  "source_sha256": "c6582274833ceede8f296b1c22df662e5facc3f702d8f1dd686c17a8962ba3c8",
+  "baseline_volume_mm3": 14864.748905768347,
+  "result_volume_mm3": 14870.845344794994,
+  "added_mm3": 6.096439026647204,
+  "source_material_removed_mm3": 5.2991353971520994e-08,
+  "rod_radius_mm": 1.65,
+  "rod_length_mm": 1.341640786499877,
+  "rod_overlap_mm3": 23.511297395429608,
+  "endpoints": [
+    [
+      -10.434853363037057,
+      -18.24656143188468,
+      -18.326846313476537
+    ],
+    [
+      -11.034853363037058,
+      -17.046561431884676,
+      -18.326846313476537
+    ]
+  ],
+  "source_extents_mm": [
+    61.40248489379883,
+    81.5999984741211,
+    64.05731964111328
+  ],
+  "result_extents_mm": [
+    61.40248489379883,
+    81.5999984741211,
+    64.05731964111328
+  ],
+  "bore_thread_obstruction_mm3": [
+    0,
+    0
+  ],
+  "integrity": {
+    "vertices": 81097,
+    "faces": 162194,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 14870.845344794994,
+    "surface_area_mm2": 9575.086075104933,
+    "extents_mm": [
+      61.40248489379883,
+      81.5999984741211,
+      64.05731964111328
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "thread_balance": {
+    "model": "0.4\u20130.8 mm flexible thread, contact on top of inner bore; no rigid branch",
+    "thread_diameter_mm": [
+      0.4,
+      0.8
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 8617.57746759444,
+        "infill_equivalent_volume_mm3": 625.3267877200556,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 11.461201276589975,
+        "estimated_center_of_mass_mm": [
+          -3.2731716569357454,
+          -1.4829263827113406,
+          -3.114878966898903
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 8617.57746759444,
+        "infill_equivalent_volume_mm3": 1250.6535754401111,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 12.236606493362842,
+        "estimated_center_of_mass_mm": [
+          -3.0664540850271034,
+          -1.3868358185441507,
+          -2.9187078073643784
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 8617.57746759444,
+        "infill_equivalent_volume_mm3": 1875.9803631601662,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 13.012011710135711,
+        "estimated_center_of_mass_mm": [
+          -2.884373730979511,
+          -1.3021976149185437,
+          -2.7459169127530645
+        ]
+      }
+    ],
+    "nominal_contact_point_mm": [
+      -3.224786246460664,
+      21.80056,
+      -5.978683212816856
+    ],
+    "nominal_center_of_mass_mm": [
+      -3.0664540850271034,
+      -1.3868358185441507,
+      -2.9187078073643784
+    ],
+    "nominal_initial_3d_rotation_deg": 7.527664220527563,
+    "max_3d_rotation_deg": 9.002521120666705,
+    "max_long_axis_inclination_deg": 1.0923456365945652,
+    "minimum_initial_vertical_drop_mm": 23.097745052025164,
+    "scenarios": 27,
+    "equilibrium_transform_4x4": [
+      [
+        0.9913817236226167,
+        0.023770883599707325,
+        0.12883021058718688,
+        0.2242243440428564
+      ],
+      [
+        -0.006769523077764683,
+        0.9913817236226167,
+        -0.13082985754157714,
+        -0.6161372866735952
+      ],
+      [
+        -0.13082985754157714,
+        0.12883021058718688,
+        0.9829986394780573,
+        -3.3321148096926745
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "assumptions": "Single flexible-thread support at inner upper bore; \u00b10.1 mm lateral, \u00b10.4 mm through-hole contact; shell-equivalent + 10\u201330% infill; no friction, knot, supports, or material distortion modelled."
+  },
+  "elapsed_seconds": 13.41
+}

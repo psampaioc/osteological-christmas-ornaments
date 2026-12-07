@@ -76,3 +76,8 @@
 - Reconstructed and uniformly enlarged all 20 source anatomies by 20%; kept the closed eyelets at 5 mm. Preserved previous sizes and revisions.
 - Added six discreet, permanent internal braces to the one-piece infant candidate and a small thread-access correction; recorded the geometry, images, physical test history and limits.
 - Prepared four A1 mini trial projects for the other 19 and one separate infant project; recorded nozzle, support, plate, line-width and eyelet screening evidence. The projects are not physically certified.
+
+## 2026-12-07 — 120% connected supports, print trial
+
+- Added seven local infant junctions, inward dome liner and one adult inferior junction, preserving archived comparisons.
+- Prepared five A1 mini 0.4 mm 3MF projects with easier-removal support settings; documented remaining mandible-eyelet support risk and lack of physical validation.

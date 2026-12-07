@@ -3,7 +3,15 @@
 > **Print status:** The enlarged candidates and their 3MF projects remain digital trials. A universal 0.4 mm minimum, complete eyelet support clearance and physical print reliability have not been established.
 
 
-## Latest: enlarged collection and one-piece infant trial
+## Latest: connected infant and easier-removal support trials
+
+The latest five A1 mini projects, 20 STLs, catalogue, engineering results and printing instructions are in the [connected-supports revision](revisions/2026-12-07-connected-supports/README.md). [Printing order and notes](revisions/2026-12-07-connected-supports/PRINT_README.md) · [plates 01–02](deliverables/CONNECTED_120_PLATES_01_02.zip) · [plates 03–05](deliverables/CONNECTED_120_PLATES_03_04_05.zip) · [20 individual STLs](deliverables/CONNECTED_120_20_STLS.zip).
+
+The infant jaw has additional local connections and its dome has an inward liner. The 20 STLs pass digital reimport checks, but this revision has **not** been physically tested. Thin details may fail and supports may be difficult to remove; plate 03's mandible bore has possible support paths. Review the project before printing and test the infant first.
+
+![Current collection catalogue](revisions/2026-12-07-connected-supports/renders/catalogue_front.png)
+
+## Earlier: enlarged collection and one-piece infant trial
 
 [Download plates 1–2 (ZIP)](deliverables/120_PERCENT_PLATES_01_02_TRIAL.zip) · [Download plates 3–5 (ZIP)](deliverables/120_PERCENT_PLATES_03_04_05_TRIAL.zip) · [Download all 20 individual STLs (ZIP)](deliverables/120_PERCENT_20_INDIVIDUAL_STLS_TRIAL.zip)
 
