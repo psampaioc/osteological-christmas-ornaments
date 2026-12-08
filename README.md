@@ -3,6 +3,10 @@
 > **Print status:** The enlarged candidates and their 3MF projects remain digital trials. A universal 0.4 mm minimum, complete eyelet support clearance and physical print reliability have not been established.
 
 
+## Downloads em arquivos menores
+
+Para facilitar o download, as cinco bandejas também estão disponíveis em [um ZIP apenas com os projetos 3MF](deliverables/EIGHT_5_BANDEJAS_3MF.zip) ou separadamente: [01 — crânio infantil](deliverables/EIGHT_BANDEJA_01.zip) · [02 — fêmur e clavícula](deliverables/EIGHT_BANDEJA_02.zip) · [03 — C2, T6 e esfenoide](deliverables/EIGHT_BANDEJA_03.zip) · [04 — bacia](deliverables/EIGHT_BANDEJA_04.zip) · [05 — crânio adulto](deliverables/EIGHT_BANDEJA_05.zip). Cada ZIP inclui instruções e o 3MF correspondente; os modelos e parâmetros são os mesmos da revisão já avaliada. As verificações são digitais, não garantia de impressão física.
+
 ## Latest: eight-ornament supported trials
 
 The current selection is infant cranium, complete adult skull, full pelvis, sphenoid, C2, T6, femur and clavicle. Five projects and eight STL candidates, comparison renders, engineering QA and [print instructions](revisions/2026-12-08-eight-ornaments/PRINT_README.md) are in the [eight-ornament revision](revisions/2026-12-08-eight-ornaments/README.md). [Download plates 01–03](deliverables/EIGHT_PLATES_01_03_TRIAL.zip) · [plates 04–05](deliverables/EIGHT_PLATES_04_05_TRIAL.zip) · [eight individual STLs](deliverables/EIGHT_STLS_TRIAL.zip). The earlier ten-piece selection and 20-piece projects are historical. The new adult jaw reinforcement and all new trays are digitally screened but physically untested; thin features and support removal remain risks.

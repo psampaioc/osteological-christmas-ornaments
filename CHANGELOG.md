@@ -93,3 +93,7 @@
 - Updated the collection to two crania, complete pelvis, sphenoid, two distinct vertebrae, femur and clavicle.
 - Added a third internal adult jaw connection and documented sampled thickness, digital erosion and rejected T6 tip reinforcements.
 - Sliced five A1 mini 0.4 mm projects with tree supports and documented retained thin-feature, first-layer and physical-testing risks.
+
+## 2026-12-08 — smaller download archives
+
+- Added verified individual plate ZIPs and a five-3MF-only ZIP after a reported download problem; print geometry and settings are unchanged.
