@@ -3,7 +3,13 @@
 > **Print status:** The enlarged candidates and their 3MF projects remain digital trials. A universal 0.4 mm minimum, complete eyelet support clearance and physical print reliability have not been established.
 
 
-## Latest: selected ten and complete adult skull / pelvis
+## Latest: eight-ornament supported trials
+
+The current selection is infant cranium, complete adult skull, full pelvis, sphenoid, C2, T6, femur and clavicle. Five projects and eight STL candidates, comparison renders, engineering QA and [print instructions](revisions/2026-12-08-eight-ornaments/PRINT_README.md) are in the [eight-ornament revision](revisions/2026-12-08-eight-ornaments/README.md). [Download plates 01–03](deliverables/EIGHT_PLATES_01_03_TRIAL.zip) · [plates 04–05](deliverables/EIGHT_PLATES_04_05_TRIAL.zip) · [eight individual STLs](deliverables/EIGHT_STLS_TRIAL.zip). The earlier ten-piece selection and 20-piece projects are historical. The new adult jaw reinforcement and all new trays are digitally screened but physically untested; thin features and support removal remain risks.
+
+![Eight ornament catalogue](revisions/2026-12-08-eight-ornaments/renders/catalogo_frontal.png)
+
+## Earlier: selected ten and complete adult skull / pelvis
 
 The current selection has ten ornaments. See the [selection and download instructions](revisions/2026-12-07-selected-ten/README.md), [complete adult skull](revisions/2026-12-07-adult-complete/README.md), and [complete pelvis](revisions/2026-12-07-full-pelvis/README.md). The two new meshes pass digital geometry and eyelet checks, but they have not been physically tested or packaged into supported print trays. The prior 20-piece trays include unwanted pieces; only the infant-only project remains applicable without changes.
 

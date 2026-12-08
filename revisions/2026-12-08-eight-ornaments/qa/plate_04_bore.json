@@ -1,0 +1,22 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "pelvis_complete",
+        "center_mm": [
+          90.1919171322968,
+          64.0920835121264,
+          29.4650063
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

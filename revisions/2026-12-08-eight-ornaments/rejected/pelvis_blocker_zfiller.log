@@ -1,0 +1,5 @@
+[2026-12-08 02:35:14.345733] [0x00007fca518f96c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 0, 1, 9, 8 
+[2026-12-08 02:35:14.346446] [0x00007fca518f96c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 0, 1, 9, 8 
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[2026-12-08 02:35:58.914344] [0x00007fca5d51f6c0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65544, description: Wayland: Failed to connect to display
+[2026-12-08 02:35:58.914365] [0x00007fca5d51f6c0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65544

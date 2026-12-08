@@ -1,0 +1,175 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 4793,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 17349,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 21,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 23831,
+        "nominal_width_min_mm": 0.359112,
+        "lt_04_segments": 14,
+        "lt_04_filament_mm": 0.10784999999999999
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 23132,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 15888,
+        "nominal_width_min_mm": 0.328462,
+        "lt_04_segments": 8,
+        "lt_04_filament_mm": 0.02377
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 31164,
+        "nominal_width_min_mm": 0.363812,
+        "lt_04_segments": 150,
+        "lt_04_filament_mm": 0.7828
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 52988,
+        "nominal_width_min_mm": 0.298702,
+        "lt_04_segments": 474,
+        "lt_04_filament_mm": 4.110429999999998
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 1378,
+        "nominal_width_min_mm": 0.287152,
+        "lt_04_segments": 12,
+        "lt_04_filament_mm": 0.08207000000000002
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 936,
+        "nominal_width_min_mm": 0.339084,
+        "lt_04_segments": 12,
+        "lt_04_filament_mm": 0.05060999999999999
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 9334,
+        "nominal_width_min_mm": 0.268991,
+        "lt_04_segments": 1161,
+        "lt_04_filament_mm": 21.133079999999985
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 7406,
+        "nominal_width_min_mm": 0.266756,
+        "lt_04_segments": 1056,
+        "lt_04_filament_mm": 17.528450000000003
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 165,
+        "nominal_width_min_mm": 0.40094,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 3509,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 10652,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 6914,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 6651,
+        "nominal_width_min_mm": 0.272719,
+        "lt_04_segments": 1179,
+        "lt_04_filament_mm": 19.50444000000003
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 9471,
+        "nominal_width_min_mm": 0.30232,
+        "lt_04_segments": 1664,
+        "lt_04_filament_mm": 29.250300000000085
+      },
+      {
+        "name": "clavicle_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 59,
+        "nominal_width_min_mm": 0.41753,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 5,
+        "nominal_width_min_mm": 0.0868123,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.00386
+      },
+      {
+        "name": "femur_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 3,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

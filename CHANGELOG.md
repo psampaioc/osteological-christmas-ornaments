@@ -87,3 +87,9 @@
 - Preserved source registration to fuse the adult jaw to the cranium with two permanent connections and one eyelet.
 - Added a complete pelvis from matching left and right hip and sacrum meshes, with five permanent anatomical-joint connections and one eyelet.
 - Recorded the ten selected STL candidates; new supported plate layouts and physical testing remain outstanding.
+
+## 2026-12-08 — eight ornament print trials
+
+- Updated the collection to two crania, complete pelvis, sphenoid, two distinct vertebrae, femur and clavicle.
+- Added a third internal adult jaw connection and documented sampled thickness, digital erosion and rejected T6 tip reinforcements.
+- Sliced five A1 mini 0.4 mm projects with tree supports and documented retained thin-feature, first-layer and physical-testing risks.

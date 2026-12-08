@@ -94,3 +94,7 @@ Thumbs.db
 # Full connected-support download exceeds GitHub's per-file limit; individual
 # projects and the smaller split archives remain tracked.
 /deliverables/CONNECTED_120_COMPLETE.zip
+
+# Full eight-ornament archive exceeds GitHub's per-file limit; individual
+# models and projects plus the smaller split archives remain tracked.
+/deliverables/EIGHT_COMPLETE_TRIAL.zip
