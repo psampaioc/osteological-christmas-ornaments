@@ -1,0 +1,22 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "adult_complete",
+        "center_mm": [
+          114.44150000299112,
+          120.4559617243635,
+          35.629067849969914
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

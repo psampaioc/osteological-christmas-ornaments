@@ -1,0 +1,44 @@
+{
+  "project": "revisions/2026-12-09-removable-supports/plates/01_Cranio_Infantil.3mf",
+  "total_interface_segments": 1000,
+  "sampled_midpoints": 125,
+  "ray_hits_anywhere_above": 124,
+  "ray_hits_under_1mm": 99,
+  "nominal_vertical_clearance_mm_quantiles": {
+    "0": 0.1992395466568624,
+    "0.05": 0.2473387462193865,
+    "0.25": 0.33939560837658345,
+    "0.5": 0.4283701230492625,
+    "0.75": 0.5827523253420761,
+    "0.95": 0.747244574086169,
+    "1": 0.935829489223849
+  },
+  "histogram_mm": {
+    "edges": [
+      0.0,
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3,
+      0.36,
+      0.48,
+      0.6,
+      0.75,
+      1.0
+    ],
+    "counts": [
+      0,
+      0,
+      0,
+      3,
+      16,
+      11,
+      29,
+      17,
+      18,
+      5
+    ]
+  },
+  "method": "Every 8th straight support-interface centerline midpoint; upward ray to first intersection with original mesh, after inverse project transform, using nozzle Z position. Midpoints can be near edges or hit unrelated surfaces. This is a geometric indication only, not a physical air gap, strength, removability, or complete coverage certificate; no arc lines, extrusion width, heat or deformation."
+}

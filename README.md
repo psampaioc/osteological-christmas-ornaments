@@ -4,17 +4,17 @@ Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu L
 
 ![Catálogo frontal dos oito enfeites, em escala comum](revisions/2026-12-09-minimal-recovery/renders/catalogo_frontal.png)
 
-**A primeira bandeja é um teste ainda não aprovado fisicamente.** A detecção de paredes finas foi ativada nos dois crânios após comparação digital; a geometria permanece a da recuperação mínima. As outras quatro também não foram testadas fisicamente. Abra e verifique os projetos e seus suportes no Bambu Studio antes de enviar; os ajustes manuais que produziram a primeira impressão não foram registrados integralmente.
+**A primeira bandeja é um teste ainda não aprovado fisicamente.** A detecção de paredes finas está ativa nos dois crânios; a geometria permanece a da recuperação mínima. Os apoios foram novamente fatiados com maior folga para ensaio de remoção, sem garantia física. As outras quatro também não foram testadas fisicamente. Abra e verifique os projetos e seus suportes no Bambu Studio antes de enviar; os ajustes manuais que produziram a primeira impressão não foram registrados integralmente.
 
 | Ordem | Bandeja | Projeto 3MF |
 | --- | --- | --- |
-| 1 | Crânio infantil | [Abrir / baixar](revisions/2026-12-09-printability-diagnostic/plates/01_Infantil_Paredes_Finas_Teste.3mf) |
-| 2 | Fêmur e clavícula | [Abrir / baixar](revisions/2026-12-09-minimal-recovery/plates/02_Femur_Clavicula.3mf) |
-| 3 | C2, T6 e esfenoide | [Abrir / baixar](revisions/2026-12-09-minimal-recovery/plates/03_C2_T6_Esfenoide.3mf) |
-| 4 | Bacia completa | [Abrir / baixar](revisions/2026-12-09-minimal-recovery/plates/04_Bacia.3mf) |
-| 5 | Crânio adulto com mandíbula | [Abrir / baixar](revisions/2026-12-09-printability-diagnostic/plates/05_Adulto_Paredes_Finas_Teste.3mf) |
+| 1 | Crânio infantil | [Abrir / baixar](revisions/2026-12-09-removable-supports/plates/01_Cranio_Infantil.3mf) |
+| 2 | Fêmur e clavícula | [Abrir / baixar](revisions/2026-12-09-removable-supports/plates/02_Femur_Clavicula.3mf) |
+| 3 | C2, T6 e esfenoide | [Abrir / baixar](revisions/2026-12-09-removable-supports/plates/03_C2_T6_Esfenoide.3mf) |
+| 4 | Bacia completa | [Abrir / baixar](revisions/2026-12-09-removable-supports/plates/04_Bacia.3mf) |
+| 5 | Crânio adulto com mandíbula | [Abrir / baixar](revisions/2026-12-09-removable-supports/plates/05_Cranio_Adulto.3mf) |
 
-Downloads: [ZIP leve do crânio infantil](deliverables/PAREDES_FINAS_01_Infantil.zip) · [ZIP com as cinco bandejas](deliverables/PAREDES_FINAS_Cinco_Bandejas.zip).
+[Teste pequeno de remoção dos suportes](revisions/2026-12-09-removable-supports/coupons/Teste_Remocao_Suporte.3mf) · [Instruções, comparações e limitações dos novos suportes](revisions/2026-12-09-removable-supports/README.md). Os ZIPs antigos são anteriores a esta revisão.
 
 Leia o [diagnóstico de paredes, uniões e ajustes de fatiamento](revisions/2026-12-09-printability-diagnostic/README.md) e as [medidas e instruções de reprodução](revisions/2026-12-09-minimal-recovery/README.md) antes de imprimir. Os [STL individuais](revisions/2026-12-09-minimal-recovery/ornaments/) não incluem os suportes do fatiador. As [imagens de comparação](revisions/2026-12-09-minimal-recovery/renders/) e a [validação](revisions/2026-12-09-minimal-recovery/qa/) pertencem a esta revisão. A seleção de oito substitui a coleção inicial de 20 para o presente; o manifesto original continua arquivado para rastreabilidade.
 

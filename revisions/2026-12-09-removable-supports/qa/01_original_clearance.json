@@ -1,0 +1,44 @@
+{
+  "project": "revisions/2026-12-09-printability-diagnostic/plates/01_Infantil_Paredes_Finas_Teste.3mf",
+  "total_interface_segments": 767,
+  "sampled_midpoints": 95,
+  "ray_hits_anywhere_above": 93,
+  "ray_hits_under_1mm": 75,
+  "nominal_vertical_clearance_mm_quantiles": {
+    "0": 0.09602104718645066,
+    "0.05": 0.10681141476292097,
+    "0.25": 0.22943688392479444,
+    "0.5": 0.3093436095721458,
+    "0.75": 0.492536053079192,
+    "0.95": 0.7280866333443956,
+    "1": 0.9329498200773871
+  },
+  "histogram_mm": {
+    "edges": [
+      0.0,
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3,
+      0.36,
+      0.48,
+      0.6,
+      0.75,
+      1.0
+    ],
+    "counts": [
+      0,
+      5,
+      10,
+      5,
+      14,
+      9,
+      11,
+      12,
+      5,
+      4
+    ]
+  },
+  "method": "Every 8th straight support-interface centerline midpoint; upward ray to first intersection with original mesh, after inverse project transform, using nozzle Z position. Midpoints can be near edges or hit unrelated surfaces. This is a geometric indication only, not a physical air gap, strength, removability, or complete coverage certificate; no arc lines, extrusion width, heat or deformation."
+}
