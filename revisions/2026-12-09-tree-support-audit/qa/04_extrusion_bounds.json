@@ -1,0 +1,17 @@
+{
+  "project": "revisions/2026-12-09-tree-support-audit/plates/04_Bacia.3mf",
+  "nominal_extrusion_centerline_bounds_mm": {
+    "min": [
+      45.222706050512556,
+      55.252,
+      0.2
+    ],
+    "max": [
+      134.786,
+      123.14417461840117,
+      57.92
+    ]
+  },
+  "segments": 467074,
+  "method": "E-positive non-Custom G-code endpoints and 0.25mm arc samples, excluding purge and travel. Centerline only; not line width or full nozzle/carriage envelope."
+}

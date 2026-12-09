@@ -1,0 +1,17 @@
+{
+  "project": "revisions/2026-12-09-tree-support-audit/plates/02_Femur_Clavicula.3mf",
+  "nominal_extrusion_centerline_bounds_mm": {
+    "min": [
+      30.15867221464742,
+      56.53595097059142,
+      0.2
+    ],
+    "max": [
+      149.79321812268907,
+      122.13422018632045,
+      18.92
+    ]
+  },
+  "segments": 187425,
+  "method": "E-positive non-Custom G-code endpoints and 0.25mm arc samples, excluding purge and travel. Centerline only; not line width or full nozzle/carriage envelope."
+}

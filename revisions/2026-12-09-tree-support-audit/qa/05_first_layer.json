@@ -1,0 +1,42 @@
+{
+  "project": "revisions/2026-12-09-removable-supports/plates/05_Cranio_Adulto.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "adult_complete.stl | Support": {
+      "segments": 457,
+      "path_length_mm_approx": 2759.8080145217555,
+      "extruded_filament_mm": 102.79275999999942
+    },
+    "adult_complete.stl | Support transition": {
+      "segments": 29,
+      "path_length_mm_approx": 40.5990000000001,
+      "extruded_filament_mm": 1.2476300000000005
+    },
+    "adult_complete.stl | Support interface": {
+      "segments": 66,
+      "path_length_mm_approx": 253.00988703602957,
+      "extruded_filament_mm": 7.7778899999999975
+    },
+    "adult_complete.stl | Brim": {
+      "segments": 199,
+      "path_length_mm_approx": 86.86013895320812,
+      "extruded_filament_mm": 3.235249999999997
+    },
+    "adult_complete.stl | Inner wall": {
+      "segments": 21,
+      "path_length_mm_approx": 17.888277158310387,
+      "extruded_filament_mm": 0.68025
+    },
+    "adult_complete.stl | Outer wall": {
+      "segments": 13,
+      "path_length_mm_approx": 13.232831518444879,
+      "extruded_filament_mm": 0.50081
+    },
+    "adult_complete.stl | Bottom surface": {
+      "segments": 11,
+      "path_length_mm_approx": 7.0497640045111485,
+      "extruded_filament_mm": 0.26583
+    }
+  }
+}

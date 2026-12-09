@@ -1,0 +1,37 @@
+{
+  "project": "/workspace/scratch/tree-support-audit/01alt/sanitized.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "infant_cranium_13_months.stl | Support": {
+      "segments": 640,
+      "path_length_mm_approx": 4679.2616234882935,
+      "extruded_filament_mm": 174.29500999999973
+    },
+    "infant_cranium_13_months.stl | Support transition": {
+      "segments": 49,
+      "path_length_mm_approx": 107.21799999999999,
+      "extruded_filament_mm": 3.2944999999999998
+    },
+    "infant_cranium_13_months.stl | Support interface": {
+      "segments": 38,
+      "path_length_mm_approx": 96.87653137264023,
+      "extruded_filament_mm": 2.97894
+    },
+    "infant_cranium_13_months.stl | Brim": {
+      "segments": 96,
+      "path_length_mm_approx": 24.598475597218115,
+      "extruded_filament_mm": 0.9160799999999998
+    },
+    "infant_cranium_13_months.stl | Inner wall": {
+      "segments": 28,
+      "path_length_mm_approx": 10.191267578055786,
+      "extruded_filament_mm": 0.38208000000000003
+    },
+    "infant_cranium_13_months.stl | Outer wall": {
+      "segments": 34,
+      "path_length_mm_approx": 10.504115052890853,
+      "extruded_filament_mm": 0.39248999999999984
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "project": "/workspace/scratch/tree-support-audit/02b30/sanitized.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "femur.stl | Support interface": {
+      "segments": 15,
+      "path_length_mm_approx": 10.317536134487876,
+      "extruded_filament_mm": 0.32062
+    },
+    "femur.stl | Support": {
+      "segments": 785,
+      "path_length_mm_approx": 2752.413544742783,
+      "extruded_filament_mm": 103.54581000000002
+    },
+    "femur.stl | Brim": {
+      "segments": 8,
+      "path_length_mm_approx": 4.459871062127163,
+      "extruded_filament_mm": 0.16612
+    },
+    "femur.stl | Outer wall": {
+      "segments": 6,
+      "path_length_mm_approx": 2.9612312267664453,
+      "extruded_filament_mm": 0.11601
+    },
+    "femur.stl | Gap infill": {
+      "segments": 6,
+      "path_length_mm_approx": 1.485831193676433,
+      "extruded_filament_mm": 0.024519999999999997
+    },
+    "clavicle.stl | Support": {
+      "segments": 576,
+      "path_length_mm_approx": 2079.177634106531,
+      "extruded_filament_mm": 78.1946899999999
+    },
+    "clavicle.stl | Outer wall": {
+      "segments": 12,
+      "path_length_mm_approx": 3.567183913796657,
+      "extruded_filament_mm": 0.13376000000000002
+    }
+  }
+}

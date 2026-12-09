@@ -116,3 +116,9 @@
 * Confirmado por SHA-256 que o projeto enviado pelo usuário é o 3MF inicial, que não contém as alterações manuais da impressão que teve remoção fácil.
 * Preparadas cinco bandejas separadas com folga Z 0,24 mm; pilares nos crânios e árvore com pontas 0,6 mm nas outras. Preservadas as malhas e posições. Corrigidos parâmetros individuais da bandeja 03 e registradas alternativas rejeitadas do adulto.
 * Adicionado corpo de prova de remoção e registrados triagens, apoios internos remanescentes e instruções para testar fisicamente antes da coleção.
+
+## 2026-12-09 — revisão das orientações e dos suportes em árvore
+
+* Reavaliadas 25 poses aproximadas por objeto e refatiadas alternativas; preservadas as poses dos crânios e da bandeja 03, giradas 15° as posições de impressão de 02 e 04, sem alterar as malhas.
+* Aumentado o limite de suporte em árvore para 30° nas bandejas 02–04. Configurações por objeto, mesa, argolas, G-code e avisos foram verificados; suporte normal da 03 indicou possível obstrução da argola C2 e não foi adotado.
+* Registrados os casos onde o brim não apareceu, as limitações e um corpo de prova de remoção de suporte em árvore. Nenhuma bandeja foi aprovada fisicamente.
