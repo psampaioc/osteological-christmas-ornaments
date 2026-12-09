@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-09 — infant eyelet remains 5 mm
+
+Superseding the 6 mm eyelet trial, reconstruct the first-reference anatomy at 120% with the v4.1 eyelet unscaled. Clear a local 2 mm bore with minimal subtraction. Keep the original sphere and no later jaw connections; the user accepts gluing if the jaw detaches. Use normal supports and lower speeds for the candidate, with physical fit, delicate walls and removability unproven.
+
 ## 2026-12-09 — infant reference unchanged except scale
 
 For the next infant test use the first-reference mesh directly at uniform 120% scale, including the existing local sphere and eyelet; the eyelet becomes 6 mm. Remove the coupon and do not add orbit blockers or later jaw reinforcements. The normal-support alternative changes slicer settings only. The physical result that the user liked had unsaved manual settings and its jaw detached, so neither support removability nor jaw survival is established. Earlier approaches remain archived.

@@ -1,5 +1,11 @@
 # Engineering journal
 
+## 2026-12-09 17:09–17:13 UTC — reference infant, original 5 mm eyelet
+
+On user correction, replaced the uniformly enlarged 6 mm eyelet with the original 5 mm v4.1 eyelet on the already recovered no-jaw-reinforcement 120% anatomy. Subtracted about 0.044 mm³ locally from the 2 mm bore; a 1.99 mm × 4.35 mm probe has zero intersection. The 0.8 mm long straight access probe remains obstructed by anatomy farther than the local bore, so do not claim a completely unobstructed straight corridor. The sphere and first reference source are retained; the user accepts gluing the jaw if needed.
+
+The Bambu Studio 02.09.02.62 CLI exported a sliced single-object 3MF with normal supports, 0.24 mm Z gap and slower speed settings. It returned code 0; headless system-preset and traditional timelapse metadata warnings remain, and the user must inspect the preview. A conservative 0.8 mm core screen found no G-code near the hole. No strength, removability or physical print validation is implied. Files, reproducible script and QA: [revision](revisions/2026-12-09-referencia-120-argola-5mm/README.md).
+
 ## 2026-12-09 16:59–17:03 UTC — direct 120% infant reference
 
 The user reported the latest project had a floating-region warning and requested the exact first-print reference, 20% larger, without later modifications. The uploaded project SHA-256 `c414ab8d784cb490cba659e95d88abeec99f3a7a2500ddf68a90c51c3d32f4a0` matches the archived original and contains no support-blocker components. Manuel changed settings after the initial failure, but those changes are not recorded in this file. The model mesh XML is byte-identical to the reference; the build transform multiplies the linear rotation by 1.2, and the item is centered on the plate. The coupon and obsolete G-code are removed. Original 5 mm eyelet and 3.2 mm bridge sphere scale to about 6 and 3.84 mm. No later jaw bridges are included; the jaw detached in the physical test.

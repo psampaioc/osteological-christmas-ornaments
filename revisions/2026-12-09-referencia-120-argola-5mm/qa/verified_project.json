@@ -1,0 +1,42 @@
+{
+  "project_sha256": "184d642ad742532def6e9e9cec07af18f58ab78ce3e8b5d08dfc434cdeb098c4",
+  "gcode_sha256": "e57eb7b2ff0840d7b7fe7f5b8b0952adcedbcc5afada5c5b46485d7972dbd648",
+  "settings": {
+    "printer_model": "Bambu Lab A1 mini",
+    "curr_bed_type": "Textured PEI Plate",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "layer_height": "0.12",
+    "support_type": "normal(auto)",
+    "enable_support": "1",
+    "support_on_build_plate_only": "1",
+    "support_top_z_distance": "0.24",
+    "support_bottom_z_distance": "0.24",
+    "support_object_xy_distance": "0.45",
+    "detect_thin_wall": "0",
+    "outer_wall_speed": [
+      "30"
+    ],
+    "inner_wall_speed": [
+      "60"
+    ],
+    "initial_layer_speed": [
+      "20"
+    ],
+    "support_speed": [
+      "60"
+    ]
+  },
+  "objects_and_subtypes": [
+    [
+      "1",
+      "normal_part"
+    ]
+  ],
+  "slice_return_code": 0,
+  "slice_warning_message": "",
+  "estimate_seconds": 15278.5380859375,
+  "estimate_grams": 23.859169006347656,
+  "notes": "Headless slicer reported unavailable system preset files and two traditional timelapse metadata warnings; uses embedded settings. Supports and eyelet screened digitally; not a physical guarantee."
+}

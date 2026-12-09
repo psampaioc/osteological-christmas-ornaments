@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — reference infant with 5 mm eyelet
+
+- Restored the original eyelet size while preserving the 120% reference anatomy; locally cleared a small bore obstruction without adding jaw connectors.
+- Added one sliced normal-support A1 mini test with lower speeds and recorded physical and slicer limitations.
+
 ## 2026-12-09 — first-reference infant, 120%
 
 - Preserved the original reference mesh and pose, enlarged uniformly by 20%, and removed the separate coupon and post-reference support blockers.

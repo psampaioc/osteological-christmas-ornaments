@@ -1,5 +1,7 @@
 # Enfeites osteológicos
 
+**Teste infantil atual:** [crânio ampliado 20% com argola de 5 mm e suportes normais](revisions/2026-12-09-referencia-120-argola-5mm/README.md). O arquivo contém fatiamento, que deve ser conferido no Bambu Studio. A mandíbula pode precisar de cola. Substitui o teste de argola 6 mm abaixo.
+
 **Teste infantil solicitado em 9 de dezembro:** [crânio de referência ampliado 20%](revisions/2026-12-09-referencia-120/README.md), sem bloqueadores, disponível com perfis de suporte normal ou original. A mandíbula pode se soltar; ainda requer teste físico. Essa alternativa substitui a bandeja infantil indicada na tabela abaixo para este teste.
 
 Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu Lab A1 mini. A revisão atual recupera a geometria da primeira impressão do crânio infantil, aumenta a anatomia em 20% e usa pequenas ligações locais para manter a mandíbula no lugar. Os modelos mantêm a argola de 5 mm para fio.
