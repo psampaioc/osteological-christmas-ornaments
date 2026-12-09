@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — compact eight-ornament collection
+
+- Prepared three A1 mini projects, keeping the infant test separate and retaining the adult skull with two lateral jaw connections.
+- Screened unchanged source meshes, packed bounds, support paths and eyelet cores; documented rejected normal-support and selected tree-support candidates and remaining physical risks.
+
 ## 2026-12-09 — reference infant with 5 mm eyelet
 
 - Restored the original eyelet size while preserving the 120% reference anatomy; locally cleared a small bore obstruction without adding jaw connectors.

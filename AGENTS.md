@@ -4,6 +4,8 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
+Para a seleção atual, use `revisions/2026-12-09-colecao-compacta/`: três bandejas candidatas (infantil sozinho, bacia com adulto, cinco ossos). A bandeja 03 usa suportes em árvore após as tentativas normais mostrarem trajetos próximos das argolas; a C2 tem modificador de bloqueio localizado. Preserve os resultados e não afirme validação física. Esta instrução substitui as distribuições anteriores.
+
 Para o teste atual do crânio infantil, a revisão `revisions/2026-12-09-referencia-120-argola-5mm/` substitui a de argola 6 mm: anatomia da referência ampliada 20%, argola v4.1 mantida em 5 mm, limpeza local do furo, sem bloqueadores e sem reforços novos da mandíbula; usuário aceita colar a mandíbula se se soltar. O projeto é um teste físico não aprovado. As demais peças não mudaram.
 
 Para o novo teste infantil solicitado, use `revisions/2026-12-09-referencia-120/`: a malha do arquivo físico de referência foi mantida intacta com transformação uniforme de 1,2, inclusive argola e pequena ponte esférica, sem bloqueadores e sem reforços novos da mandíbula. Seu perfil normal é um ensaio, não a configuração manual comprovada. A mandíbula pode soltar. Esta instrução específica prevalece sobre a recuperação mínima infantil abaixo; os demais itens não foram modificados.

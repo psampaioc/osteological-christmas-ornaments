@@ -1,0 +1,57 @@
+{
+  "method": "CRC, source mesh hashes, per-object overrides, settings, slice reports, approximate eyelet and support/neighbor screens; no physical success, access, forces, layer adhesion, material tolerance or nozzle envelope guarantee.",
+  "plates": {
+    "2": {
+      "project": "Bandeja_02_Bacia_Cranio_Adulto.3mf",
+      "objects": [
+        "adult_complete",
+        "pelvis_complete"
+      ],
+      "support_type": "normal(auto)",
+      "seconds": 35138.6796875,
+      "mass_g": 82.26311492919922,
+      "mesh_hashes_unchanged": {
+        "pelvis_complete": "c922ddebeb93805823ed7b49f29aea5a50c4f81a6b35781489d121a9818de21f",
+        "adult_complete": "3d35643f7004876ee4241d606d37994431145638bcf185d3e2c4786abf801cd0"
+      },
+      "sha256": "57177f36e93037baa25c6a3b514bdf61ec5805a9f62c5fb387fabe39ea033d2f",
+      "gcode_sha256": "87970ef7e995d8760f128c264e0888f26d29f705a27c8509fc0655f046091b55",
+      "bore_screens_clear": true,
+      "coarse_crossing_screens_clear": true
+    },
+    "3": {
+      "project": "Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "objects": [
+        "axis_C2",
+        "clavicle",
+        "femur",
+        "sphenoid",
+        "vertebra_T6"
+      ],
+      "support_type": "tree(auto)",
+      "seconds": 26186.013671875,
+      "mass_g": 52.871063232421875,
+      "mesh_hashes_unchanged": {
+        "femur": "b175c5a07f417a6d0cd8babe895433f635a372b402490f5b4ba822be89e06ef2",
+        "sphenoid": "88ed2c4a2cfbb2edb0e00adfb5444827cb1b34e4832c4b7078bdd1c474e81ab4",
+        "clavicle": "13411ba5ce0a158f74c98e4ced0856474e4673ad9e282ccd9794b6459b0ab782",
+        "vertebra_T6": "9dc70ac78922e55f63129cc560725ddfe0bcb69d3395924ff9894997caf28f48",
+        "axis_C2": "0fc8d5726649b4dfff20de6236137ecfdc17425820e8f681835b92af1ce628f5"
+      },
+      "sha256": "19c274de946225cc1474a370e3c62b265750d4456d3a15a3885895644b7f5560",
+      "gcode_sha256": "907cde10978807a98a94583e9c15589f371c08436700f8cba6a5ac1682bc95a0",
+      "bore_screens_clear": true,
+      "coarse_crossing_screens_clear": true
+    },
+    "1": {
+      "project": "revisions/2026-12-09-referencia-120-argola-5mm/plates/Cranio_infantil_120_argola_5mm_fatiado.3mf",
+      "objects": [
+        "infant_cranium_13_months"
+      ],
+      "support_type": "normal(auto)",
+      "sha256": "184d642ad742532def6e9e9cec07af18f58ab78ce3e8b5d08dfc434cdeb098c4",
+      "seconds": 15278.5380859375,
+      "mass_g": 23.859169006347656
+    }
+  }
+}

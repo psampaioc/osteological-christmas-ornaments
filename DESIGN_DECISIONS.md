@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-09 — three-plate candidate and mixed support styles
+
+Keep the infant as the first separate test; combine pelvis and adult skull, and place the femur, clavicle, C2, T6 and sphenoid on the third plate. Preserve each prior geometry and orientation, applying XY translation only. Normal support passes the limited bore screen for pelvis/adult, but normal support on plate 03 intersects the nominal hole cores on three pieces even after local blockers were tried; select a tree support candidate passing that screen, retaining C2 local blocker. Small first-layer contact and close support footprint remain risks, not proven physical pass.
+
 ## 2026-12-09 — infant eyelet remains 5 mm
 
 Superseding the 6 mm eyelet trial, reconstruct the first-reference anatomy at 120% with the v4.1 eyelet unscaled. Clear a local 2 mm bore with minimal subtraction. Keep the original sphere and no later jaw connections; the user accepts gluing if the jaw detaches. Use normal supports and lower speeds for the candidate, with physical fit, delicate walls and removability unproven.

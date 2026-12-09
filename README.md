@@ -1,5 +1,7 @@
 # Enfeites osteológicos
 
+**Coleção atual:** [três bandejas candidatas para teste](revisions/2026-12-09-colecao-compacta/README.md), incluindo o infantil com argola de 5 mm e o adulto com mandíbula unida. Leia as limitações antes de imprimir. A distribuição substitui as antigas cinco bandejas abaixo.
+
 **Teste infantil atual:** [crânio ampliado 20% com argola de 5 mm e suportes normais](revisions/2026-12-09-referencia-120-argola-5mm/README.md). O arquivo contém fatiamento, que deve ser conferido no Bambu Studio. A mandíbula pode precisar de cola. Substitui o teste de argola 6 mm abaixo.
 
 **Teste infantil solicitado em 9 de dezembro:** [crânio de referência ampliado 20%](revisions/2026-12-09-referencia-120/README.md), sem bloqueadores, disponível com perfis de suporte normal ou original. A mandíbula pode se soltar; ainda requer teste físico. Essa alternativa substitui a bandeja infantil indicada na tabela abaixo para este teste.

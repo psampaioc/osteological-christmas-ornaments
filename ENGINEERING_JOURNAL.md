@@ -1,5 +1,11 @@
 # Engineering journal
 
+## 2026-12-09 22:32–22:40 UTC — compact eight-ornament candidate
+
+The user requested minimal plates using the infant baseline and a joined adult jaw. The existing adult model has two lateral 3.6 mm nominal junctions and no central bar; existing pelvis has three contact unions. First attempted two additional plates by translating the existing seven models in XY only, preserving all source mesh XML hashes and previous rotations; the infant stays separately on its existing sliced 5 mm eyelet plate. Normal support on compact plate 03 was flagged by the conservative 0.8 mm core screen near femur, clavicle, C2; local blockers did not eliminate all flags. Normal compact plate 02 and tree compact plate 03 passed the same approximate core screen and coarse support-versus-neighbor screen. Both have embedded G-code and slow profile with thin-wall detection enabled. Their slicer results return code 0; headless profile and GUI warnings are retained in logs. The 03 first layer has no identified model brim for femur or sphenoid, and 02 pelvis contact is small. These are digital candidates, not evidence of physical success or proven global minimum.
+
+Scripts, placement, failed and selected bore screens, first-layer summaries, hashes, support-path projection and limitations: [compact revision](revisions/2026-12-09-colecao-compacta/README.md).
+
 ## 2026-12-09 17:09–17:13 UTC — reference infant, original 5 mm eyelet
 
 On user correction, replaced the uniformly enlarged 6 mm eyelet with the original 5 mm v4.1 eyelet on the already recovered no-jaw-reinforcement 120% anatomy. Subtracted about 0.044 mm³ locally from the 2 mm bore; a 1.99 mm × 4.35 mm probe has zero intersection. The 0.8 mm long straight access probe remains obstructed by anatomy farther than the local bore, so do not claim a completely unobstructed straight corridor. The sphere and first reference source are retained; the user accepts gluing the jaw if needed.
