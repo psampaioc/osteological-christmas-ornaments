@@ -1,5 +1,9 @@
 # Engineering journal
 
+## 2026-12-09 — revisão das prévias reais de suportes
+
+O usuário mostrou as três bandejas refatiadas localmente com suportes presentes, relatando apoios internos excessivos no infantil e suportes difíceis na impressão mais recente. Valores e quantidades observáveis e diferenças nas estimativas face aos arquivos arquivados estão em [revisão dos apoios](revisions/2026-12-09-revisao-apoios/README.md); não se conhece ainda o estado local completo de cada projeto. O teste no infantil arquivado com limiar 10° reduziu o suporte aproximado, mas teve 87/630 pontos com apoio próximo na amostra contra 160/630 a 20°; é uma triagem limitada e a redução global não foi adotada. A opção apenas regiões críticas não alterou a estimativa nessa configuração. Projeções e cortes são da simulação arquivada, não do fatiamento do usuário; não implicam aprovação física. Nenhuma bandeja foi alterada.
+
 ## 2026-12-09 23:12–23:20 UTC — infant sphere removal and local support discrepancy
 
 The user queried thin-wall detection, then explicitly requested removing the visible sphere and its isolated fragment. Source analysis after 1.2 scaling found two watertight components: main approximately 11,955.5 mm³ and a separate 0.896 mm³ fragment with 3.61 × 1.44 × 1.81 mm bounds. The sphere was connecting that fragment to the main component. The candidate reconstructs the main component with the same backing and 5 mm eyelet, omits the fragment and both bridge spheres, and clears the local 2 mm bore. It remains one watertight digital component. A volume-difference computation produced many near-zero numerical fragments and must not be interpreted as exact surface identity; its main removal was near the sphere and local bore.
