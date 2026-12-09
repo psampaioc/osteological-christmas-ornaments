@@ -97,3 +97,10 @@
 ## 2026-12-08 — smaller download archives
 
 - Added verified individual plate ZIPs and a five-3MF-only ZIP after a reported download problem; print geometry and settings are unchanged.
+
+## 2026-12-09 — recuperação mínima da seleção de oito
+
+* Reconstituída a referência inicial do infantil com anatomia 20% maior, sem a bola, hastes ou revestimento posteriores; acrescentadas duas pequenas ligações à mandíbula e desobstruída a argola.
+* Restaurados os cinco ossos individuais anteriores, crânio adulto com duas ligações laterais e bacia de 90 mm com três ligações locais. Nenhum fêmur duplicado.
+* Preparados cinco 3MF de teste com configuração A1 mini/0,4 mm/PLA; recuperada a orientação infantil do primeiro projeto e reduzidas as velocidades. Ajustes manuais da impressão física desconhecidos. Aplicados bloqueios de suporte localizados nas órbitas e na argola C2, sem afirmação de validação física.
+* Centralizada a documentação ativa; retirados da árvore atual arquivos ZIP antigos redundantes, recuperáveis no commit `383101a`, preservando modelos e evidências históricas por revisão.

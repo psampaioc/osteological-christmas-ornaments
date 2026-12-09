@@ -19,3 +19,7 @@ The project's original eyelet and historical hook designs, scripts and documenta
 ## Complete-pelvis addition (2026-12-07)
 
 The right hip is a further BoneHub Visible-Human-3d-Models segmentation (Alavi & Asseln, 2026, DOI 10.57967/hf/10464), pinned source and CC BY 4.0 terms as documented in [SOURCES.md](SOURCES.md). The complete-pelvis derivative combines this right hip with the previously attributed left hip and sacrum, preserving common CT registration and adding connectors and an eyelet. The adult complete skull combines the previously attributed BoneHub cranium and mandible with permanent connectors; the standalone jaw ornament eyelet is not included.
+
+## Minimal recovery, 2026-12-09
+
+The active infant derivative reconstructs the earlier attributed version at 1.2 times its anatomical dimensions, retaining its earlier local bridge and eyelet backing, with two small jaw connections and bore clearance cuts. It remains subject to CC BY-SA 3.0. The sphenoid derivative remains subject to CC BY-SA 2.1 Japan. The combined pelvis and adult skull retain the BoneHub CC BY 4.0 attribution above. Reports, images and archives may contain these derivatives; the individual third-party terms continue to apply.
