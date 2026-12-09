@@ -4,6 +4,8 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
+O teste infantil mais recente está em `revisions/2026-12-09-infant-sem-bolinha/`: a esfera e o fragmento isolado de 0,896 mm³ foram removidos por pedido do usuário; crânio principal, escala 120% e argola de 5 mm permanecem, detecção de paredes finas está ativa. Ele substitui o infantil anterior, preservando o restante da coleção. As prévias no Bambu Studio do usuário mostraram ausência de apoios nas três bandejas apesar dos parâmetros gravados; nunca assumir que o fatiamento local manteve os apoios sem conferência de Support e Preview.
+
 Para a seleção atual, use `revisions/2026-12-09-colecao-compacta/`: três bandejas candidatas (infantil sozinho, bacia com adulto, cinco ossos). A bandeja 03 usa suportes em árvore após as tentativas normais mostrarem trajetos próximos das argolas; a C2 tem modificador de bloqueio localizado. Preserve os resultados e não afirme validação física. Esta instrução substitui as distribuições anteriores.
 
 Para o teste atual do crânio infantil, a revisão `revisions/2026-12-09-referencia-120-argola-5mm/` substitui a de argola 6 mm: anatomia da referência ampliada 20%, argola v4.1 mantida em 5 mm, limpeza local do furo, sem bloqueadores e sem reforços novos da mandíbula; usuário aceita colar a mandíbula se se soltar. O projeto é um teste físico não aprovado. As demais peças não mudaram.

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — infant without sphere and support verification
+
+- Removed the visible shell-bridge sphere and its tiny disconnected source fragment as requested; retained the 5 mm eyelet and enabled thin-wall detection.
+- Added a freshly sliced candidate, before/after image, approximate path comparison and illustrated support setup. Recorded that the user’s local slices showed no supports despite saved project settings.
+
 ## 2026-12-09 — compact eight-ornament collection
 
 - Prepared three A1 mini projects, keeping the infant test separate and retaining the adult skull with two lateral jaw connections.

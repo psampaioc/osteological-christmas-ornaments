@@ -1,0 +1,41 @@
+{
+  "project_sha256": "61cf6db48ba74d5b8411b913ae86b7288baaef6274d6e2fea80cae5adad64266",
+  "gcode_sha256": "5252a6c6bc3c4a1db975438135279bc8bc3f8639c215c876a39fb1a97fb6a385",
+  "settings": {
+    "printer_model": "Bambu Lab A1 mini",
+    "curr_bed_type": "Textured PEI Plate",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "layer_height": "0.12",
+    "support_type": "normal(auto)",
+    "enable_support": "1",
+    "support_on_build_plate_only": "1",
+    "support_threshold_angle": "20",
+    "support_top_z_distance": "0.24",
+    "support_bottom_z_distance": "0.24",
+    "support_object_xy_distance": "0.45",
+    "detect_thin_wall": "1",
+    "outer_wall_speed": [
+      "30"
+    ],
+    "inner_wall_speed": [
+      "60"
+    ],
+    "initial_layer_speed": [
+      "20"
+    ]
+  },
+  "parts": [
+    [
+      "1",
+      "normal_part"
+    ]
+  ],
+  "slice_return_code": 0,
+  "warning_message": "",
+  "support_feature_seconds": 2293.134765625,
+  "estimated_seconds": 15350.6845703125,
+  "estimated_g": 23.74444580078125,
+  "limitations": "No physical validation. User screenshots of earlier three plates had no support after local reslice; local setting and Preview must be rechecked. Long straight thread corridor not guaranteed."
+}

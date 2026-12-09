@@ -1,5 +1,7 @@
 # Enfeites osteológicos
 
+**Infantil atual:** [crânio sem bolinha, com detecção de paredes finas](revisions/2026-12-09-infant-sem-bolinha/README.md). Substitui o infantil anterior na bandeja 1. Os projetos 2 e 3 permanecem os mesmos; as prévias locais mostraram apoios ausentes, portanto confirme e refatie antes de qualquer impressão.
+
 **Coleção atual:** [três bandejas candidatas para teste](revisions/2026-12-09-colecao-compacta/README.md), incluindo o infantil com argola de 5 mm e o adulto com mandíbula unida. Leia as limitações antes de imprimir. A distribuição substitui as antigas cinco bandejas abaixo.
 
 **Teste infantil atual:** [crânio ampliado 20% com argola de 5 mm e suportes normais](revisions/2026-12-09-referencia-120-argola-5mm/README.md). O arquivo contém fatiamento, que deve ser conferido no Bambu Studio. A mandíbula pode precisar de cola. Substitui o teste de argola 6 mm abaixo.

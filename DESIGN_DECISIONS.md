@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-09 — remove infant sphere and small detached fragment
+
+The user accepted removal of the small source fragment connected to the visible sphere and any resulting anatomical opening. Reconstruct the largest source component at 120%, retain eyelet backing and 5 mm ring, and omit both local bridge spheres and the 0.896 mm³ isolated fragment. Thin-wall detection is enabled; nearby path sampling improved but does not prove successful extrusion. Confirm support generation in the user’s slicer because their previous previews lacked supports.
+
 ## 2026-12-09 — three-plate candidate and mixed support styles
 
 Keep the infant as the first separate test; combine pelvis and adult skull, and place the femur, clavicle, C2, T6 and sphenoid on the third plate. Preserve each prior geometry and orientation, applying XY translation only. Normal support passes the limited bore screen for pelvis/adult, but normal support on plate 03 intersects the nominal hole cores on three pieces even after local blockers were tried; select a tree support candidate passing that screen, retaining C2 local blocker. Small first-layer contact and close support footprint remain risks, not proven physical pass.
