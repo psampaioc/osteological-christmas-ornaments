@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09 — first-reference infant, 120%
+
+- Preserved the original reference mesh and pose, enlarged uniformly by 20%, and removed the separate coupon and post-reference support blockers.
+- Added separate reference-profile and normal-support project candidates; documented unknown physical-print settings, jaw risk, and slicer limitations.
+
 ## 2026-12-07 — compact plate and thickness trials
 
 - Packed the 19 other ornaments into three separately sliced, supported plates and kept the previously unsuccessful infant as an unproven fourth, two-piece trial.

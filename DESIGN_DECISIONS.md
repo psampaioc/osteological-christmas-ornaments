@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-09 — infant reference unchanged except scale
+
+For the next infant test use the first-reference mesh directly at uniform 120% scale, including the existing local sphere and eyelet; the eyelet becomes 6 mm. Remove the coupon and do not add orbit blockers or later jaw reinforcements. The normal-support alternative changes slicer settings only. The physical result that the user liked had unsaved manual settings and its jaw detached, so neither support removability nor jaw survival is established. Earlier approaches remain archived.
+
 ## Active infant cranium reinforcement
 
 The 13-month infant source has two thin shells and a delicate eyelet attachment. A locally oriented ellipsoid, mostly inside the scalp, adds backing under the original v4.1 eyelet; a 1.6 mm-radius sphere enlarges the existing bridge between the two original shells. The original v4.1 STL is preserved, and all other ornaments are unchanged. Neither the eyelet position nor the 2 mm nominal bore is altered. These are targeted local unions, not a global thickening or remeshing of the skull. The bridge and fine shell remain a structural REVIEW until physical testing.

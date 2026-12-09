@@ -1,5 +1,11 @@
 # Engineering journal
 
+## 2026-12-09 16:59–17:03 UTC — direct 120% infant reference
+
+The user reported the latest project had a floating-region warning and requested the exact first-print reference, 20% larger, without later modifications. The uploaded project SHA-256 `c414ab8d784cb490cba659e95d88abeec99f3a7a2500ddf68a90c51c3d32f4a0` matches the archived original and contains no support-blocker components. Manuel changed settings after the initial failure, but those changes are not recorded in this file. The model mesh XML is byte-identical to the reference; the build transform multiplies the linear rotation by 1.2, and the item is centered on the plate. The coupon and obsolete G-code are removed. Original 5 mm eyelet and 3.2 mm bridge sphere scale to about 6 and 3.84 mm. No later jaw bridges are included; the jaw detached in the physical test.
+
+Bambu Studio 02.09.02.62 CLI completed slices for the saved tree profile (code 0; internal tree influence warnings) and a normal-support alternative with Z gaps 0.24 mm / XY 0.45 mm (code 0). Both generate support paths and are unverified physically. Settings, exact reproduction, machine-preset warnings, estimates and JSON evidence are in [the revision](revisions/2026-12-09-referencia-120/README.md). Original screenshot shows a floating-region warning; its cause on the user’s computer is not established by this test.
+
 This journal records recoverable work only. Times are UTC where recorded. Other detailed records are preserved in the private revision snapshots and generated validation JSON.
 
 ## 2026-12-04 — source acquisition

@@ -4,6 +4,8 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
+Para o novo teste infantil solicitado, use `revisions/2026-12-09-referencia-120/`: a malha do arquivo físico de referência foi mantida intacta com transformação uniforme de 1,2, inclusive argola e pequena ponte esférica, sem bloqueadores e sem reforços novos da mandíbula. Seu perfil normal é um ensaio, não a configuração manual comprovada. A mandíbula pode soltar. Esta instrução específica prevalece sobre a recuperação mínima infantil abaixo; os demais itens não foram modificados.
+
 A geometria ativa é `revisions/2026-12-09-minimal-recovery/`; as bandejas candidatas 01 e 05 estão em `revisions/2026-12-09-removable-supports/plates/`, e as bandejas 02–04 revisadas estão em `revisions/2026-12-09-tree-support-audit/plates/`: crânio infantil (13 meses), crânio adulto com mandíbula, bacia completa, esfenoide, C2, T6, fêmur e clavícula. Não reintroduza a mandíbula como enfeite separado. Priorize fidelidade anatômica, detalhes, uma única peça e intervenções mínimas. A referência infantil é a primeira versão impressa fisicamente, ampliada 20% na anatomia; preserve a argola fechada de 5 mm, sem ampliá-la. Preserve a bacia completa em 90 mm salvo nova orientação. Não acrescente bola central, hastes internas, revestimentos ou reforços generalizados sem pedido; pequenas ligações onde necessárias à montagem devem ser registradas e revistas visualmente. Não substitua a argola por ganchos abertos.
 
 ## Produção e validação

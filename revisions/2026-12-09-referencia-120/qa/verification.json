@@ -1,0 +1,34 @@
+{
+  "reference_sha256": "c414ab8d784cb490cba659e95d88abeec99f3a7a2500ddf68a90c51c3d32f4a0",
+  "unchanged_reference_mesh_sha256": "017d5e27015d39982acb1a87e0cc1ec7aba259c9e486e08c403129b241a6f32c",
+  "main_3mf_sha256": "9c667805ef9c1cc3a48bea010cc0688d155a350bdad69936b8e3219e152a3887",
+  "normal_3mf_sha256": "97648f8c70c0697de22c18db0dbe16a33c14b847e746246190678a7c2c78c3a1",
+  "mesh_identical_to_reference_byte_for_byte": true,
+  "transform": "-0.3590239644 -1.1450335332 0 1.1450335332 -0.3590239644 0 0 0 1.2 90 90 32.1975402",
+  "blockers_in_each": 0,
+  "objects_in_each": 1,
+  "profile_changes_from_reference_to_normal": {
+    "support_bottom_z_distance": [
+      "0.12",
+      "0.24"
+    ],
+    "support_type": [
+      "tree(auto)",
+      "normal(auto)"
+    ],
+    "support_object_xy_distance": [
+      "0.35",
+      "0.45"
+    ],
+    "tree_support_tip_diameter": [
+      "0.8",
+      "0.6"
+    ],
+    "support_top_z_distance": [
+      "0.12",
+      "0.24"
+    ]
+  },
+  "stale_gcode_removed": true,
+  "notes": "Reference file does not record manual changes before successful physical print. Slicer result is not physical validation; raw mesh remains delicate and jaw may separate."
+}
