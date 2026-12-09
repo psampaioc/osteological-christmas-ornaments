@@ -1,0 +1,67 @@
+{
+  "project": "05_Cranio_Adulto.3mf",
+  "limitation": "Nominal slicer line widths and centerline length, not measured physical extrusion or guaranteed connectivity. Model only.",
+  "objects": {
+    "adult_complete.stl": {
+      "length_mm": 547558.7131820609,
+      "under_0_3_mm": 14272.205827289554,
+      "under_0_4_mm": 32988.256630590506,
+      "width_min": 0.0495011,
+      "feature_under_0_3_mm": {
+        "Internal solid infill": 51.78710098841703,
+        "Gap infill": 14097.604934626437,
+        "Floating vertical shell": 122.81379167470584
+      },
+      "examples": [
+        {
+          "z_mm": 1.88,
+          "width_mm": 0.298336,
+          "feature": "Internal solid infill",
+          "line": "G2 X98.331 Y99.861 I-16.871 J-32.008 E.02753"
+        },
+        {
+          "z_mm": 1.88,
+          "width_mm": 0.298336,
+          "feature": "Internal solid infill",
+          "line": "G1 X98.754 Y99.466 E.00771"
+        },
+        {
+          "z_mm": 1.88,
+          "width_mm": 0.287486,
+          "feature": "Internal solid infill",
+          "line": "G1 X97.259 Y100.218 E.01331"
+        },
+        {
+          "z_mm": 1.88,
+          "width_mm": 0.287486,
+          "feature": "Internal solid infill",
+          "line": "G1 X96.492 Y100.584 E.01087"
+        },
+        {
+          "z_mm": 2.36,
+          "width_mm": 0.110564,
+          "feature": "Gap infill",
+          "line": "G2 X95.059 Y90.01 I-24.316 J22.551 E.01033"
+        },
+        {
+          "z_mm": 2.36,
+          "width_mm": 0.160306,
+          "feature": "Gap infill",
+          "line": "G1 X93.62 Y89.047 E.0023"
+        },
+        {
+          "z_mm": 2.36,
+          "width_mm": 0.203492,
+          "feature": "Gap infill",
+          "line": "G1 X93.886 Y89.273 E.00304"
+        },
+        {
+          "z_mm": 2.36,
+          "width_mm": 0.241086,
+          "feature": "Gap infill",
+          "line": "G1 X94.327 Y94.441 E.00222"
+        }
+      ]
+    }
+  }
+}

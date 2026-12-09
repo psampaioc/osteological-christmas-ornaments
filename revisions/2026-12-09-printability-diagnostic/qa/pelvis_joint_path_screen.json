@@ -1,0 +1,89 @@
+{
+  "method": "Nominal model path segments within about 1.0 mm (infant) or 1.5 mm (other) of connector center; endpoints approximated for curves; nearby original anatomy also counts. This cannot prove the connection has continuous paths, fusion, adhesion or strength.",
+  "results": [
+    {
+      "connector": [
+        "12_hip_bone.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mesh_mm": [
+        17.576863302460275,
+        19.846681724581792,
+        -3.824395903479461
+      ],
+      "center_on_plate_mm": [
+        72.44209564987105,
+        70.12549405658231,
+        23.740610396520538
+      ],
+      "nearby_model_segments": {
+        "Inner wall": 335,
+        "Outer wall": 216,
+        "Floating vertical shell": 154,
+        "Sparse infill": 32,
+        "Gap infill": 49,
+        "Internal solid infill": 4
+      },
+      "n_layers": 25,
+      "z_min_max_mm": [
+        22.28,
+        25.16
+      ]
+    },
+    {
+      "connector": [
+        "21_hip_right_for_pelvis.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mesh_mm": [
+        -14.528378182834633,
+        7.9914292479232945,
+        -10.097545902432072
+      ],
+      "center_on_plate_mm": [
+        104.62017506102242,
+        81.78159749081436,
+        17.467460397567926
+      ],
+      "nearby_model_segments": {
+        "Inner wall": 459,
+        "Outer wall": 241,
+        "Gap infill": 156,
+        "Sparse infill": 18
+      },
+      "n_layers": 25,
+      "z_min_max_mm": [
+        16.04,
+        18.92
+      ]
+    },
+    {
+      "connector": [
+        "12_hip_bone.stl",
+        "21_hip_right_for_pelvis.stl"
+      ],
+      "center_mesh_mm": [
+        -0.5930977051771571,
+        -18.392185266063997,
+        22.52310235591081
+      ],
+      "center_on_plate_mm": [
+        90.84863281375098,
+        108.25104744263254,
+        50.088108655910816
+      ],
+      "nearby_model_segments": {
+        "Inner wall": 473,
+        "Outer wall": 373,
+        "Overhang wall": 3,
+        "Gap infill": 11,
+        "Internal solid infill": 9
+      },
+      "n_layers": 25,
+      "z_min_max_mm": [
+        48.68,
+        51.56
+      ]
+    }
+  ]
+}

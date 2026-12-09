@@ -1,0 +1,67 @@
+{
+  "project": "04_Bacia.3mf",
+  "limitation": "Nominal slicer line widths and centerline length, not measured physical extrusion or guaranteed connectivity. Model only.",
+  "objects": {
+    "pelvis_complete.stl": {
+      "length_mm": 448265.9512434714,
+      "under_0_3_mm": 1703.7815386858015,
+      "under_0_4_mm": 14945.965177146643,
+      "width_min": 0.0507743,
+      "feature_under_0_3_mm": {
+        "Gap infill": 1579.714965261348,
+        "Internal solid infill": 28.434831352861067,
+        "Floating vertical shell": 95.63174207159516
+      },
+      "examples": [
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.11849,
+          "feature": "Gap infill",
+          "line": "G1 X88.037 Y93.668 E.00097"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.11849,
+          "feature": "Gap infill",
+          "line": "G1 X88.075 Y93.627 E.00035"
+        },
+        {
+          "z_mm": 1.4,
+          "width_mm": 0.0959568,
+          "feature": "Gap infill",
+          "line": "G1 X88.293 Y96.572 E.00032"
+        },
+        {
+          "z_mm": 1.4,
+          "width_mm": 0.126644,
+          "feature": "Gap infill",
+          "line": "G1 X88.278 Y96.719 E.00073"
+        },
+        {
+          "z_mm": 1.4,
+          "width_mm": 0.126644,
+          "feature": "Gap infill",
+          "line": "G3 X88.24 Y97.048 I-34.797 J-3.857 E.00164"
+        },
+        {
+          "z_mm": 1.52,
+          "width_mm": 0.106752,
+          "feature": "Gap infill",
+          "line": "G2 X95.142 Y92.949 I.483 J-.235 E.00037"
+        },
+        {
+          "z_mm": 1.52,
+          "width_mm": 0.165715,
+          "feature": "Gap infill",
+          "line": "G3 X95.179 Y93.175 I-.381 J.179 E.00158"
+        },
+        {
+          "z_mm": 1.52,
+          "width_mm": 0.165715,
+          "feature": "Gap infill",
+          "line": "G1 X95.188 Y93.271 E.00066"
+        }
+      ]
+    }
+  }
+}

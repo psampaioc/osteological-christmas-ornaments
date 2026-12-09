@@ -1,0 +1,187 @@
+{
+  "project": "03_C2_T6_Esfenoide.3mf",
+  "limitation": "Nominal slicer line widths and centerline length, not measured physical extrusion or guaranteed connectivity. Model only.",
+  "objects": {
+    "vertebra_T6.stl": {
+      "length_mm": 170176.65077230523,
+      "under_0_3_mm": 153.3381489335127,
+      "under_0_4_mm": 5352.496872773826,
+      "width_min": 0.0498933,
+      "feature_under_0_3_mm": {
+        "Gap infill": 153.3381489335127
+      },
+      "examples": [
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.128723,
+          "feature": "Gap infill",
+          "line": "G2 X136.767 Y136.203 I-1.65 J.355 E.00252"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.208967,
+          "feature": "Gap infill",
+          "line": "G1 X136.774 Y135.414 E.00221"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.198798,
+          "feature": "Gap infill",
+          "line": "G1 X136.687 Y135.464 E.00085"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.170708,
+          "feature": "Gap infill",
+          "line": "G1 X136.6 Y135.513 E.00071"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.125819,
+          "feature": "Gap infill",
+          "line": "G1 X145.909 Y102.971 E.004"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.262842,
+          "feature": "Gap infill",
+          "line": "G1 X145.845 Y103.202 E.00355"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.294921,
+          "feature": "Gap infill",
+          "line": "G3 X145.817 Y103.268 I-.077 J.007 E.00098"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.187421,
+          "feature": "Gap infill",
+          "line": "G3 X136.706 Y135.623 I.877 J-.212 E.00175"
+        }
+      ]
+    },
+    "axis_C2.stl": {
+      "length_mm": 194839.22969845927,
+      "under_0_3_mm": 226.7833743252629,
+      "under_0_4_mm": 5472.046393544225,
+      "width_min": 0.0616828,
+      "feature_under_0_3_mm": {
+        "Gap infill": 193.06239281597752,
+        "Floating vertical shell": 22.041672474811307,
+        "Internal solid infill": 11.679309034474175
+      },
+      "examples": [
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.217472,
+          "feature": "Gap infill",
+          "line": "G2 X73.029 Y106.658 I-10.785 J-18.638 E.01169"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.0920879,
+          "feature": "Gap infill",
+          "line": "G1 X71.139 Y108.327 E.00055"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.193821,
+          "feature": "Gap infill",
+          "line": "G1 X39.4 Y119.335 E.00751"
+        },
+        {
+          "z_mm": 0.32,
+          "width_mm": 0.0852602,
+          "feature": "Gap infill",
+          "line": "G2 X45.018 Y146.717 I-.809 J-1.246 E.00054"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.283826,
+          "feature": "Gap infill",
+          "line": "G1 X72.228 Y107.289 E.00245"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.236776,
+          "feature": "Gap infill",
+          "line": "G3 X71.877 Y107.549 I-1.492 J-1.653 E.00452"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.100285,
+          "feature": "Gap infill",
+          "line": "G1 X71.17 Y108.286 E.00062"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.141353,
+          "feature": "Gap infill",
+          "line": "G1 X71.01 Y108.346 E.00097"
+        }
+      ]
+    },
+    "sphenoid.stl": {
+      "length_mm": 204337.46254626985,
+      "under_0_3_mm": 2267.6085326286952,
+      "under_0_4_mm": 8299.240108448927,
+      "width_min": 0.0504207,
+      "feature_under_0_3_mm": {
+        "Gap infill": 2186.0241528349075,
+        "Internal solid infill": 1.223002411976562,
+        "Floating vertical shell": 80.36137738180918
+      },
+      "examples": [
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.0892706,
+          "feature": "Gap infill",
+          "line": "G1 X102.825 Y48.603 E.00026"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.116403,
+          "feature": "Gap infill",
+          "line": "G1 X102.919 Y48.409 E.00095"
+        },
+        {
+          "z_mm": 0.44,
+          "width_mm": 0.165383,
+          "feature": "Gap infill",
+          "line": "G2 X103.19 Y47.87 I-7.665 J-4.194 E.00412"
+        },
+        {
+          "z_mm": 0.56,
+          "width_mm": 0.0971988,
+          "feature": "Gap infill",
+          "line": "G3 X47.884 Y37.457 I-1.023 J.383 E.00154"
+        },
+        {
+          "z_mm": 0.56,
+          "width_mm": 0.0985349,
+          "feature": "Gap infill",
+          "line": "G2 X102.673 Y48.826 I-.972 J-.514 E.00058"
+        },
+        {
+          "z_mm": 0.56,
+          "width_mm": 0.138185,
+          "feature": "Gap infill",
+          "line": "G1 X102.719 Y48.716 E.00066"
+        },
+        {
+          "z_mm": 0.56,
+          "width_mm": 0.179465,
+          "feature": "Gap infill",
+          "line": "G1 X102.769 Y48.584 E.00106"
+        },
+        {
+          "z_mm": 0.56,
+          "width_mm": 0.22554,
+          "feature": "Gap infill",
+          "line": "G1 X102.929 Y48.272 E.00343"
+        }
+      ]
+    }
+  }
+}

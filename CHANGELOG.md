@@ -104,3 +104,9 @@
 * Restaurados os cinco ossos individuais anteriores, crânio adulto com duas ligações laterais e bacia de 90 mm com três ligações locais. Nenhum fêmur duplicado.
 * Preparados cinco 3MF de teste com configuração A1 mini/0,4 mm/PLA; recuperada a orientação infantil do primeiro projeto e reduzidas as velocidades. Ajustes manuais da impressão física desconhecidos. Aplicados bloqueios de suporte localizados nas órbitas e na argola C2, sem afirmação de validação física.
 * Centralizada a documentação ativa; retirados da árvore atual arquivos ZIP antigos redundantes, recuperáveis no commit `383101a`, preservando modelos e evidências históricas por revisão.
+
+## 2026-12-09 — diagnóstico de paredes e conexões
+
+* Reavaliadas as falhas físicas relatadas, conexões da bacia e dos crânios, espessura amostrada dos oito modelos e percursos nos pontos finos.
+* Nos dois projetos dos crânios, ativada a detecção de paredes finas; sem mudança de malha, posição, orientação ou demais configurações. O novo pacote combina esses dois projetos com as três bandejas anteriores. Nenhuma aprovação física é afirmada.
+* Registrados os testes não adotados de reforços locais, os mapas, as limitações e os controles no diretório de diagnóstico.
