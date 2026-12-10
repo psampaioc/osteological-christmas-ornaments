@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Reforços internos e revisão das oito peças
+
+- Ligações infantis deslocadas para dentro, haste natural espessada e sutura posterior reforçada; mandíbula adulta com dois contatos mais internos. Bandejas 01/02 refatiadas e atualizadas nos mesmos caminhos; 03 inalterada. Consulte `revisions/2026-12-10-reforcos-internos/` para imagens, QA e limites.
+
 ## 2026-12-10 — Ligações localizadas no infantil
 
 - Duas ligações laterais na mandíbula e quatro pontos laterais/posteriores foram fundidos ao crânio infantil, com verificações digitais e visuais em `revisions/2026-12-10-ligacoes-infantis/`. O caminho de download foi atualizado; as outras peças não mudaram.

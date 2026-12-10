@@ -1,5 +1,9 @@
 # Engineering journal
 
+## 2026-12-10 — Ligações internas nas peças compostas
+
+Em `revisions/2026-12-10-reforcos-internos/`, registrar imagens e testes das candidatas infantis e adulta, alternativa descartada na bacia, verificação de cinco ossos individuais e resultados de fatiamento. As malhas reproduzidas neste ambiente coincidiram por SHA-256; não houve teste físico.
+
 ## 2026-12-10 — Reforços no infantil e correção de referencial
 
 Detalhes, imagens, QA e reprodução em `revisions/2026-12-10-ligacoes-infantis/`. Seis cápsulas locais, malha fechada e fatiamento sem aviso final; não há ensaio físico. A análise anterior de pontos finos tinha deslocamento de 0,43 mm; a contagem corrigida em ambos os arquivos é 75/89, não 44/89.

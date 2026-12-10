@@ -1,5 +1,7 @@
 # Crânio infantil — ligações localizadas
 
+**Histórica:** a [revisão posterior](../2026-12-10-reforcos-internos/README.md) substituiu as ligações e atualizou os projetos ativos.
+
 [Baixar o 3MF no caminho anterior](../2026-12-09-infant-sem-bolinha/plates/Cranio_infantil_sem_bolinha_paredes_finas.3mf) · [frente antes/depois](renders/comparacao_frente.png) · [lateral esquerda](renders/comparacao_lado_esquerdo.png) · [lateral direita](renders/comparacao_lado_direito.png) · [topo](renders/comparacao_topo.png) · [trajetos de apoios](renders/percurso_apoios.png). Nas comparações, vermelho marca onde a diferença foi visível ao raio virtual: não marca todo o material novo e não é fotografia.
 
 **Modelo digital testado, impressão física ainda não realizada.** A fidelidade visual da geometria e os testes abaixo não garantem aderência, remoção de apoio, fusão de camadas ou resistência ao pendurar. Não afirmar que a impressão não pode falhar ou quebrar. Abrir o projeto na aplicação, conferir configurações e Preview, e refatiar depois de qualquer ajuste antes de enviar à A1 mini.

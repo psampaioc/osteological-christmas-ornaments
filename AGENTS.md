@@ -4,7 +4,7 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
-Em 10 de dezembro, o crânio infantil ativo foi atualizado com seis ligações localizadas em `revisions/2026-12-10-ligacoes-infantis/`; leia o README e QA. O caminho antigo de download foi atualizado, sem alterar as bandejas 02 e 03. A triagem anterior 44/89 estava deslocada; alinhada resulta 75/89. Nenhum ensaio físico de remoção, resistência ou impressão foi realizado; não afirmar garantia.
+A revisão ativa de 10 de dezembro é `revisions/2026-12-10-reforcos-internos/`: infantil com ligações mais internas e espessamento localizado; adulto com contatos da mandíbula mais internos. Bandejas 01/02 foram atualizadas, 03 permanece inalterada. Leia QA e limites; não houve teste físico. A triagem anterior 44/89 estava deslocada; alinhada resulta 75/89. Leia os parágrafos seguintes como histórico, não como entregas ativas.
 
 Revisão de 10 de dezembro: a ponte local presente na reconstrução da referência infantil foi removida junto com a bolinha; não presumir que a peça atual preserva todos os contatos. `revisions/2026-12-09-apoios-espacados/` contém candidatas baseadas nos três projetos enviados pelo usuário, não aprovadas fisicamente. Leia o README específico: a redução de suporte do infantil é pequena e há apoios internos; na bacia o material total ficou igual. Não alegue facilidade de remoção, cobertura completa ou reprodução dos ajustes manuais desconhecidos da impressão de referência. Preserve as malhas, transformações e revisões anteriores.
 

@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-10 — Reforço em contato e aparência interna
+
+Preferir espessar a superfície interna existente e deslocar pequenos contatos em direção ao interior. Uma alternativa na bacia perdeu contato e aumentou a alteração visível, portanto foi rejeitada. A invisibilidade total e resistência física não foram comprovadas.
+
 ## 2026-12-10 — Ligações discretas de calota e mandíbula
 
 Atendendo à revisão do usuário, duas cápsulas laterais de mandíbula, duas da calota e duas posteriores unem localmente regiões do infantil; evitam barra central na boca e bolinha externa. A seleção comparou seções, projeções e a proxy de gargalos; não é certificação de resistência.
