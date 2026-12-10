@@ -1,5 +1,7 @@
 # Coleção compacta — três bandejas candidatas
 
+**Atualização de 10 de dezembro:** os links das bandejas 02 e 03 agora levam às candidatas de apoios mais espaçados. [Veja os parâmetros e limites atuais](../2026-12-09-apoios-espacados/README.md); as estimativas e análises antigas abaixo referem-se à versão anterior, disponível no histórico Git (commit `f33ec7a`). O [infantil atual sem bolinha](../2026-12-09-infant-sem-bolinha/plates/Cranio_infantil_sem_bolinha_paredes_finas.3mf) substitui o link antigo da bandeja 01.
+
 São oito enfeites, um de cada, na Bambu Lab A1 mini, bico 0,4 mm, PLA branco e placa PEI texturizada. Os projetos 3MF incluem os percursos calculados pelo Bambu Studio 02.09.02.62, mas **não estão aprovados por impressão física**. Abra como projeto, confira modelo da impressora, filamento e placa reais e examine Preview por camada. Se o Bambu Studio ajustar ou trocar configurações, refatie e confira novamente.
 
 | Ordem sugerida | Conteúdo | Apoios | Tempo e PLA aproximados |

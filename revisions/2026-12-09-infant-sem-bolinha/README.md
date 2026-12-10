@@ -1,5 +1,7 @@
 # Crânio infantil sem bolinha — teste com paredes finas
 
+**Atualização de 10 de dezembro:** o 3MF no link abaixo foi substituído pela candidata de apoios conservadores; [veja os parâmetros e limites atuais](../2026-12-09-apoios-espacados/README.md). O texto e QA abaixo documentam a versão anterior, preservada no histórico Git (commit `f33ec7a`), e não descrevem o G-code atual. Na versão atual `On build plate only` está desligado e o ângulo é 10°.
+
 [Projeto 3MF fatiado](plates/Cranio_infantil_sem_bolinha_paredes_finas.3mf) · [comparação visual](renders/comparacao_bolinha.png) · [guia ilustrado de suportes](renders/guia_suportes_bambu.png).
 
 A pedido do usuário, a anatomia ampliada em 20% é reconstruída da mesma fonte do primeiro teste, removendo a esfera local adicionada e o pequeno fragmento isolado que ela ligava (volume digital de 0,896 mm³; extensões máximas 3,61 × 1,44 × 1,81 mm). A argola v4.1 de 5 mm, o apoio da argola, a orientação e a ausência de reforços adicionais da mandíbula são mantidos. A mandíbula pode precisar de cola. A reconstrução mantém o casco principal; não prova a resistência das paredes finas ou das ligações internas. A passagem local da argola foi desobstruída por um pequeno corte documentado anteriormente; o caminho reto de 20 mm ainda encontra anatomia mais distante, sem prova de passagem física.

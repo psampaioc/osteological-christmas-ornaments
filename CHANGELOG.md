@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Links anteriores atualizados
+
+- Os três caminhos de download anteriores agora apontam para as candidatas atuais. As versões substituídas continuam no histórico Git (`f33ec7a`); cópias idênticas recentes foram removidas da árvore ativa.
+
 ## 2026-12-10 — Revisão de apoios espaçados
 
 - Compara os três projetos recebidos e apresenta três candidatas para prévia, com modelos e orientação preservados. Os ganhos foram limitados no infantil e ausentes na massa total de apoio da bacia; todos dependem de validação física. Veja `revisions/2026-12-09-apoios-espacados/README.md`.
