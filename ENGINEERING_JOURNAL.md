@@ -1,5 +1,9 @@
 # Engineering journal
 
+## 2026-12-10 — Apoios de três projetos enviados
+
+Comparação e limitações registradas em `revisions/2026-12-09-apoios-espacados/README.md` e `qa/`. Malhas idênticas, transformações dentro de 0,00001; nenhuma impressão física aprovada. A opção infantil com remoção agressiva de apoios foi descartada após triagem apontar menos regiões próximas de apoio. As modificações manuais da impressão de referência continuam desconhecidas.
+
 ## 2026-12-09 — revisão das prévias reais de suportes
 
 O usuário mostrou as três bandejas refatiadas localmente com suportes presentes, relatando apoios internos excessivos no infantil e suportes difíceis na impressão mais recente. Valores e quantidades observáveis e diferenças nas estimativas face aos arquivos arquivados estão em [revisão dos apoios](revisions/2026-12-09-revisao-apoios/README.md); não se conhece ainda o estado local completo de cada projeto. O teste no infantil arquivado com limiar 10° reduziu o suporte aproximado, mas teve 87/630 pontos com apoio próximo na amostra contra 160/630 a 20°; é uma triagem limitada e a redução global não foi adotada. A opção apenas regiões críticas não alterou a estimativa nessa configuração. Projeções e cortes são da simulação arquivada, não do fatiamento do usuário; não implicam aprovação física. Nenhuma bandeja foi alterada.

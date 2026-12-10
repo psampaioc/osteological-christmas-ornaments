@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Revisão de apoios espaçados
+
+- Compara os três projetos recebidos e apresenta três candidatas para prévia, com modelos e orientação preservados. Os ganhos foram limitados no infantil e ausentes na massa total de apoio da bacia; todos dependem de validação física. Veja `revisions/2026-12-09-apoios-espacados/README.md`.
+
 ## 2026-12-09 — infant without sphere and support verification
 
 - Removed the visible shell-bridge sphere and its tiny disconnected source fragment as requested; retained the 5 mm eyelet and enabled thin-wall detection.

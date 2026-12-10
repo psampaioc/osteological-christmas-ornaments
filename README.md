@@ -1,5 +1,7 @@
 # Enfeites osteológicos
 
+**Revisão ativa (10 de dezembro):** [três candidatas com apoios reavaliados](revisions/2026-12-09-apoios-espacados/README.md). As prévias exigem avaliação e nenhum resultado físico está aprovado. Consulte os limites e a comparação; o apoio interno do infantil ainda existe. As revisões abaixo são históricas.
+
 **Revisão pendente dos suportes:** as prévias locais têm apoios, mas o infantil pode ter apoio interno excessivo e os projetos locais apresentam estimativas diferentes das arquivadas. [Veja a avaliação e os próximos passos](revisions/2026-12-09-revisao-apoios/README.md); ainda não há aprovação física.
 
 **Infantil atual:** [crânio sem bolinha, com detecção de paredes finas](revisions/2026-12-09-infant-sem-bolinha/README.md). Substitui o infantil anterior na bandeja 1. Os projetos 2 e 3 permanecem os mesmos; as prévias locais mostraram apoios ausentes, portanto confirme e refatie antes de qualquer impressão.

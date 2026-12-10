@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-10 — Apoios conservadores
+
+Entregar candidatas de revisão com espaçamento moderado, reconhecendo que mais espaçamento não garantiu menos material nem fácil remoção. Não remover drasticamente o apoio interno infantil quando isso também remove suporte em áreas da face e mandíbula; validar em prévia e depois fisicamente.
+
 ## 2026-12-09 — remove infant sphere and small detached fragment
 
 The user accepted removal of the small source fragment connected to the visible sphere and any resulting anatomical opening. Reconstruct the largest source component at 120%, retain eyelet backing and 5 mm ring, and omit both local bridge spheres and the 0.896 mm³ isolated fragment. Thin-wall detection is enabled; nearby path sampling improved but does not prove successful extrusion. Confirm support generation in the user’s slicer because their previous previews lacked supports.

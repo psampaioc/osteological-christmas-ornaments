@@ -4,6 +4,8 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
+Revisão de 10 de dezembro: `revisions/2026-12-09-apoios-espacados/` contém candidatas baseadas nos três projetos enviados pelo usuário, não aprovadas fisicamente. Leia o README específico: a redução de suporte do infantil é pequena e há apoios internos; na bacia o material total ficou igual. Não alegue facilidade de remoção, cobertura completa ou reprodução dos ajustes manuais desconhecidos da impressão de referência. Preserve as malhas, transformações e revisões anteriores.
+
 O teste infantil mais recente está em `revisions/2026-12-09-infant-sem-bolinha/`: a esfera e o fragmento isolado de 0,896 mm³ foram removidos por pedido do usuário; crânio principal, escala 120% e argola de 5 mm permanecem, detecção de paredes finas está ativa. Ele substitui o infantil anterior, preservando o restante da coleção. As prévias no Bambu Studio do usuário mostraram ausência de apoios nas três bandejas apesar dos parâmetros gravados; nunca assumir que o fatiamento local manteve os apoios sem conferência de Support e Preview.
 
 Para a seleção atual, use `revisions/2026-12-09-colecao-compacta/`: três bandejas candidatas (infantil sozinho, bacia com adulto, cinco ossos). A bandeja 03 usa suportes em árvore após as tentativas normais mostrarem trajetos próximos das argolas; a C2 tem modificador de bloqueio localizado. Preserve os resultados e não afirme validação física. Esta instrução substitui as distribuições anteriores.
