@@ -1,0 +1,127 @@
+{
+  "base_sha256": "7e2dda4618930db77053723a518aae501bdaa01523f4a5a43636072f0eece9ba",
+  "added_mm3": 8.08757720038193,
+  "connections": [
+    {
+      "name": "jaw_left",
+      "endpoint_a_mm": [
+        -13.35099678,
+        -8.715327760000001,
+        7.37765121
+      ],
+      "endpoint_b_mm": [
+        -14.15099678,
+        -10.31532776,
+        8.17765121
+      ],
+      "radius_mm": 1.0,
+      "endpoint_intersection_mm3": [
+        3.8424190344003315,
+        3.8077002879729918
+      ],
+      "total_overlap_mm3": 8.686020022355654,
+      "capsule_volume_mm3": 10.163808871505863
+    },
+    {
+      "name": "jaw_right",
+      "endpoint_a_mm": [
+        13.04900322,
+        -8.715327760000001,
+        6.57765121
+      ],
+      "endpoint_b_mm": [
+        13.04900322,
+        -10.31532776,
+        6.57765121
+      ],
+      "radius_mm": 1.0,
+      "endpoint_intersection_mm3": [
+        3.5535008617677057,
+        3.691463699799499
+      ],
+      "total_overlap_mm3": 7.661305538471528,
+      "capsule_volume_mm3": 9.041382149690023
+    },
+    {
+      "name": "shell_left",
+      "endpoint_a_mm": [
+        -19.35,
+        10.08,
+        8.98
+      ],
+      "endpoint_b_mm": [
+        -18.95,
+        10.88,
+        10.18
+      ],
+      "radius_mm": 0.75,
+      "endpoint_intersection_mm3": [
+        1.286401558114612,
+        1.057553384865912
+      ],
+      "total_overlap_mm3": 2.476504414099196,
+      "capsule_volume_mm3": 4.335216034230956
+    },
+    {
+      "name": "shell_right",
+      "endpoint_a_mm": [
+        19.45,
+        10.48,
+        6.98
+      ],
+      "endpoint_b_mm": [
+        18.65,
+        10.48,
+        8.18
+      ],
+      "radius_mm": 0.75,
+      "endpoint_intersection_mm3": [
+        1.2686779485249613,
+        1.3797902721098936
+      ],
+      "total_overlap_mm3": 2.8703266053561856,
+      "capsule_volume_mm3": 4.239620806034466
+    },
+    {
+      "name": "posterior_base_left",
+      "endpoint_a_mm": [
+        -8.15099678,
+        -16.31532776,
+        -11.02234879
+      ],
+      "endpoint_b_mm": [
+        -8.15099678,
+        -16.31532776,
+        -12.22234879
+      ],
+      "radius_mm": 0.8,
+      "endpoint_intersection_mm3": [
+        1.6463254404309342,
+        1.5979556795501282
+      ],
+      "total_overlap_mm3": 3.27034135592033,
+      "capsule_volume_mm3": 4.469370295736056
+    },
+    {
+      "name": "posterior_base_right",
+      "endpoint_a_mm": [
+        6.64900322,
+        -16.31532776,
+        -12.22234879
+      ],
+      "endpoint_b_mm": [
+        6.64900322,
+        -16.31532776,
+        -13.02234879
+      ],
+      "radius_mm": 0.8,
+      "endpoint_intersection_mm3": [
+        1.7816844876514963,
+        1.4789248801503074
+      ],
+      "total_overlap_mm3": 2.867603622629504,
+      "capsule_volume_mm3": 3.670280300286558
+    }
+  ],
+  "note": "The 0.4-mm erosion cores and endpoint overlap are geometric proxies, not evidence of print or bond strength."
+}

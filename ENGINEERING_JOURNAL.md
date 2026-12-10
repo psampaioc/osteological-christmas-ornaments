@@ -1,5 +1,9 @@
 # Engineering journal
 
+## 2026-12-10 — Reforços no infantil e correção de referencial
+
+Detalhes, imagens, QA e reprodução em `revisions/2026-12-10-ligacoes-infantis/`. Seis cápsulas locais, malha fechada e fatiamento sem aviso final; não há ensaio físico. A análise anterior de pontos finos tinha deslocamento de 0,43 mm; a contagem corrigida em ambos os arquivos é 75/89, não 44/89.
+
 ## 2026-12-10 — Apoios de três projetos enviados
 
 Comparação e limitações registradas em `revisions/2026-12-09-apoios-espacados/README.md` e `qa/`. Malhas idênticas, transformações dentro de 0,00001; nenhuma impressão física aprovada. A opção infantil com remoção agressiva de apoios foi descartada após triagem apontar menos regiões próximas de apoio. As modificações manuais da impressão de referência continuam desconhecidas.

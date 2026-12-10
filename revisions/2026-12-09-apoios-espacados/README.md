@@ -1,5 +1,7 @@
 # Avaliação de apoios mais espaçados — 10 de dezembro
 
+**Atualização posterior:** o 3MF infantil no caminho abaixo agora contém seis ligações localizadas; consulte [a revisão ativa e os ensaios](../2026-12-10-ligacoes-infantis/README.md). A contagem 44/89 nesta página está incorreta por deslocamento de referencial; corrigida para 75/89. O texto e QA abaixo preservam a avaliação anterior.
+
 **Candidatas para revisar no Bambu Studio, não aprovadas fisicamente.** Todos os projetos foram fatiados localmente em Bambu Studio 02.09.02.62, A1 mini 0,4 mm, PLA, PEI texturizada e camada 0,12 mm. Abra como projeto, confira as configurações, clique em Slice plate e examine a prévia. A reabertura ou outra versão do Studio pode alterar configurações; não presuma que um fatiamento anterior seja igual ao exibido. Eles contêm G-code gerado localmente, mas refatie após qualquer alteração e antes de encaminhar à impressora. Remoção, adesão e resistência não foram testadas na máquina física.
 
 1. [Infantil — apoios conservadores](../2026-12-09-infant-sem-bolinha/plates/Cranio_infantil_sem_bolinha_paredes_finas.3mf): normal automático, 10°, permite iniciar apoio no modelo, base 3,2 mm e interface 0,7 mm. É uma redução conservadora: na simulação o suporte total caiu cerca de 2,5%, e a estimativa em uma região interna aproximada caiu 7,8%. A geometria dessa região é somente uma aproximação e pode haver apoio preso dentro. Não reproduz comprovadamente a primeira impressão: as mudanças manuais de Manuel são desconhecidas. Mandíbula pode se soltar.

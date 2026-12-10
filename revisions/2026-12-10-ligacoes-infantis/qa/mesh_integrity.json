@@ -1,0 +1,19 @@
+{
+  "vertices": 347067,
+  "faces": 694782,
+  "finite_vertices": true,
+  "watertight": true,
+  "winding_consistent": true,
+  "is_volume": true,
+  "components": 1,
+  "volume_mm3": 12016.992558687518,
+  "surface_area_mm2": 20815.115873418246,
+  "extents_mm": [
+    44.23881149291992,
+    67.9508056640625,
+    64.39508247375488
+  ],
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "non_two_face_edges": 0
+}

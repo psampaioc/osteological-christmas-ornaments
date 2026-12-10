@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-10 — Ligações discretas de calota e mandíbula
+
+Atendendo à revisão do usuário, duas cápsulas laterais de mandíbula, duas da calota e duas posteriores unem localmente regiões do infantil; evitam barra central na boca e bolinha externa. A seleção comparou seções, projeções e a proxy de gargalos; não é certificação de resistência.
+
 ## 2026-12-10 — Apoios conservadores
 
 Entregar candidatas de revisão com espaçamento moderado, reconhecendo que mais espaçamento não garantiu menos material nem fácil remoção. Não remover drasticamente o apoio interno infantil quando isso também remove suporte em áreas da face e mandíbula; validar em prévia e depois fisicamente.

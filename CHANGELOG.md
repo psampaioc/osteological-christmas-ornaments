@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 — Ligações localizadas no infantil
+
+- Duas ligações laterais na mandíbula e quatro pontos laterais/posteriores foram fundidos ao crânio infantil, com verificações digitais e visuais em `revisions/2026-12-10-ligacoes-infantis/`. O caminho de download foi atualizado; as outras peças não mudaram.
+- Corrige a triagem anterior 44/89, que usava referenciais desalinhados: 75/89 com alinhamento corrigido.
+
 ## 2026-12-10 — Checagem das uniões e velocidades
 
 - Comparação da referência infantil e dos três projetos atuais, com triagens dos percursos nas uniões e velocidades observadas. Identificada remoção de ponte local no infantil; os arquivos permanecem candidatos, sem aprovação física.

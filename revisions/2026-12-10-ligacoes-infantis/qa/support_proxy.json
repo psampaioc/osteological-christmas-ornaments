@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "support_total_E_mm": 6012.592,
+    "ellipsoid_E_mm": 407.591,
+    "ellipsoid_segments": 1298,
+    "note": "Midpoints only including arc chord midpoints; ellipsoid is approximate inner cranial region and may include/exclude noncavity; material length, not volume of trapped support."
+  },
+  "candidate": {
+    "support_total_E_mm": 6007.357,
+    "ellipsoid_E_mm": 404.745,
+    "ellipsoid_segments": 1298,
+    "note": "Midpoints only including arc chord midpoints; ellipsoid is approximate inner cranial region and may include/exclude noncavity; material length, not volume of trapped support."
+  }
+}

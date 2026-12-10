@@ -1,5 +1,7 @@
 # Crânio infantil sem bolinha — teste com paredes finas
 
+**Atualização posterior:** o 3MF no link abaixo recebeu ligações localizadas de calota, base posterior e mandíbula; consulte [revisão ativa](../2026-12-10-ligacoes-infantis/README.md). Os dados a seguir são históricos.
+
 **Atualização de 10 de dezembro:** o 3MF no link abaixo foi substituído pela candidata de apoios conservadores; [veja os parâmetros e limites atuais](../2026-12-09-apoios-espacados/README.md). O texto e QA abaixo documentam a versão anterior, preservada no histórico Git (commit `f33ec7a`), e não descrevem o G-code atual. Na versão atual `On build plate only` está desligado e o ângulo é 10°.
 
 [Projeto 3MF fatiado](plates/Cranio_infantil_sem_bolinha_paredes_finas.3mf) · [comparação visual](renders/comparacao_bolinha.png) · [guia ilustrado de suportes](renders/guia_suportes_bambu.png).

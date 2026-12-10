@@ -1,0 +1,37 @@
+{
+  "project": "/workspace/scratch/cranium-bridges-final/sliced/candidate.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "cranio_infantil_ligacoes_localizadas.stl | Support interface": {
+      "segments": 36,
+      "path_length_mm_approx": 86.05352635885734,
+      "extruded_filament_mm": 2.65058
+    },
+    "cranio_infantil_ligacoes_localizadas.stl | Support transition": {
+      "segments": 8,
+      "path_length_mm_approx": 18.496999999999986,
+      "extruded_filament_mm": 0.56839
+    },
+    "cranio_infantil_ligacoes_localizadas.stl | Support": {
+      "segments": 573,
+      "path_length_mm_approx": 4405.609783581347,
+      "extruded_filament_mm": 164.12894000000014
+    },
+    "cranio_infantil_ligacoes_localizadas.stl | Outer wall": {
+      "segments": 20,
+      "path_length_mm_approx": 5.590093933007479,
+      "extruded_filament_mm": 0.19066000000000005
+    },
+    "cranio_infantil_ligacoes_localizadas.stl | Inner wall": {
+      "segments": 5,
+      "path_length_mm_approx": 1.4113416847157485,
+      "extruded_filament_mm": 0.052559999999999996
+    },
+    "cranio_infantil_ligacoes_localizadas.stl | Gap infill": {
+      "segments": 2,
+      "path_length_mm_approx": 0.41679647593429625,
+      "extruded_filament_mm": 0.00639
+    }
+  }
+}
