@@ -10,7 +10,7 @@ Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu L
 
 **São candidatas digitais, ainda sem ensaio físico.** Abra, confira a impressora e os suportes e refatie no Bambu Studio local. Contatos digitais e fatiamento não garantem resistência, aderência ou fácil remoção de suporte. A primeira impressão infantil foi parcialmente bem-sucedida, mas as alterações manuais que produziram esse resultado não foram registradas por completo.
 
-A [revisão dos reforços internos](revisions/2026-12-10-reforcos-internos/README.md) explica a geometria, as comparações visuais, configurações e limites dos testes atuais. A [revisão dos suportes](revisions/2026-12-09-apoios-espacados/README.md) documenta as tentativas e seus limites; ainda há apoios internos no infantil. A bandeja 03 conserva suportes em árvore, com bloqueador localizado na C2.
+O [prolongamento da parede infantil](revisions/2026-12-10-parede-infantil/README.md) registra a ligação mais recente e suas verificações. A [revisão dos reforços internos](revisions/2026-12-10-reforcos-internos/README.md) explica a geometria, as comparações visuais, configurações e limites dos testes atuais. A [revisão dos suportes](revisions/2026-12-09-apoios-espacados/README.md) documenta as tentativas e seus limites; ainda há apoios internos no infantil. A bandeja 03 conserva suportes em árvore, com bloqueador localizado na C2.
 
 ![Catálogo frontal dos oito enfeites, em escala comum](revisions/2026-12-09-minimal-recovery/renders/catalogo_frontal.png)
 

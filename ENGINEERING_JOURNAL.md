@@ -1,5 +1,9 @@
 # Engineering journal
 
+## 2026-12-10 — União da parede infantil confirmada
+
+O usuário confirmou a parede longa na imagem. O prolongamento une regiões distintas no recorte local; triagem aproximada dos trajetos em 3D passou de componentes separados para um componente. Detalhes, limites e reprodução em `revisions/2026-12-10-parede-infantil/`. Sem ensaio físico.
+
 ## 2026-12-10 — Ligações internas nas peças compostas
 
 Em `revisions/2026-12-10-reforcos-internos/`, registrar imagens e testes das candidatas infantis e adulta, alternativa descartada na bacia, verificação de cinco ossos individuais e resultados de fatiamento. As malhas reproduzidas neste ambiente coincidiram por SHA-256; não houve teste físico.

@@ -1,0 +1,37 @@
+{
+  "project": "/workspace/scratch/cranium-tip/sliced_parede_v3/candidate_sliced.3mf",
+  "sampled_points": [
+    {
+      "y": 4.32,
+      "z": 1.5,
+      "thickness": 0.29458340984458076,
+      "xmid": -21.036798268422224
+    },
+    {
+      "y": 3.97,
+      "z": 2.0,
+      "thickness": 0.3566759217305844,
+      "xmid": -20.9588194619758
+    },
+    {
+      "y": 6.08,
+      "z": 2.0,
+      "thickness": 0.3825407135518297,
+      "xmid": -20.95653225578186
+    },
+    {
+      "y": 3.77,
+      "z": 2.5,
+      "thickness": 0.4058442582643096,
+      "xmid": -20.860241134898626
+    }
+  ],
+  "matches": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "matched": 4,
+  "method": "Approximate proximity to nominal model paths, XY half line width + 0.1mm and Z 0.13mm; not proof of actual extrusion or strength."
+}

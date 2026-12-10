@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Parede longa infantil conectada
+
+- Prolongada a parede confirmada pelo usuário até a região vizinha, com checagens de malha e percursos. Bandeja 01 atualizada; veja `revisions/2026-12-10-parede-infantil/`.
+
 ## 2026-12-10 — Reforços internos e revisão das oito peças
 
 - Ligações infantis deslocadas para dentro, haste natural espessada e sutura posterior reforçada; mandíbula adulta com dois contatos mais internos. Bandejas 01/02 refatiadas e atualizadas nos mesmos caminhos; 03 inalterada. Consulte `revisions/2026-12-10-reforcos-internos/` para imagens, QA e limites.

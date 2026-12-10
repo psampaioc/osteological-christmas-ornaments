@@ -1,5 +1,9 @@
 # Design decisions
 
+## 2026-12-10 — Continuação localizada da parede infantil
+
+Prolongar a parede longa confirmada na direção do osso vizinho, com ligeira curvatura para dentro. A extensão é pequena e parcialmente visível em algumas vistas; não afirmar invisibilidade ou resistência física garantidas.
+
 ## 2026-12-10 — Reforço em contato e aparência interna
 
 Preferir espessar a superfície interna existente e deslocar pequenos contatos em direção ao interior. Uma alternativa na bacia perdeu contato e aumentou a alteração visível, portanto foi rejeitada. A invisibilidade total e resistência física não foram comprovadas.

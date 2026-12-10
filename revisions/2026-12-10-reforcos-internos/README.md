@@ -4,7 +4,7 @@ Arquivos nos mesmos caminhos de download: [infantil](../2026-12-09-infant-sem-bo
 
 **São candidatas digitais, não peças aprovadas fisicamente.** As medidas, interseções e fatiamentos abaixo não demonstram resistência, união entre camadas, aderência à mesa ou remoção fácil dos suportes. Não garantem que uma peça não falhará ou quebrará. As configurações manuais da impressão que o usuário gostou continuam desconhecidas. Refatie e confira as três prévias no Bambu Studio local antes de imprimir.
 
-**Identificação pendente:** [vista da parede longa indicada pelo usuário](renders/identificacao_parede_longa.png). É uma imagem de referência; o projeto 3MF ainda não recebeu uma nova ligação nessa região.
+**Identificação confirmada:** [vista da parede longa indicada pelo usuário](renders/identificacao_parede_longa.png). A [revisão posterior](../2026-12-10-parede-infantil/README.md) prolonga e verifica a ligação nessa região.
 
 ## O que foi alterado
 
