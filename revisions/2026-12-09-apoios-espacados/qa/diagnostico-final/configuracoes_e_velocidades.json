@@ -1,0 +1,472 @@
+{
+  "Cranio_infantil_sem_bolinha_paredes_finas.3mf": {
+    "settings": {
+      "printer_model": "Bambu Lab A1 mini",
+      "printer_settings_id": "Bambu Lab A1 mini 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "filament_type": [
+        "PLA"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "layer_height": "0.12",
+      "initial_layer_print_height": "0.2",
+      "wall_generator": "classic",
+      "detect_thin_wall": "1",
+      "enable_support": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "0",
+      "support_threshold_angle": "10",
+      "support_base_pattern_spacing": "3.2",
+      "support_interface_spacing": "0.7",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "support_object_xy_distance": "0.45",
+      "outer_wall_speed": [
+        "30"
+      ],
+      "inner_wall_speed": [
+        "60"
+      ],
+      "overhang_1_4_speed": [
+        "60"
+      ],
+      "overhang_2_4_speed": [
+        "30"
+      ],
+      "overhang_3_4_speed": [
+        "10"
+      ],
+      "overhang_4_4_speed": [
+        "10"
+      ],
+      "initial_layer_speed": [
+        "20"
+      ],
+      "support_speed": [
+        "60"
+      ],
+      "support_interface_speed": [
+        "40"
+      ],
+      "slow_down_for_layer_cooling": [
+        "1"
+      ],
+      "brim_type": "auto_brim",
+      "brim_width": "5"
+    },
+    "objects": {
+      "2": "cranio_infantil_120_sem_bolinha.stl"
+    },
+    "nonname_object_metadata": {
+      "cranio_infantil_120_sem_bolinha.stl": {
+        "null": null
+      }
+    },
+    "gcode_extrusion_mode": "relative",
+    "speed_segments": {
+      "cranio_infantil_120_sem_bolinha.stl | Support interface": {
+        "segments": 8554,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "cranio_infantil_120_sem_bolinha.stl | Support": {
+        "segments": 72729,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "cranio_infantil_120_sem_bolinha.stl | Outer wall": {
+        "segments": 321506,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "cranio_infantil_120_sem_bolinha.stl | Inner wall": {
+        "segments": 91822,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "cranio_infantil_120_sem_bolinha.stl | Overhang wall": {
+        "segments": 1950,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      }
+    },
+    "limitations": "Feed rate commanded for sampled extrusion segments, not actual reached speed; firmware acceleration, runtime speed factor, arc travel and temperatures alter actual motion; not all parts independently characterized; no physical validation."
+  },
+  "Bandeja_02_Bacia_Cranio_Adulto.3mf": {
+    "settings": {
+      "printer_model": "Bambu Lab A1 mini",
+      "printer_settings_id": "Bambu Lab A1 mini 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "filament_type": [
+        "PLA"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "layer_height": "0.12",
+      "initial_layer_print_height": "0.2",
+      "wall_generator": "classic",
+      "detect_thin_wall": "1",
+      "enable_support": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1",
+      "support_threshold_angle": "30",
+      "support_base_pattern_spacing": "3.2",
+      "support_interface_spacing": "0.7",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "support_object_xy_distance": "0.45",
+      "outer_wall_speed": [
+        "30"
+      ],
+      "inner_wall_speed": [
+        "60"
+      ],
+      "overhang_1_4_speed": [
+        "60"
+      ],
+      "overhang_2_4_speed": [
+        "30"
+      ],
+      "overhang_3_4_speed": [
+        "10"
+      ],
+      "overhang_4_4_speed": [
+        "10"
+      ],
+      "initial_layer_speed": [
+        "20"
+      ],
+      "support_speed": [
+        "60"
+      ],
+      "support_interface_speed": [
+        "40"
+      ],
+      "slow_down_for_layer_cooling": [
+        "1"
+      ],
+      "brim_type": "auto_brim",
+      "brim_width": "5"
+    },
+    "objects": {
+      "2": "pelvis_complete.stl",
+      "4": "adult_complete.stl"
+    },
+    "nonname_object_metadata": {
+      "pelvis_complete.stl": {
+        "null": null
+      },
+      "adult_complete.stl": {
+        "null": null
+      }
+    },
+    "gcode_extrusion_mode": "relative",
+    "speed_segments": {
+      "adult_complete.stl | Support": {
+        "segments": 14290,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "adult_complete.stl | Support interface": {
+        "segments": 2382,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "adult_complete.stl | Inner wall": {
+        "segments": 93077,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "adult_complete.stl | Outer wall": {
+        "segments": 199420,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "pelvis_complete.stl | Support interface": {
+        "segments": 3671,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "pelvis_complete.stl | Support": {
+        "segments": 20855,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "pelvis_complete.stl | Outer wall": {
+        "segments": 153585,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "adult_complete.stl | Overhang wall": {
+        "segments": 1218,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "pelvis_complete.stl | Inner wall": {
+        "segments": 70579,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "pelvis_complete.stl | Overhang wall": {
+        "segments": 666,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      }
+    },
+    "limitations": "Feed rate commanded for sampled extrusion segments, not actual reached speed; firmware acceleration, runtime speed factor, arc travel and temperatures alter actual motion; not all parts independently characterized; no physical validation."
+  },
+  "Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf": {
+    "settings": {
+      "printer_model": "Bambu Lab A1 mini",
+      "printer_settings_id": "Bambu Lab A1 mini 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "filament_type": [
+        "PLA"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "layer_height": "0.12",
+      "initial_layer_print_height": "0.2",
+      "wall_generator": "classic",
+      "detect_thin_wall": "1",
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "support_on_build_plate_only": "1",
+      "support_threshold_angle": "30",
+      "support_base_pattern_spacing": "2.5",
+      "support_interface_spacing": "0.5",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "support_object_xy_distance": "0.45",
+      "outer_wall_speed": [
+        "30"
+      ],
+      "inner_wall_speed": [
+        "60"
+      ],
+      "overhang_1_4_speed": [
+        "60"
+      ],
+      "overhang_2_4_speed": [
+        "30"
+      ],
+      "overhang_3_4_speed": [
+        "10"
+      ],
+      "overhang_4_4_speed": [
+        "10"
+      ],
+      "initial_layer_speed": [
+        "20"
+      ],
+      "support_speed": [
+        "60"
+      ],
+      "support_interface_speed": [
+        "40"
+      ],
+      "slow_down_for_layer_cooling": [
+        "1"
+      ],
+      "brim_type": "outer_only",
+      "brim_width": "5"
+    },
+    "objects": {
+      "2": "femur.stl",
+      "4": "clavicle.stl",
+      "7": "axis_C2.stl",
+      "9": "vertebra_T6.stl",
+      "11": "sphenoid.stl"
+    },
+    "nonname_object_metadata": {
+      "femur.stl": {
+        "null": null
+      },
+      "clavicle.stl": {
+        "null": null
+      },
+      "axis_C2.stl": {
+        "null": null
+      },
+      "vertebra_T6.stl": {
+        "null": null
+      },
+      "sphenoid.stl": {
+        "null": null
+      }
+    },
+    "gcode_extrusion_mode": "relative",
+    "speed_segments": {
+      "sphenoid.stl | Support": {
+        "segments": 26219,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "sphenoid.stl | Support interface": {
+        "segments": 696,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "sphenoid.stl | Outer wall": {
+        "segments": 62221,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "vertebra_T6.stl | Support": {
+        "segments": 11136,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "vertebra_T6.stl | Outer wall": {
+        "segments": 48095,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "axis_C2.stl | Support interface": {
+        "segments": 2267,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "axis_C2.stl | Support": {
+        "segments": 17038,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "axis_C2.stl | Outer wall": {
+        "segments": 52511,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "clavicle.stl | Support": {
+        "segments": 12901,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "clavicle.stl | Support interface": {
+        "segments": 2438,
+        "min_mm_s": 20.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "clavicle.stl | Outer wall": {
+        "segments": 19825,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "clavicle.stl | Inner wall": {
+        "segments": 11804,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "femur.stl | Support": {
+        "segments": 10947,
+        "min_mm_s": 20.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "femur.stl | Outer wall": {
+        "segments": 23880,
+        "min_mm_s": 10.0,
+        "median_mm_s": 30.0,
+        "max_mm_s": 60.0
+      },
+      "femur.stl | Inner wall": {
+        "segments": 13932,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "sphenoid.stl | Overhang wall": {
+        "segments": 271,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "vertebra_T6.stl | Overhang wall": {
+        "segments": 223,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "vertebra_T6.stl | Inner wall": {
+        "segments": 29601,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "axis_C2.stl | Inner wall": {
+        "segments": 37864,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "axis_C2.stl | Overhang wall": {
+        "segments": 702,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "clavicle.stl | Overhang wall": {
+        "segments": 984,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "femur.stl | Overhang wall": {
+        "segments": 744,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      },
+      "sphenoid.stl | Inner wall": {
+        "segments": 41715,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "femur.stl | Support interface": {
+        "segments": 2827,
+        "min_mm_s": 40.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      },
+      "vertebra_T6.stl | Support interface": {
+        "segments": 405,
+        "min_mm_s": 40.0,
+        "median_mm_s": 40.0,
+        "max_mm_s": 40.0
+      }
+    },
+    "limitations": "Feed rate commanded for sampled extrusion segments, not actual reached speed; firmware acceleration, runtime speed factor, arc travel and temperatures alter actual motion; not all parts independently characterized; no physical validation."
+  }
+}

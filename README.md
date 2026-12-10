@@ -12,7 +12,7 @@
 
 **Teste infantil solicitado em 9 de dezembro:** [crânio de referência ampliado 20%](revisions/2026-12-09-referencia-120/README.md), sem bloqueadores, disponível com perfis de suporte normal ou original. A mandíbula pode se soltar; ainda requer teste físico. Essa alternativa substitui a bandeja infantil indicada na tabela abaixo para este teste.
 
-Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu Lab A1 mini. A revisão atual recupera a geometria da primeira impressão do crânio infantil, aumenta a anatomia em 20% e usa pequenas ligações locais para manter a mandíbula no lugar. Os modelos mantêm a argola de 5 mm para fio.
+Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu Lab A1 mini. A revisão atual reconstrói a partir da primeira referência a anatomia infantil ampliada em 20%, com remoções locais pedidas depois. O adulto usa duas ligações laterais na mandíbula; o infantil não tem essas ligações adicionais e sua mandíbula pode precisar de cola. Os modelos mantêm a argola de 5 mm para fio.
 
 ![Catálogo frontal dos oito enfeites, em escala comum](revisions/2026-12-09-minimal-recovery/renders/catalogo_frontal.png)
 

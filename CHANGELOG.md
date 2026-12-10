@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-10 — Checagem das uniões e velocidades
+
+- Comparação da referência infantil e dos três projetos atuais, com triagens dos percursos nas uniões e velocidades observadas. Identificada remoção de ponte local no infantil; os arquivos permanecem candidatos, sem aprovação física.
+
 ## 2026-12-10 — Links anteriores atualizados
 
 - Os três caminhos de download anteriores agora apontam para as candidatas atuais. As versões substituídas continuam no histórico Git (`f33ec7a`); cópias idênticas recentes foram removidas da árvore ativa.
