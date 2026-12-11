@@ -4,7 +4,7 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 ## Objetivo ativo
 
-A revisão ativa infantil é `revisions/2026-12-10-parede-infantil/`: parede longa confirmada pelo usuário, espessada previamente e prolongada até o trecho vizinho. A bandeja 01 foi atualizada; 02 e 03 permanecem inalteradas. Leia QA e limites; não houve teste físico. Os parágrafos seguintes são histórico, não entregas ativas.
+A revisão ativa das orientações é `revisions/2026-12-11-orientacoes/`: a bacia da bandeja 02 foi invertida e inclinada; geometria e demais peças foram preservadas. Leia as evidências e limites antes de alterar. A revisão ativa infantil é `revisions/2026-12-10-parede-infantil/`: parede longa confirmada pelo usuário, espessada previamente e prolongada até o trecho vizinho. Na revisão infantil de 10 de dezembro, 01 foi atualizada; as bandejas 02 e 03 ficaram inalteradas até a revisão posterior da bacia. Leia QA e limites; não houve teste físico. Os parágrafos seguintes são histórico, não entregas ativas.
 
 Revisão de 10 de dezembro: a ponte local presente na reconstrução da referência infantil foi removida junto com a bolinha; não presumir que a peça atual preserva todos os contatos. `revisions/2026-12-09-apoios-espacados/` contém candidatas baseadas nos três projetos enviados pelo usuário, não aprovadas fisicamente. Leia o README específico: a redução de suporte do infantil é pequena e há apoios internos; na bacia o material total ficou igual. Não alegue facilidade de remoção, cobertura completa ou reprodução dos ajustes manuais desconhecidos da impressão de referência. Preserve as malhas, transformações e revisões anteriores.
 

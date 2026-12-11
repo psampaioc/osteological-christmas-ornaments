@@ -1,5 +1,7 @@
 # Design decisions
 
+- 2026-12-11: orientar a extremidade inferior do sacro para cima com inversão e inclinação de 10°, mantendo malhas e perfil; decisão sujeita a revisão visual e teste físico.
+
 ## 2026-12-10 — Continuação localizada da parede infantil
 
 Prolongar a parede longa confirmada na direção do osso vizinho, com ligeira curvatura para dentro. A extensão é pequena e parcialmente visível em algumas vistas; não afirmar invisibilidade ou resistência física garantidas.

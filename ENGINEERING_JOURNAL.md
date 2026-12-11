@@ -1,5 +1,7 @@
 # Engineering journal
 
+- 2026-12-11: ensaiada a inversão da bacia com inclinação de 10°, fatiamento Bambu e verificação aproximada de argolas, suportes e junções; detalhes e limites em `revisions/2026-12-11-orientacoes/`.
+
 ## 2026-12-10 — União da parede infantil confirmada
 
 O usuário confirmou a parede longa na imagem. O prolongamento une regiões distintas no recorte local; triagem aproximada dos trajetos em 3D passou de componentes separados para um componente. Detalhes, limites e reprodução em `revisions/2026-12-10-parede-infantil/`. Sem ensaio físico.

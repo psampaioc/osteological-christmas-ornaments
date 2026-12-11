@@ -1,0 +1,25 @@
+{
+  "method": "Nominal G-code relative E for model/support/brim; projected XY first layer area union with line widths; approximates printed footprints, not adhesion, collisions, print quality or material strength.",
+  "objects": {
+    "adult_complete.stl": {
+      "model_filament_mm": 9292.1,
+      "support_filament_mm": 3125.4,
+      "brim_filament_mm": 3.2,
+      "first_layer_areas_mm2": {
+        "support": 2288.13,
+        "brim": 41.39,
+        "model": 17.63
+      }
+    },
+    "pelvis_complete.stl": {
+      "model_filament_mm": 7504.4,
+      "support_filament_mm": 5388.4,
+      "brim_filament_mm": 0.5,
+      "first_layer_areas_mm2": {
+        "support": 4636.95,
+        "brim": 6.31,
+        "model": 2.06
+      }
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-11: inverter e inclinar a bacia da bandeja 02; registrar comparação de orientações e fatiamento das três bandejas.
+
 ## 2026-12-10 — Parede longa infantil conectada
 
 - Prolongada a parede confirmada pelo usuário até a região vizinha, com checagens de malha e percursos. Bandeja 01 atualizada; veja `revisions/2026-12-10-parede-infantil/`.
