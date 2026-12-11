@@ -1,0 +1,68 @@
+{
+  "project": "sanitized.3mf",
+  "limitation": "Nominal slicer line widths and centerline length, not measured physical extrusion or guaranteed connectivity. Model only.",
+  "objects": {
+    "infant_cranium_13_months.stl": {
+      "length_mm": 224354.66417632368,
+      "under_0_3_mm": 175.6716222935174,
+      "under_0_4_mm": 7329.399794729871,
+      "width_min": 0.0717574,
+      "feature_under_0_3_mm": {
+        "Gap infill": 45.408065335393765,
+        "Inner wall": 129.0229565234057,
+        "Outer wall": 1.1561864680390856,
+        "Overhang wall": 0.08441396667882203
+      },
+      "examples": [
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.178997,
+          "feature": "Gap infill",
+          "line": "G1 X93.836 Y88.621 E.00048"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.197777,
+          "feature": "Gap infill",
+          "line": "G1 X93.821 Y88.559 E.00054"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.197777,
+          "feature": "Gap infill",
+          "line": "G1 X93.999 Y88.294 E.00268"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.0842215,
+          "feature": "Gap infill",
+          "line": "G1 X91.961 Y88.054 E.00069"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.0835523,
+          "feature": "Gap infill",
+          "line": "G2 X90.657 Y88.269 I1.631 J2.935 E.00084"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.0836311,
+          "feature": "Gap infill",
+          "line": "G1 X92.999 Y86.458 E.00041"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.185747,
+          "feature": "Gap infill",
+          "line": "G1 X89.43 Y87.679 E.00209"
+        },
+        {
+          "z_mm": 1.04,
+          "width_mm": 0.204947,
+          "feature": "Gap infill",
+          "line": "G1 X89.469 Y87.622 E.0006"
+        }
+      ]
+    }
+  }
+}

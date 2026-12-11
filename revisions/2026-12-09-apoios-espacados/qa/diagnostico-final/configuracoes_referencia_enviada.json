@@ -1,0 +1,118 @@
+{
+  "Infant_Cranium_and_Eyelet_A1_Mini.3mf": {
+    "settings": {
+      "printer_model": "Bambu Lab A1 mini",
+      "printer_settings_id": "Bambu Lab A1 mini 0.4 nozzle",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "filament_type": [
+        "PLA"
+      ],
+      "curr_bed_type": "Textured PEI Plate",
+      "layer_height": "0.12",
+      "initial_layer_print_height": "0.2",
+      "wall_generator": "classic",
+      "detect_thin_wall": "0",
+      "enable_support": "1",
+      "support_type": "tree(auto)",
+      "support_on_build_plate_only": "1",
+      "support_threshold_angle": "20",
+      "support_base_pattern_spacing": "2.5",
+      "support_interface_spacing": "0.5",
+      "support_top_z_distance": "0.12",
+      "support_bottom_z_distance": "0.12",
+      "support_object_xy_distance": "0.35",
+      "outer_wall_speed": [
+        "60"
+      ],
+      "inner_wall_speed": [
+        "150"
+      ],
+      "overhang_1_4_speed": [
+        "60"
+      ],
+      "overhang_2_4_speed": [
+        "30"
+      ],
+      "overhang_3_4_speed": [
+        "10"
+      ],
+      "overhang_4_4_speed": [
+        "10"
+      ],
+      "initial_layer_speed": [
+        "50"
+      ],
+      "support_speed": [
+        "150"
+      ],
+      "support_interface_speed": [
+        "80"
+      ],
+      "slow_down_for_layer_cooling": [
+        "1"
+      ],
+      "brim_type": "auto_brim",
+      "brim_width": "5"
+    },
+    "objects": {
+      "2": "infant_cranium_13_months_ornament.stl",
+      "4": "micro_eyelet_5mm_v41_coupon.stl"
+    },
+    "nonname_object_metadata": {
+      "infant_cranium_13_months_ornament.stl": {
+        "null": null
+      },
+      "micro_eyelet_5mm_v41_coupon.stl": {
+        "null": null
+      }
+    },
+    "gcode_extrusion_mode": "relative",
+    "speed_segments": {
+      "infant_cranium_13_months_ornament.stl | Support": {
+        "segments": 66167,
+        "min_mm_s": 50.0,
+        "median_mm_s": 150.0,
+        "max_mm_s": 150.0
+      },
+      "infant_cranium_13_months_ornament.stl | Support interface": {
+        "segments": 876,
+        "min_mm_s": 50.0,
+        "median_mm_s": 80.0,
+        "max_mm_s": 80.0
+      },
+      "infant_cranium_13_months_ornament.stl | Outer wall": {
+        "segments": 245464,
+        "min_mm_s": 10.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "micro_eyelet_5mm_v41_coupon.stl | Outer wall": {
+        "segments": 315,
+        "min_mm_s": 50.0,
+        "median_mm_s": 60.0,
+        "max_mm_s": 60.0
+      },
+      "micro_eyelet_5mm_v41_coupon.stl | Inner wall": {
+        "segments": 300,
+        "min_mm_s": 50.0,
+        "median_mm_s": 150.0,
+        "max_mm_s": 150.0
+      },
+      "infant_cranium_13_months_ornament.stl | Inner wall": {
+        "segments": 66114,
+        "min_mm_s": 10.0,
+        "median_mm_s": 150.0,
+        "max_mm_s": 150.0
+      },
+      "infant_cranium_13_months_ornament.stl | Overhang wall": {
+        "segments": 1677,
+        "min_mm_s": 10.0,
+        "median_mm_s": 10.0,
+        "max_mm_s": 50.0
+      }
+    },
+    "limitations": "Feed rate commanded for sampled extrusion segments, not actual reached speed; firmware acceleration, runtime speed factor, arc travel and temperatures alter actual motion; not all parts independently characterized; no physical validation."
+  }
+}

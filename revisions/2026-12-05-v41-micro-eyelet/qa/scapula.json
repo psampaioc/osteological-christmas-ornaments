@@ -1,0 +1,608 @@
+{
+  "id": "04",
+  "name": "scapula",
+  "display_name": "scapula",
+  "created_utc": "2026-12-05T10:07:41.603751+00:00",
+  "source_path": "input/originals/04_scapula.stl",
+  "source_sha256": "f4f0d2abf99c2c1414fa9753ec9365b3fa59f53479d5cb9e46b8f0dadc4f4d61",
+  "status": "PASS",
+  "warnings": [],
+  "failures": [],
+  "source_mesh": {
+    "vertices": 65936,
+    "faces": 131868,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 125580.03689123662,
+    "surface_area_mm2": 39527.86815277448,
+    "extents_mm": [
+      125.13778686523438,
+      130.54832458496094,
+      166.3001708984375
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "pose": {
+    "rotation_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ],
+    "method": "preserved source superior +Z as display-up +Y",
+    "principal_variance_mm2": [
+      2338.9751077209085,
+      774.3936556213849,
+      171.36068616183795
+    ]
+  },
+  "scale_factor_uniform": 0.4088991588681459,
+  "target_bone_max_dimension_mm": 68.0,
+  "dimensions_mm": {
+    "width_x_mm": 51.16873579181565,
+    "height_y_mm": 68.0,
+    "depth_z_mm": 53.381100114436215,
+    "max_mm": 68.0
+  },
+  "bone_volume_mm3": 8585.572459005825,
+  "bone_topology_before_eyelet": {
+    "vertices": 65936,
+    "faces": 131868,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 8585.572459005825,
+    "surface_area_mm2": 6609.001137819743,
+    "extents_mm": [
+      51.16873579181565,
+      68.0,
+      53.381100114436215
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "bone_sampled_local_thickness_mm": {
+    "sample_count": 1600,
+    "valid_rays": 1600,
+    "minimum_mm": 0.7133311919577368,
+    "p05_mm": 1.1514747154374092,
+    "median_mm": 3.4327993890632187,
+    "method": "minimum inward-normal chord per uniformly sampled surface point; sampled, not exhaustive"
+  },
+  "attachment_attempts": [
+    {
+      "surface_point_mm": [
+        -2.6873218720505534,
+        11.2846,
+        -2.7659193919545175
+      ],
+      "eyelet_bone_overlap_mm3": 12.587598815518879,
+      "hole_2mm_bone_obstruction_mm3": 3.865382116296003,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 1.8078999999999996,
+      "estimated_pitch_deg": 0.01106349709276105
+    },
+    {
+      "surface_point_mm": [
+        -2.6873218720505534,
+        10.9466,
+        -2.5434252788289107
+      ],
+      "eyelet_bone_overlap_mm3": 12.138333176503245,
+      "hole_2mm_bone_obstruction_mm3": 3.6066851071001502,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 1.6957,
+      "estimated_pitch_deg": 0.011311771725913917
+    },
+    {
+      "surface_point_mm": [
+        -2.9224037915320746,
+        10.9442,
+        -2.7659193919545175
+      ],
+      "eyelet_bone_overlap_mm3": 12.22378248007441,
+      "hole_2mm_bone_obstruction_mm3": 3.6953072200370634,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 1.6741000000000001,
+      "estimated_pitch_deg": 0.9056433155598653
+    },
+    {
+      "surface_point_mm": [
+        -2.9224037915320746,
+        10.6356,
+        -2.5434252788289107
+      ],
+      "eyelet_bone_overlap_mm3": 11.837450162011756,
+      "hole_2mm_bone_obstruction_mm3": 3.423169827171305,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 1.6339000000000001,
+      "estimated_pitch_deg": 0.9245869376015188
+    },
+    {
+      "surface_point_mm": [
+        -2.6873218720505534,
+        15.8338,
+        -4.9822360106807135
+      ],
+      "eyelet_bone_overlap_mm3": 6.435675935353506,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.7620999999999993,
+      "estimated_pitch_deg": 6.2694591791234595
+    },
+    {
+      "surface_point_mm": [
+        -2.9224037915320746,
+        15.6745,
+        -4.9822360106807135
+      ],
+      "eyelet_bone_overlap_mm3": 6.590223399015676,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.9426000000000005,
+      "estimated_pitch_deg": 6.3563811010919276
+    },
+    {
+      "surface_point_mm": [
+        0.0,
+        16.0392,
+        -2.7659193919545175
+      ],
+      "eyelet_bone_overlap_mm3": 9.713556499007458,
+      "hole_2mm_bone_obstruction_mm3": 0.38860277094862,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 4.704600000000001,
+      "estimated_pitch_deg": 7.5865302186659465
+    },
+    {
+      "surface_point_mm": [
+        0.0,
+        15.6398,
+        -2.5434252788289107
+      ],
+      "eyelet_bone_overlap_mm3": 10.869172555458846,
+      "hole_2mm_bone_obstruction_mm3": 1.2517986706233435,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 4.663699999999999,
+      "estimated_pitch_deg": 7.738071936643932
+    },
+    {
+      "surface_point_mm": [
+        -4.775748673902795,
+        9.6464,
+        -2.7659193919545175
+      ],
+      "eyelet_bone_overlap_mm3": 9.796001879654751,
+      "hole_2mm_bone_obstruction_mm3": 1.533653248043052,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 2.756,
+      "estimated_pitch_deg": 8.641328615768657
+    },
+    {
+      "surface_point_mm": [
+        -4.775748673902795,
+        9.5641,
+        -2.5434252788289107
+      ],
+      "eyelet_bone_overlap_mm3": 9.35170148159334,
+      "hole_2mm_bone_obstruction_mm3": 1.060939414393444,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 2.8863999999999996,
+      "estimated_pitch_deg": 8.692526452646879
+    },
+    {
+      "surface_point_mm": [
+        0.0,
+        17.0779,
+        -4.9822360106807135
+      ],
+      "eyelet_bone_overlap_mm3": 4.789829296193933,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 2.7552999999999996,
+      "estimated_pitch_deg": 9.286545479975413
+    },
+    {
+      "surface_point_mm": [
+        -2.6873218720505534,
+        9.2059,
+        0.0
+      ],
+      "eyelet_bone_overlap_mm3": 7.073860147682207,
+      "hole_2mm_bone_obstruction_mm3": 0.24010347442561045,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.8654,
+      "estimated_pitch_deg": 9.756809040208863
+    },
+    {
+      "surface_point_mm": [
+        0.0,
+        10.2913,
+        0.0
+      ],
+      "eyelet_bone_overlap_mm3": 14.080970862998546,
+      "hole_2mm_bone_obstruction_mm3": 3.826357051823568,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 2.3841,
+      "estimated_pitch_deg": 13.763434132414128
+    },
+    {
+      "surface_point_mm": [
+        14.327246021708383,
+        22.2607,
+        14.946708032042142
+      ],
+      "eyelet_bone_overlap_mm3": 5.198500842529763,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.706800000000001,
+      "estimated_pitch_deg": 42.55793407047748
+    },
+    {
+      "surface_point_mm": [
+        14.327246021708383,
+        22.2199,
+        9.96447202136143
+      ],
+      "eyelet_bone_overlap_mm3": 5.263230345854176,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 5.0214,
+      "estimated_pitch_deg": 38.524397205937035
+    },
+    {
+      "surface_point_mm": [
+        14.327246021708383,
+        21.4426,
+        4.982236010680715
+      ],
+      "eyelet_bone_overlap_mm3": 5.070207031180509,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 7.087199999999999,
+      "estimated_pitch_deg": 35.90041972802418
+    },
+    {
+      "surface_point_mm": [
+        9.551497347805586,
+        20.6082,
+        4.982236010680715
+      ],
+      "eyelet_bone_overlap_mm3": 5.706455818494125,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 5.9398,
+      "estimated_pitch_deg": 29.93053544511387
+    },
+    {
+      "surface_point_mm": [
+        9.551497347805586,
+        20.0608,
+        0.0
+      ],
+      "eyelet_bone_overlap_mm3": 5.288435723988272,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 4.351600000000001,
+      "estimated_pitch_deg": 27.244286655928498
+    },
+    {
+      "surface_point_mm": [
+        4.775748673902793,
+        18.8576,
+        -2.5434252788289107
+      ],
+      "eyelet_bone_overlap_mm3": 4.611516759622137,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.4876000000000023,
+      "estimated_pitch_deg": 17.99048626384477
+    },
+    {
+      "surface_point_mm": [
+        4.775748673902793,
+        18.7871,
+        0.0
+      ],
+      "eyelet_bone_overlap_mm3": 6.962999709715002,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.7602,
+      "estimated_pitch_deg": 18.81628393872842
+    },
+    {
+      "surface_point_mm": [
+        4.775748673902793,
+        18.7513,
+        -2.7659193919545175
+      ],
+      "eyelet_bone_overlap_mm3": 4.662307881994846,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.134400000000001,
+      "estimated_pitch_deg": 18.068694693408624
+    },
+    {
+      "surface_point_mm": [
+        -4.775748673902795,
+        14.231,
+        -9.964472021361427
+      ],
+      "eyelet_bone_overlap_mm3": 6.027467874214653,
+      "hole_2mm_bone_obstruction_mm3": 0.2509933272548815,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 3.190899999999999,
+      "estimated_pitch_deg": 22.16131720786561
+    },
+    {
+      "surface_point_mm": [
+        0.0,
+        13.9744,
+        14.946708032042142
+      ],
+      "eyelet_bone_overlap_mm3": 4.989301321249393,
+      "hole_2mm_bone_obstruction_mm3": 0.0,
+      "surface_lift_mm": 0.0,
+      "sampled_root_substrate_chord_mm": 6.696,
+      "estimated_pitch_deg": 43.960905508019565
+    }
+  ],
+  "attachment": {
+    "surface_point_mm": [
+      -2.6873218720505534,
+      15.8338,
+      -4.9822360106807135
+    ],
+    "eyelet_center_mm": [
+      -2.6873218720505534,
+      17.6338,
+      -4.9822360106807135
+    ],
+    "nominal_annulus_embedment_mm": 0.7,
+    "surface_lift_mm": 0.0,
+    "centerline_embedment_mm": 0.7,
+    "eyelet_bone_overlap_mm3": 5.451895297013766,
+    "nominal_2mm_bore_bone_intersection_mm3": 0.0,
+    "overlap_bounds_mm": [
+      4.228390693664551,
+      1.8703927993774414,
+      2.0
+    ],
+    "root_width_mm": 4.1,
+    "root_depth_mm": 2.4,
+    "sampled_local_root_substrate_chord_mm": 3.7620999999999993,
+    "selected_site": {
+      "x_mm": -2.6873218720505534,
+      "z_mm": -4.9822360106807135,
+      "top_y_mm": 15.8338,
+      "vertical_chord_mm": 4.449199999999999,
+      "width_x_chord_mm": 5.7672,
+      "depth_z_chord_mm": 3.7620999999999993,
+      "pre_score": 8.805803560888917
+    },
+    "reinforcement": "rounded pad beneath bore; no exposed stem",
+    "reused_v4_transform": true
+  },
+  "eyelet": {
+    "count": 1,
+    "outer_diameter_mm": 5.0,
+    "inner_diameter_mm": 2.0,
+    "radial_wall_mm": 1.5,
+    "extrusion_depth_mm": 2.0,
+    "front_rear_fillet_radius_mm": 0.35,
+    "nominal_face_opening_mm": 2.7,
+    "nominal_ring_embedment_mm": 0.7,
+    "exposed_stem_mm": 0,
+    "bore_probe_diameter_mm": 1.99,
+    "bore_probe_intersection_mm3": 0.0,
+    "thread_access_probe_diameter_mm": 0.8,
+    "thread_access_probe_length_mm": 20,
+    "thread_access_probe_intersection_mm3": 0.0,
+    "nominal_radial_land_at_face_mm": 0.8
+  },
+  "boolean_union": {
+    "original_bone_after_bridge_mm3": 8585.572459005825,
+    "eyelet_volume_mm3": 34.475483232985226,
+    "intersection_volume_mm3": 5.451895297013766,
+    "union_volume_mm3": 8614.596038736547,
+    "expected_union_volume_mm3": 8614.596046941797,
+    "volume_error_mm3": 8.205250196624547e-06
+  },
+  "suspension": {
+    "model": "0.4\u20130.8 mm flexible thread, contact on top of inner bore; no rigid branch",
+    "thread_diameter_mm": [
+      0.4,
+      0.8
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 5997.701361492671,
+        "infill_equivalent_volume_mm3": 261.6894677243876,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 7.761644628229153,
+        "estimated_center_of_mass_mm": [
+          -2.801626302019911,
+          -1.214868297313769,
+          -2.6679940363844032
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 5997.701361492671,
+        "infill_equivalent_volume_mm3": 523.3789354487752,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 8.086139568207393,
+        "estimated_center_of_mass_mm": [
+          -2.6895865091533393,
+          -1.163711391208388,
+          -2.561597553800907
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 5997.701361492671,
+        "infill_equivalent_volume_mm3": 785.0684031731627,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 8.410634508185634,
+        "estimated_center_of_mass_mm": [
+          -2.586192044014664,
+          -1.116501905992592,
+          -2.46341094413395
+        ]
+      }
+    ],
+    "nominal_contact_point_mm": [
+      -2.6873218720505534,
+      18.6338,
+      -4.9822360106807135
+    ],
+    "nominal_center_of_mass_mm": [
+      -2.6895865091533393,
+      -1.163711391208388,
+      -2.561597553800907
+    ],
+    "nominal_initial_3d_rotation_deg": 6.9709476220475945,
+    "max_3d_rotation_deg": 8.428441304819208,
+    "max_long_axis_inclination_deg": 0.6187500025177849,
+    "minimum_initial_vertical_drop_mm": 19.745289343099213,
+    "scenarios": 27,
+    "equilibrium_transform_4x4": [
+      [
+        -0.9926078190688703,
+        0.014841576742586597,
+        0.12045515814250086,
+        -5.031197520738929
+      ],
+      [
+        0.0001135443971294059,
+        0.9926078190688703,
+        -0.12136599454134943,
+        -0.4666244770996535
+      ],
+      [
+        -0.12136599454134943,
+        -0.12045515814250085,
+        -0.9852719676545427,
+        -7.972705654101823
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "assumptions": "Single flexible-thread support at inner upper bore; \u00b10.1 mm lateral, \u00b10.4 mm through-hole contact; shell-equivalent + 10\u201330% infill; no friction, knot, supports, or material distortion modelled."
+  },
+  "fused_mesh": {
+    "vertices": 80846,
+    "faces": 161692,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 8614.596038736547,
+    "surface_area_mm2": 6664.112623880746,
+    "extents_mm": [
+      51.16873550415039,
+      68.0,
+      53.38110160827637
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "a1_mini_fit": {
+    "build_volume_mm": [
+      180,
+      180,
+      180
+    ],
+    "safety_envelope_mm": [
+      160,
+      160,
+      160
+    ],
+    "full_ornament_bounds_mm": [
+      51.16873550415039,
+      68.0,
+      53.38110160827637
+    ],
+    "within_practical_envelope": true,
+    "stock_nozzle_mm": 0.4,
+    "requested_layer_height_mm": 0.12,
+    "slicer_application_run": false,
+    "print_orientation_suggestion": "Orient the eyelet plane parallel to the build plate if feasible; inspect anatomy supports and first-layer contact in slicer."
+  },
+  "stl_reimport_validation": {
+    "vertices": 80846,
+    "faces": 161692,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 8614.596038736547,
+    "surface_area_mm2": 6664.112623880746,
+    "extents_mm": [
+      51.16873550415039,
+      68.0,
+      53.38110160827637
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "export": {
+    "path": "output/v41_final/scapula_ornament.stl",
+    "sha256": "b70d48c2b8e4be37a4187f444b15ce9966ef485d45593829d2d65cec883e6a52",
+    "bytes": 8084684
+  },
+  "revision": "v4.1",
+  "baseline_v4_stl_sha256": "306c3575e44031bfdd4fa3229b20c7a5aa4dbbcb45db800ede340c6bcd24594c",
+  "refinement": {
+    "method": "replace eyelet only at saved v4 transform; source bone reconstructed from its recorded pose and uniform scale; no placement search",
+    "previous_eyelet_depth_mm": 2.4,
+    "current_eyelet_depth_mm": 2.0,
+    "fillet_radius_mm": 0.35,
+    "bone_volume_matches_v4": true,
+    "prepared_bone_volume_mm3": 8585.572459005825,
+    "v4_bone_volume_mm3": 8585.572459005825,
+    "surface_point_unchanged": true,
+    "previous_overlap_mm3": 6.435675935353506,
+    "previous_long_axis_inclination_deg": 0.6208907925907904
+  }
+}

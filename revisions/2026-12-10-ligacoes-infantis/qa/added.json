@@ -1,0 +1,5 @@
+{
+  "operation": "added",
+  "volume_mm3": 8.095981007408833,
+  "note": "Floating point mesh boolean: tiny numerical differences possible; no physical material estimate."
+}

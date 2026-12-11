@@ -1,0 +1,130 @@
+{
+  "method": "Sum relative E for support and interface features. Extruded amounts do not directly determine bonding, removability or sufficiency of support.",
+  "plates": {
+    "02": {
+      "tree": {
+        "support_filament_mm": 2741.2501000000916,
+        "interface_filament_mm": 456.7753000000042,
+        "all_support_features_mm": 3198.025400000096,
+        "feature_counts": {
+          "Custom": 2,
+          "Support interface": 259,
+          "Support": 330,
+          "Outer wall": 759,
+          "Gap infill": 387,
+          "Inner wall": 623,
+          "Overhang wall": 373,
+          "Internal solid infill": 327,
+          "Bridge": 24,
+          "Sparse infill": 550,
+          "Floating vertical shell": 303,
+          "Top surface": 196
+        }
+      },
+      "normal": {
+        "support_filament_mm": 977.4874300000035,
+        "interface_filament_mm": 452.0210400000047,
+        "all_support_features_mm": 1435.5490500000083,
+        "feature_counts": {
+          "Custom": 2,
+          "Support transition": 3,
+          "Support interface": 176,
+          "Support": 128,
+          "Brim": 2,
+          "Outer wall": 759,
+          "Gap infill": 387,
+          "Inner wall": 623,
+          "Overhang wall": 373,
+          "Internal solid infill": 327,
+          "Bridge": 24,
+          "Sparse infill": 550,
+          "Floating vertical shell": 305,
+          "Top surface": 196
+        }
+      }
+    },
+    "03": {
+      "tree": {
+        "support_filament_mm": 3770.887310000308,
+        "interface_filament_mm": 200.98128000000094,
+        "all_support_features_mm": 3971.868590000309,
+        "feature_counts": {
+          "Custom": 2,
+          "Support": 751,
+          "Outer wall": 2583,
+          "Gap infill": 1905,
+          "Support interface": 175,
+          "Overhang wall": 386,
+          "Inner wall": 2109,
+          "Internal solid infill": 1565,
+          "Bridge": 35,
+          "Sparse infill": 2062,
+          "Floating vertical shell": 1769,
+          "Top surface": 158
+        }
+      },
+      "normal": {
+        "support_filament_mm": 2593.990890000002,
+        "interface_filament_mm": 681.8381100000043,
+        "all_support_features_mm": 3311.3350600000063,
+        "feature_counts": {
+          "Custom": 2,
+          "Support": 471,
+          "Support interface": 399,
+          "Support transition": 40,
+          "Brim": 1,
+          "Outer wall": 2582,
+          "Gap infill": 1909,
+          "Overhang wall": 386,
+          "Inner wall": 2109,
+          "Internal solid infill": 1565,
+          "Bridge": 35,
+          "Sparse infill": 2061,
+          "Floating vertical shell": 1769,
+          "Top surface": 158
+        }
+      }
+    },
+    "04": {
+      "tree": {
+        "support_filament_mm": 3087.4923900001795,
+        "interface_filament_mm": 144.1053399999998,
+        "all_support_features_mm": 3231.597730000179,
+        "feature_counts": {
+          "Custom": 2,
+          "Support": 333,
+          "Outer wall": 2037,
+          "Gap infill": 1386,
+          "Inner wall": 1770,
+          "Support interface": 126,
+          "Overhang wall": 274,
+          "Internal solid infill": 1137,
+          "Bridge": 27,
+          "Sparse infill": 1776,
+          "Floating vertical shell": 1303,
+          "Top surface": 172
+        }
+      },
+      "normal": {
+        "support_filament_mm": 3682.629300000346,
+        "interface_filament_mm": 437.43888000000413,
+        "all_support_features_mm": 4140.195870000351,
+        "feature_counts": {
+          "Custom": 2,
+          "Support": 351,
+          "Support transition": 23,
+          "Outer wall": 2037,
+          "Gap infill": 1386,
+          "Support interface": 300,
+          "Inner wall": 1770,
+          "Overhang wall": 274,
+          "Internal solid infill": 1137,
+          "Bridge": 27,
+          "Sparse infill": 1775,
+          "Floating vertical shell": 1307,
+          "Top surface": 172
+        }
+      }
+    }
+  }
+}

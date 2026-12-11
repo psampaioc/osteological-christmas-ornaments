@@ -1,0 +1,264 @@
+{
+  "source_paths": [
+    "sources/originals/12_hip_bone.stl",
+    "sources/originals/21_hip_right_for_pelvis.stl",
+    "sources/originals/03_sacrum.stl"
+  ],
+  "source_sha256": [
+    "91f9995e457846aeaa1791cbcb7cc4b7d3657f5f4da677a3454fa8da2f4b5d18",
+    "9f4d7253b0aad2ab861f09c963f19db5c91f74ebb0df56d2a08aade56dd2473d",
+    "4116fafe69784fc314d97b14eb1ae6b5fb69c56bdc046064f0c78c2f5350fbc8"
+  ],
+  "original_common_CT_space": true,
+  "rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "source_rotated_bbox_center": [
+    256.950008392334,
+    1039.5473937988281,
+    -261.4339370727539
+  ],
+  "scale_factor": 0.32557288325587674,
+  "bone_bounding_extent_mm": [
+    276.43579864501953,
+    217.83099365234375,
+    169.3323211669922
+  ],
+  "bone_max_mm": 90,
+  "connectors": [
+    {
+      "parts": [
+        "12_hip_bone.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mm": [
+        17.576863302460275,
+        19.846681724581792,
+        -3.824395903479461
+      ],
+      "diameter_mm": 4.0,
+      "part_overlap_mm3": [
+        16.848146692645816,
+        12.312434603013022
+      ],
+      "nearest_vertex_gap_mm": 0.05934719826440175
+    },
+    {
+      "parts": [
+        "12_hip_bone.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mm": [
+        14.322411206824674,
+        9.020350043950273,
+        -10.007230426699776
+      ],
+      "diameter_mm": 4.0,
+      "part_overlap_mm3": [
+        13.798495291497451,
+        17.61717788489574
+      ],
+      "nearest_vertex_gap_mm": 0.0658138523982869
+    },
+    {
+      "parts": [
+        "21_hip_right_for_pelvis.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mm": [
+        -14.528378182834633,
+        7.9914292479232945,
+        -10.097545902432072
+      ],
+      "diameter_mm": 4.0,
+      "part_overlap_mm3": [
+        14.02392901392517,
+        15.189631440607627
+      ],
+      "nearest_vertex_gap_mm": 0.08172968424872809
+    },
+    {
+      "parts": [
+        "21_hip_right_for_pelvis.stl",
+        "03_sacrum.stl"
+      ],
+      "center_mm": [
+        -17.489096332726362,
+        21.09538011391993,
+        -1.168693682026213
+      ],
+      "diameter_mm": 4.0,
+      "part_overlap_mm3": [
+        15.915757122599757,
+        12.126365813992626
+      ],
+      "nearest_vertex_gap_mm": 0.16091763582596127
+    },
+    {
+      "parts": [
+        "12_hip_bone.stl",
+        "21_hip_right_for_pelvis.stl"
+      ],
+      "center_mm": [
+        -0.5930977051771571,
+        -18.392185266063997,
+        22.52310235591081
+      ],
+      "diameter_mm": 4.0,
+      "part_overlap_mm3": [
+        9.486063336577619,
+        9.70857833143209
+      ],
+      "nearest_vertex_gap_mm": 0.4704035798699841
+    }
+  ],
+  "eyelet_base_mm": [
+    -0.21,
+    23.97,
+    1.9
+  ],
+  "eyelet_center_mm": [
+    -0.21,
+    25.77,
+    1.9
+  ],
+  "eyelet_overlap_mm3": 5.027561739049127,
+  "bore_clearance_cut_mm3": 0.0,
+  "thread_probe_intersections_mm3": [
+    0.0,
+    0.0
+  ],
+  "integrity": {
+    "vertices": 289396,
+    "faces": 578856,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 35107.309156180156,
+    "surface_area_mm2": 17493.094753506917,
+    "extents_mm": [
+      90.0,
+      70.91986846923828,
+      55.13001251220703
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "thread_balance": {
+    "model": "0.4\u20130.8 mm flexible thread, contact on top of inner bore; no rigid branch",
+    "thread_diameter_mm": [
+      0.4,
+      0.8
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 15743.785278156225,
+        "infill_equivalent_volume_mm3": 1936.3523878023932,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 21.923370705788688,
+        "estimated_center_of_mass_mm": [
+          -0.27550569749170506,
+          4.222068511953494,
+          0.5438190715510008
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 15743.785278156225,
+        "infill_equivalent_volume_mm3": 3872.7047756047864,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 24.324447666663655,
+        "estimated_center_of_mass_mm": [
+          -0.27979066832336197,
+          4.255391380928932,
+          0.519738559512974
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 15743.785278156225,
+        "infill_equivalent_volume_mm3": 5809.057163407179,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 26.72552462753862,
+        "estimated_center_of_mass_mm": [
+          -0.2833056976937905,
+          4.28272665758712,
+          0.49998493448400516
+        ]
+      }
+    ],
+    "nominal_contact_point_mm": [
+      -0.21,
+      26.77,
+      1.9
+    ],
+    "nominal_center_of_mass_mm": [
+      -0.27979066832336197,
+      4.255391380928932,
+      0.519738559512974
+    ],
+    "nominal_initial_3d_rotation_deg": 3.5126062753198375,
+    "max_3d_rotation_deg": 4.598630172902851,
+    "max_long_axis_inclination_deg": 0.4416588023745276,
+    "minimum_initial_vertical_drop_mm": 22.4822607795195,
+    "scenarios": 27,
+    "equilibrium_transform_4x4": [
+      [
+        -0.9981213423011264,
+        0.006826636043850366,
+        -0.06088664125505992,
+        -0.48666991039249696
+      ],
+      [
+        0.003093971417650998,
+        0.9981213423011264,
+        0.06118997780571847,
+        -0.06531955723430727
+      ],
+      [
+        0.06118997780571847,
+        0.06088664125505992,
+        -0.9962673353738009,
+        2.175822446151468
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "assumptions": "Single flexible-thread support at inner upper bore; \u00b10.1 mm lateral, \u00b10.4 mm through-hole contact; shell-equivalent + 10\u201330% infill; no friction, knot, supports, or material distortion modelled."
+  },
+  "stl_sha256": "bb6fa0f00cbe321d9cf5f5a924f0b3d1ebe7ef9f8fc25f28b8892c6a82a5e207"
+}

@@ -1,0 +1,431 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 65070,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 28315,
+        "nominal_width_min_mm": 0.412322,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 35221,
+        "nominal_width_min_mm": 0.414272,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 69852,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 55745,
+        "nominal_width_min_mm": 0.376142,
+        "lt_04_segments": 3,
+        "lt_04_filament_mm": 0.0015600000000000002
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 31435,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 37210,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 16248,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 40186,
+        "nominal_width_min_mm": 0.432082,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 27943,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 84635,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 101307,
+        "nominal_width_min_mm": 0.342047,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.00411
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 1177,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 1192,
+        "nominal_width_min_mm": 0.412282,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 70645,
+        "nominal_width_min_mm": 0.372222,
+        "lt_04_segments": 4,
+        "lt_04_filament_mm": 0.04005
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 51232,
+        "nominal_width_min_mm": 0.373019,
+        "lt_04_segments": 1,
+        "lt_04_filament_mm": 1e-05
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 390,
+        "nominal_width_min_mm": 0.381504,
+        "lt_04_segments": 1,
+        "lt_04_filament_mm": 0.00053
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 151,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 6892,
+        "nominal_width_min_mm": 0.256474,
+        "lt_04_segments": 2020,
+        "lt_04_filament_mm": 38.080240000000025
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 1772,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 470,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 12547,
+        "nominal_width_min_mm": 0.287582,
+        "lt_04_segments": 1590,
+        "lt_04_filament_mm": 23.62753999999992
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 124285,
+        "nominal_width_min_mm": 0.314879,
+        "lt_04_segments": 8,
+        "lt_04_filament_mm": 0.0022000000000000006
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 6494,
+        "nominal_width_min_mm": 0.322677,
+        "lt_04_segments": 1121,
+        "lt_04_filament_mm": 21.667309999999993
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 18171,
+        "nominal_width_min_mm": 0.267643,
+        "lt_04_segments": 2690,
+        "lt_04_filament_mm": 33.98038999999997
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 38262,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 7137,
+        "nominal_width_min_mm": 0.302443,
+        "lt_04_segments": 904,
+        "lt_04_filament_mm": 9.475379999999998
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 1546,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 11676,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 1331,
+        "nominal_width_min_mm": 0.321033,
+        "lt_04_segments": 9,
+        "lt_04_filament_mm": 0.005680000000000001
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 57313,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 20948,
+        "nominal_width_min_mm": 0.286907,
+        "lt_04_segments": 5048,
+        "lt_04_filament_mm": 94.18003999999995
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 21781,
+        "nominal_width_min_mm": 0.259798,
+        "lt_04_segments": 2459,
+        "lt_04_filament_mm": 27.758979999999962
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 46,
+        "nominal_width_min_mm": 0.445142,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 478,
+        "nominal_width_min_mm": 0.41185,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 50654,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 13727,
+        "nominal_width_min_mm": 0.273804,
+        "lt_04_segments": 3814,
+        "lt_04_filament_mm": 75.43637999999991
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 61663,
+        "nominal_width_min_mm": 0.258474,
+        "lt_04_segments": 11060,
+        "lt_04_filament_mm": 148.32043999999973
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 29331,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 194,
+        "nominal_width_min_mm": 0.0742619,
+        "lt_04_segments": 192,
+        "lt_04_filament_mm": 0.3759000000000001
+      },
+      {
+        "name": "sacrum_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 162,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 45,
+        "nominal_width_min_mm": 0.0746576,
+        "lt_04_segments": 45,
+        "lt_04_filament_mm": 0.11213999999999999
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 49,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 1806,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 28007,
+        "nominal_width_min_mm": 0.278121,
+        "lt_04_segments": 4321,
+        "lt_04_filament_mm": 49.84978000000011
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 313,
+        "nominal_width_min_mm": 0.41023,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 62,
+        "nominal_width_min_mm": 0.0616376,
+        "lt_04_segments": 62,
+        "lt_04_filament_mm": 0.12374999999999999
+      },
+      {
+        "name": "vertebra_L4_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 38,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 63,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 72,
+        "nominal_width_min_mm": 0.425262,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 33,
+        "nominal_width_min_mm": 0.41501,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 22,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "talus_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 8,
+        "nominal_width_min_mm": 0.0846088,
+        "lt_04_segments": 8,
+        "lt_04_filament_mm": 0.01997
+      }
+    ]
+  }
+}

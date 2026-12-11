@@ -1,0 +1,76 @@
+{
+  "source_baseline_sha256": "c655c7a1e3a4db365a97463a9ac98fefd0652569ae893eb89b1941a010da64e0",
+  "reference_source_sha256": "6ece00c7208509f660014f3f16c0d986459cdb3b921332ddd265439541a4c65d",
+  "mesh_sha256": "e6129171a255e63318f0661c087538fd348a2433d9631685bebc1e43cbf55899",
+  "project_sha256": "192f183af3770b29bd8b7e348ee07a2bc718ec0ef534be2693495ea189d0eee5",
+  "method": "1.2x main source anatomy; discard loose source fragment and both shell-bridging spheres; retain scaled backing and 5mm eyelet; clear bore locally",
+  "removed_source_fragment_volume_mm3": 0.8964227748173502,
+  "removed_source_fragment_extents_mm": [
+    3.610864746074223,
+    1.4447375871210006,
+    1.8069873388106772
+  ],
+  "center_mm": [
+    4.128955810546875,
+    31.755480000000002,
+    -6.010207305908204
+  ],
+  "eyelet_outer_nominal_mm": 5,
+  "nominal_bore_mm": 2,
+  "cutter_removed_volume_mm3": 0.043678129404820076,
+  "thread_probe_diameter_mm": 1.99,
+  "thread_probe_length_mm": 4.35,
+  "thread_probe_intersection_mm3": 0.0,
+  "mesh_integrity": {
+    "vertices": 345018,
+    "faces": 690676,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 12008.905050568714,
+    "surface_area_mm2": 20819.969574317714,
+    "extents_mm": [
+      44.23881149291992,
+      67.95080947875977,
+      64.39507865905762
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "speed_mm_s": {
+    "outer_wall_speed": [
+      "30"
+    ],
+    "inner_wall_speed": [
+      "60"
+    ],
+    "sparse_infill_speed": [
+      "80"
+    ],
+    "internal_solid_infill_speed": [
+      "80"
+    ],
+    "gap_infill_speed": [
+      "60"
+    ],
+    "top_surface_speed": [
+      "40"
+    ],
+    "initial_layer_speed": [
+      "20"
+    ],
+    "initial_layer_infill_speed": [
+      "40"
+    ],
+    "support_speed": [
+      "60"
+    ],
+    "support_interface_speed": [
+      "40"
+    ]
+  },
+  "note": "No full long-distance straight thread clearance or physical print/strength/removal claim."
+}

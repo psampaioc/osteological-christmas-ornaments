@@ -1,0 +1,118 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "scapula",
+        "center_mm": [
+          42.51115678809526,
+          70.30465635419591,
+          26.049976587183146
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Inner wall": 53,
+          "Outer wall": 11,
+          "Internal solid infill": 38
+        },
+        "examples": {
+          "Inner wall": {
+            "z_mm": 25.04,
+            "line": "G2 X41.705 Y70.33 I4.652 J6.492 E.024"
+          },
+          "Outer wall": {
+            "z_mm": 25.04,
+            "line": "G2 X42.957 Y70.353 I5.727 J11.799 E.02702"
+          },
+          "Internal solid infill": {
+            "z_mm": 25.28,
+            "line": "G1 X42.252 Y69.76 E.01831"
+          }
+        }
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          128.27634600000002,
+          49.08750938999411,
+          19.331893235787796
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Inner wall": 73,
+          "Sparse infill": 7,
+          "Bridge": 3,
+          "Floating vertical shell": 34,
+          "Internal solid infill": 5
+        },
+        "examples": {
+          "Inner wall": {
+            "z_mm": 18.32,
+            "line": "G1 X127.616 Y49.234 E.00834"
+          },
+          "Sparse infill": {
+            "z_mm": 18.32,
+            "line": "G2 X129.135 Y49.2 I3.414 J-1.918 E.02661"
+          },
+          "Bridge": {
+            "z_mm": 19.04,
+            "line": "G1 X128.476 Y48.612 E.088"
+          },
+          "Floating vertical shell": {
+            "z_mm": 19.4,
+            "line": "G1 X128.696 Y49.575 E.0048"
+          },
+          "Internal solid infill": {
+            "z_mm": 19.76,
+            "line": "G1 X128.629 Y48.911 E.01083"
+          }
+        }
+      },
+      {
+        "name": "atlas_C1",
+        "center_mm": [
+          130.40043181576027,
+          130.36307618423973,
+          27.39703298921703
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 1
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 28.4,
+            "line": "G3 X131.081 Y129.427 I.824 J-.766 E.02588"
+          }
+        }
+      },
+      {
+        "name": "rib_1",
+        "center_mm": [
+          49.451181165790956,
+          162.75887835449413,
+          5.709438441737687
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

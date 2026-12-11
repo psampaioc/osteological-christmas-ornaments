@@ -1,0 +1,34 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "infant_120",
+        "center_mm": [
+          94.3105458908081,
+          91.83462689636231,
+          65.45080581940918
+        ],
+        "axis": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "hits": {
+          "Inner wall": 30,
+          "Outer wall": 20
+        },
+        "examples": {
+          "Inner wall": {
+            "z_mm": 64.8,
+            "line": "G1 X94.277 Y91.677 E.01116"
+          },
+          "Outer wall": {
+            "z_mm": 64.8,
+            "line": "G1 X92.627 Y92.621 E.065"
+          }
+        }
+      }
+    ]
+  }
+}

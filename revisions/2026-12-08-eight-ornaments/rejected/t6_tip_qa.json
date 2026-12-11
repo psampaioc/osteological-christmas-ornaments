@@ -1,0 +1,50 @@
+{
+  "added_mm3": 7.855011321989878,
+  "overlap_mm3": 3.8172604055492574,
+  "radius_mm": 0.75,
+  "endpoints": [
+    [
+      2.31,
+      -21.5,
+      -33.0
+    ],
+    [
+      2.31,
+      -27.0,
+      -34.4
+    ]
+  ],
+  "original_sha256": "1b38f2a2bfd14ffbd9ebf4333b549c4c1d2cb3d0db0e6aee875c23da4d2f8bd5",
+  "result_sha256": "51b19b77fc8692372028be3b828da5f757061f15005755418023f82864de8bdf",
+  "probe_mm3": [
+    0,
+    0
+  ],
+  "integrity": {
+    "vertices": 29145,
+    "faces": 58294,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 17122.044571031165,
+    "surface_area_mm2": 6009.760954103007,
+    "extents_mm": [
+      56.47141456604004,
+      46.82224082946777,
+      62.39999961853027
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "sampled_after": {
+    "sample_count": 1600,
+    "valid_rays": 1600,
+    "minimum_mm": 1.4727768402777608,
+    "p05_mm": 3.881052668258015,
+    "median_mm": 10.384459380835466,
+    "method": "minimum inward-normal chord per uniformly sampled surface point; sampled, not exhaustive"
+  }
+}

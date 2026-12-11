@@ -1,0 +1,79 @@
+{
+  "jaw_connectors": [
+    {
+      "name": "left",
+      "endpoint_a": [
+        -13.35099678,
+        -9.14532776,
+        7.37765121
+      ],
+      "endpoint_b": [
+        -14.15099678,
+        -10.74532776,
+        8.17765121
+      ],
+      "radius_mm": 1.25,
+      "intersection_with_baseline_mm3": 14.473496743114147,
+      "total_piece_mm3": 17.484003922977095
+    },
+    {
+      "name": "right",
+      "endpoint_a": [
+        13.04900322,
+        -9.14532776,
+        6.57765121
+      ],
+      "endpoint_b": [
+        13.04900322,
+        -10.74532776,
+        6.57765121
+      ],
+      "radius_mm": 1.25,
+      "intersection_with_baseline_mm3": 13.003093211953336,
+      "total_piece_mm3": 15.726126906278878
+    }
+  ],
+  "added_volume_before_bore_cuts_mm3": 5.733540741513934,
+  "bore_clearance_cuts": [
+    {
+      "radius_mm": 1.0,
+      "length_mm": 4.4,
+      "intersection_removed_mm3": 0.04369620609272603
+    },
+    {
+      "radius_mm": 0.45,
+      "length_mm": 20,
+      "intersection_removed_mm3": 0.33312218413521083
+    }
+  ],
+  "eyelet_center_mm": [
+    4.128955810546875,
+    31.755480000000002,
+    -6.010207305908204
+  ],
+  "integrity": {
+    "vertices": 347410,
+    "faces": 695468,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 12043.586318798858,
+    "surface_area_mm2": 20852.53876200771,
+    "extents_mm": [
+      44.238813400268555,
+      67.95080947875977,
+      64.39507675170898
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "bore_probes_mm3": [
+    0.0,
+    0.0
+  ],
+  "base_sha256": "c655c7a1e3a4db365a97463a9ac98fefd0652569ae893eb89b1941a010da64e0",
+  "output_sha256": "03d31d3c7ae7bb5887b18c219f299e915c9472929b4602b419f4dfa4f2e9b149"
+}

@@ -1,0 +1,204 @@
+{
+  "method": "CRC, parseable model XML, profile, slicer results and warning checks, embedded G-code SHA-256, STL face counts and one copy per selected object; model bounds checked separately; no physical printing guarantee.",
+  "plates": [
+    {
+      "plate": "01",
+      "file": "01_Cranio_Infantil.3mf",
+      "items": [
+        "infant_scaled120_minimal_core_clear_trial.stl"
+      ],
+      "estimated_seconds": 17953.3046875,
+      "estimated_grams": 28.41245460510254,
+      "gcode_sha256": "879813d7e4f3408e062782b802fccb89e966871311d04dc8cab5920a2f5486a5",
+      "support_type": "tree(auto)",
+      "support_threshold_angle": "30",
+      "top_z_gap_mm": "0.24",
+      "bottom_z_gap_mm": "0.24",
+      "support_tip_diameter_mm": "0.6",
+      "support_branch_diameter_mm": "2",
+      "brim_requested": "outer_only",
+      "brim_width_mm": "6",
+      "observed_brim_feature_comments": 0,
+      "feature_comments": {
+        "Custom": 2,
+        "Support": 951,
+        "Outer wall": 4999,
+        "Inner wall": 4203,
+        "Support interface": 439,
+        "Overhang wall": 1338,
+        "Internal solid infill": 272,
+        "Gap infill": 46,
+        "Top surface": 39,
+        "Bridge": 17
+      },
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.12",
+      "bed_type": "Textured PEI Plate",
+      "slicer_warnings": ""
+    },
+    {
+      "plate": "02",
+      "file": "02_Femur_Clavicula.3mf",
+      "items": [
+        "femur_scaled120_trial.stl",
+        "clavicle_scaled120_trial.stl"
+      ],
+      "estimated_seconds": 7063.5234375,
+      "estimated_grams": 16.48857307434082,
+      "gcode_sha256": "63379274c23119ec92e5d3524a314531a3b93cc994768593eb58503da4747749",
+      "support_type": "tree(auto)",
+      "support_threshold_angle": "45",
+      "top_z_gap_mm": "0.24",
+      "bottom_z_gap_mm": "0.24",
+      "support_tip_diameter_mm": "0.6",
+      "support_branch_diameter_mm": "2",
+      "brim_requested": "outer_only",
+      "brim_width_mm": "6",
+      "observed_brim_feature_comments": 1,
+      "feature_comments": {
+        "Custom": 2,
+        "Support interface": 548,
+        "Support": 661,
+        "Brim": 1,
+        "Outer wall": 736,
+        "Inner wall": 707,
+        "Overhang wall": 395,
+        "Internal solid infill": 311,
+        "Bridge": 10,
+        "Sparse infill": 524,
+        "Floating vertical shell": 273,
+        "Gap infill": 1,
+        "Top surface": 1
+      },
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.12",
+      "bed_type": "Textured PEI Plate",
+      "slicer_warnings": ""
+    },
+    {
+      "plate": "03",
+      "file": "03_C2_T6_Esfenoide.3mf",
+      "items": [
+        "vertebra_T6_scaled120_trial.stl",
+        "axis_C2_scaled120_trial.stl",
+        "sphenoid_scaled120_trial.stl"
+      ],
+      "estimated_seconds": 20622.890625,
+      "estimated_grams": 50.28801727294922,
+      "gcode_sha256": "1d7d737724f6ecd4935c74b3d3228e29b00aadd99bcd2dfb4a7387e76d514a71",
+      "support_type": "tree(auto)",
+      "support_threshold_angle": "45",
+      "top_z_gap_mm": "0.24",
+      "bottom_z_gap_mm": "0.24",
+      "support_tip_diameter_mm": "0.6",
+      "support_branch_diameter_mm": "2",
+      "brim_requested": "outer_only",
+      "brim_width_mm": "6",
+      "observed_brim_feature_comments": 2,
+      "feature_comments": {
+        "Custom": 2,
+        "Support": 1143,
+        "Brim": 2,
+        "Outer wall": 2696,
+        "Inner wall": 2876,
+        "Support interface": 288,
+        "Overhang wall": 432,
+        "Internal solid infill": 1248,
+        "Sparse infill": 1865,
+        "Floating vertical shell": 1350,
+        "Bridge": 15,
+        "Gap infill": 15,
+        "Top surface": 11
+      },
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.12",
+      "bed_type": "Textured PEI Plate",
+      "slicer_warnings": ""
+    },
+    {
+      "plate": "04",
+      "file": "04_Bacia.3mf",
+      "items": [
+        "pelvis_complete_ornament.stl"
+      ],
+      "estimated_seconds": 17108.724609375,
+      "estimated_grams": 42.62104415893555,
+      "gcode_sha256": "390e99250123dfe3fb10c76f7888f294647ff8b9234b041ac543ff8963e36ce4",
+      "support_type": "tree(auto)",
+      "support_threshold_angle": "45",
+      "top_z_gap_mm": "0.24",
+      "bottom_z_gap_mm": "0.24",
+      "support_tip_diameter_mm": "0.6",
+      "support_branch_diameter_mm": "2",
+      "brim_requested": "outer_only",
+      "brim_width_mm": "6",
+      "observed_brim_feature_comments": 0,
+      "feature_comments": {
+        "Custom": 2,
+        "Support": 546,
+        "Outer wall": 1977,
+        "Inner wall": 2092,
+        "Support interface": 205,
+        "Overhang wall": 280,
+        "Internal solid infill": 1121,
+        "Bridge": 9,
+        "Sparse infill": 1436,
+        "Floating vertical shell": 1131,
+        "Gap infill": 19,
+        "Top surface": 16
+      },
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.12",
+      "bed_type": "Textured PEI Plate",
+      "slicer_warnings": ""
+    },
+    {
+      "plate": "05",
+      "file": "05_Cranio_Adulto.3mf",
+      "items": [
+        "adult_complete_reinforced.stl"
+      ],
+      "estimated_seconds": 23453.076171875,
+      "estimated_grams": 53.22663116455078,
+      "gcode_sha256": "d446b7162af9a726477655e69a2aac67178c20f300b90bda2d98233c8b7356d9",
+      "support_type": "tree(auto)",
+      "support_threshold_angle": "45",
+      "top_z_gap_mm": "0.24",
+      "bottom_z_gap_mm": "0.24",
+      "support_tip_diameter_mm": "0.6",
+      "support_branch_diameter_mm": "2",
+      "brim_requested": "outer_only",
+      "brim_width_mm": "6",
+      "observed_brim_feature_comments": 1,
+      "feature_comments": {
+        "Custom": 2,
+        "Support interface": 550,
+        "Support": 1121,
+        "Brim": 1,
+        "Outer wall": 2962,
+        "Inner wall": 3172,
+        "Overhang wall": 774,
+        "Internal solid infill": 673,
+        "Top surface": 44,
+        "Gap infill": 55,
+        "Bridge": 35,
+        "Sparse infill": 499,
+        "Floating vertical shell": 432
+      },
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "layer_height": "0.12",
+      "bed_type": "Textured PEI Plate",
+      "slicer_warnings": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# Correction: prior multi-plate eyelet screen
+
+The eyelet centerline screen originally bundled with the 2026-12-06 **five-plate** extra-support project used the model coordinates from the multi-plate canvas without converting them to the individual plate's G-code coordinate system. Consequently, its no-hit results for plates 2–5 are invalid. Plate 1 and the separately sliced single-plate femur and no-femur alternative were not affected by this specific coordinate error.
+
+A corrected plate-local re-check flagged possible central-bore intrusions in several objects. The centerline screen is approximate, ignores extrusion width and cannot establish the printed hole's usability; flagged hits require closer inspection. Do not rely on the prior package's claim that all 19 bores passed that screen. The original JSON and ZIP are preserved as historical evidence, not an endorsement of their printability. The 2026-12-07 compact trials use separate one-plate projects and corrected plate-local checks.

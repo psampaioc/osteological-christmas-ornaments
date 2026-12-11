@@ -1,0 +1,8 @@
+created /workspace/scratch/scaled-trials/plate_1_120_UNSLICED.3mf objects 5
+created /workspace/scratch/scaled-trials/plate_2_120_UNSLICED.3mf objects 6
+created /workspace/scratch/scaled-trials/plate_3_120_UNSLICED.3mf objects 4
+created /workspace/scratch/scaled-trials/plate_4_120_UNSLICED.3mf objects 4
+plate 1 mesh bbox separation 14.0 outside bed 0
+plate 2 mesh bbox separation 14.0 outside bed 0
+plate 3 mesh bbox separation 14.0 outside bed 0
+plate 4 mesh bbox separation 14.0 outside bed 0

@@ -1,0 +1,44 @@
+[2026-12-07 14:00:56.265892] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:00:57.753736] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:00:58.619386] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:00:59.064014] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:00:59.509964] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:00.116633] [0x00007fde70cfa6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:00.315420] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:02.564124] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:02.564161] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:02.849781] [0x00007fde70cfa6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:03.194142] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:03.848256] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:03.991843] [0x00007fde7c4296c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:03.991905] [0x00007fde7c4296c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.179703] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.396173] [0x00007fde70cfa6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.701089] [0x00007fde70cfa6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.750125] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.769221] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.823106] [0x00007fde70cfa6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:04.903223] [0x00007fde7c4296c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:05.290029] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:05.300793] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:05.365685] [0x00007fde7c4296c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:05.388040] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:05.489365] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:06.850126] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:06.910464] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:07.288296] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:08.099760] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:08.099846] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:08.490125] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:08.711126] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:08.711175] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:09.722002] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:10.112867] [0x00007fde7c4296c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:10.452319] [0x00007fde710fb6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:10.506259] [0x00007fde714fc6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:14.415353] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:14.415390] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 14:01:14.415395] [0x00007fde708f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[2026-12-07 14:02:16.148935] [0x00007fde7c4296c0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65544, description: Wayland: Failed to connect to display
+[2026-12-07 14:02:16.148966] [0x00007fde7c4296c0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65544

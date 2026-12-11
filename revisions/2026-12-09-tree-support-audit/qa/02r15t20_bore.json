@@ -1,0 +1,37 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "femur",
+        "center_mm": [
+          86.00166869403195,
+          118.50077937022584,
+          6.831174242223811
+        ],
+        "axis": [
+          0.0,
+          -0.25881904507913467,
+          0.9659258262953346
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          86.17496878481619,
+          68.14238978096452,
+          11.337257672127365
+        ],
+        "axis": [
+          0.0,
+          -0.25881904507913467,
+          0.9659258262953346
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

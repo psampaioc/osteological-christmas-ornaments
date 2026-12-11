@@ -1,0 +1,74 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "mandible",
+        "center_mm": [
+          31.75079266714089,
+          43.240074628308534,
+          25.013670928493834
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 43
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 24.08,
+            "line": "G1 X31.303 Y43.421 E.00025"
+          }
+        }
+      },
+      {
+        "name": "vertebra_T6",
+        "center_mm": [
+          134.42966232545106,
+          56.04337037081299,
+          30.430920950207522
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "adult_cranium",
+        "center_mm": [
+          111.64628968760658,
+          82.38053145130336,
+          21.804088813303522
+        ],
+        "axis": [
+          -0.7246188702292311,
+          0.6674765953078419,
+          -0.171471534
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "patella",
+        "center_mm": [
+          37.148134549349464,
+          144.11372817767335,
+          7.601567024047914
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "2": [
+    {
+      "name": "pelvis_complete",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/04_Bacia.3mf",
+      "min_mm": [
+        8.0,
+        10.0,
+        8.581345412039809e-09
+      ],
+      "max_mm": [
+        97.99256182806698,
+        78.31107856130728,
+        57.98653423641997
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    },
+    {
+      "name": "adult_complete",
+      "source_project": "revisions/2026-12-09-removable-supports/plates/05_Cranio_Adulto.3mf",
+      "min_mm": [
+        106.0,
+        10.0,
+        0.0
+      ],
+      "max_mm": [
+        170.29828679930546,
+        78.27070805457109,
+        72.0
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    }
+  ],
+  "3": [
+    {
+      "name": "femur",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/02_Femur_Clavicula.3mf",
+      "min_mm": [
+        10.0,
+        7.0,
+        2.0596502281478024e-09
+      ],
+      "max_mm": [
+        130.0008370447585,
+        30.18017212433429,
+        18.971125418649912
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    },
+    {
+      "name": "clavicle",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/02_Femur_Clavicula.3mf",
+      "min_mm": [
+        10.0,
+        37.7,
+        3.9350398495230365e-09
+      ],
+      "max_mm": [
+        106.22660340054395,
+        56.291555897764624,
+        15.250625920240228
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    },
+    {
+      "name": "axis_C2",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/03_C2_T6_Esfenoide.3mf",
+      "min_mm": [
+        10.0,
+        63.8,
+        4.515868745613716e-08
+      ],
+      "max_mm": [
+        56.79808943505544,
+        118.95922143197451,
+        44.18685005176441
+      ],
+      "parts": [
+        "normal_part",
+        "support_blocker"
+      ]
+    },
+    {
+      "name": "vertebra_T6",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/03_C2_T6_Esfenoide.3mf",
+      "min_mm": [
+        64.3,
+        63.8,
+        -5.426243099293515e-08
+      ],
+      "max_mm": [
+        114.99298539092602,
+        117.73840295559404,
+        47.013557993957924
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    },
+    {
+      "name": "sphenoid",
+      "source_project": "revisions/2026-12-09-tree-support-audit/plates/03_C2_T6_Esfenoide.3mf",
+      "min_mm": [
+        10.0,
+        126.5,
+        -2.249720587599313e-08
+      ],
+      "max_mm": [
+        84.39207892646405,
+        171.99257523289833,
+        31.185913627672008
+      ],
+      "parts": [
+        "normal_part"
+      ]
+    }
+  ]
+}

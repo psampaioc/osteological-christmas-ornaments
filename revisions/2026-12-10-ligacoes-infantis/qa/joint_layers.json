@@ -1,0 +1,597 @@
+{
+  "method": "G-code extruding model path nominal XY footprints rasterized at 0.1mm, arcs sampled 0.08mm. For planes intersecting both endpoint spheres, test if same connected raster component meets both sphere cross sections. Only 2D nominal contact, not physical fusion, supporting layers, strength or proof of a separate bridge; original anatomy counts too.",
+  "results": {
+    "baseline": [
+      {
+        "joint": "jaw_left",
+        "candidate_layers": 10,
+        "both_endpoint_footprints_touch": 0,
+        "layers": [
+          {
+            "z_mm": 43.64,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 43.76,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.0,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.12,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.24,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.36,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.48,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.6,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.72,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          }
+        ]
+      },
+      {
+        "joint": "jaw_right",
+        "candidate_layers": 17,
+        "both_endpoint_footprints_touch": 9,
+        "layers": [
+          {
+            "z_mm": 41.96,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 42.08,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 42.2,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 42.32,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 42.44,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.56,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.68,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.8,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.04,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.16,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.28,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.4,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.52,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 43.64,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 43.76,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          }
+        ]
+      },
+      {
+        "joint": "shell_left",
+        "candidate_layers": 2,
+        "both_endpoint_footprints_touch": 1,
+        "layers": [
+          {
+            "z_mm": 45.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 46.04,
+            "endpoint_0_touched": false,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          }
+        ]
+      },
+      {
+        "joint": "shell_right",
+        "candidate_layers": 2,
+        "both_endpoint_footprints_touch": 1,
+        "layers": [
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": false,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 44.0,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "posterior_base_left",
+        "candidate_layers": 4,
+        "both_endpoint_footprints_touch": 4,
+        "layers": [
+          {
+            "z_mm": 24.56,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.68,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.8,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "posterior_base_right",
+        "candidate_layers": 7,
+        "both_endpoint_footprints_touch": 7,
+        "layers": [
+          {
+            "z_mm": 23.36,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.48,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.6,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.72,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.84,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.96,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.08,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      }
+    ],
+    "candidate": [
+      {
+        "joint": "jaw_left",
+        "candidate_layers": 10,
+        "both_endpoint_footprints_touch": 10,
+        "layers": [
+          {
+            "z_mm": 43.64,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.76,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.0,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.12,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.24,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.36,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.48,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.6,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.72,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "jaw_right",
+        "candidate_layers": 17,
+        "both_endpoint_footprints_touch": 16,
+        "layers": [
+          {
+            "z_mm": 41.96,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": false
+          },
+          {
+            "z_mm": 42.08,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.2,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.32,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.44,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.56,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.68,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.8,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 42.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.04,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.16,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.28,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.4,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.52,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.64,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.76,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "shell_left",
+        "candidate_layers": 2,
+        "both_endpoint_footprints_touch": 2,
+        "layers": [
+          {
+            "z_mm": 45.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 46.04,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "shell_right",
+        "candidate_layers": 2,
+        "both_endpoint_footprints_touch": 2,
+        "layers": [
+          {
+            "z_mm": 43.88,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 44.0,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "posterior_base_left",
+        "candidate_layers": 4,
+        "both_endpoint_footprints_touch": 4,
+        "layers": [
+          {
+            "z_mm": 24.56,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.68,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.8,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.92,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      },
+      {
+        "joint": "posterior_base_right",
+        "candidate_layers": 7,
+        "both_endpoint_footprints_touch": 7,
+        "layers": [
+          {
+            "z_mm": 23.36,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.48,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.6,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.72,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.84,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 23.96,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          },
+          {
+            "z_mm": 24.08,
+            "endpoint_0_touched": true,
+            "endpoint_1_touched": true,
+            "same_nominal_footprint": true
+          }
+        ]
+      }
+    ]
+  }
+}

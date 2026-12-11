@@ -1,0 +1,20 @@
+{
+  "method": "Full transformed model vertex bounds; approximate support XY endpoint bounds only, not arcs, Z or nozzle collision. Blockers excluded.",
+  "object_bounds": {
+    "pelvis_complete.stl": {
+      "min_mm": [
+        45.003768995343556,
+        59.60486086566718,
+        -3.172192108991112e-08
+      ],
+      "max_mm": [
+        134.99633082341055,
+        121.34141770861875,
+        60.279237301713465
+      ]
+    }
+  },
+  "potential_crossings": {
+    "1": []
+  }
+}

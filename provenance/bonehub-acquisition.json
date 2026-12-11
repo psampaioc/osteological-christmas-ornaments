@@ -1,0 +1,326 @@
+{
+  "01_femur": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/FEMUR_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/FEMUR_LEFT.stl",
+    "sha256": "b20aaef389d7548e17646ce91416bc8537d51bd6b7da22dda2fc77175f073902",
+    "bytes": 10941284,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      92.0999755859375,
+      77.99459838867188,
+      484.2506103515625
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.516065+00:00"
+  },
+  "02_clavicle": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/UPPER_EXTREMITY_LEFT/CLAVICLE_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/UPPER_EXTREMITY_LEFT/CLAVICLE_LEFT.stl",
+    "sha256": "0eb2e02ed6bed3228a5d962c3a9cb48c572bb13ffdc6394d74dfdf6495712cf1",
+    "bytes": 1565084,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      145.72906494140625,
+      79.23117065429688,
+      88.8485107421875
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.555891+00:00"
+  },
+  "03_sacrum": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/SACRUM.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/SACRUM.stl",
+    "sha256": "4116fafe69784fc314d97b14eb1ae6b5fb69c56bdc046064f0c78c2f5350fbc8",
+    "bytes": 7057484,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      119.20361328125,
+      116.70552062988281,
+      155.37872314453125
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.787460+00:00"
+  },
+  "04_scapula": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/UPPER_EXTREMITY_LEFT/SCAPULA_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/UPPER_EXTREMITY_LEFT/SCAPULA_LEFT.stl",
+    "sha256": "f4f0d2abf99c2c1414fa9753ec9365b3fa59f53479d5cb9e46b8f0dadc4f4d61",
+    "bytes": 6593484,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      125.13778686523438,
+      130.54832458496094,
+      166.3001708984375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.924456+00:00"
+  },
+  "05_patella": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_RIGHT/PATELLA_RIGHT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_RIGHT/PATELLA_RIGHT.stl",
+    "sha256": "78bdfb420100a05b8adb7e7e856d29b2170b326265b3d9f70a9ec78510eef9ad",
+    "bytes": 749284,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      49.50559997558594,
+      24.649612426757812,
+      46.4193115234375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.938067+00:00"
+  },
+  "06_atlas_C1": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_C1.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_C1.stl",
+    "sha256": "0f55b03c2a9159fd4807b7cdd84bc4e74df93fce3f8d15c94843990dc6c8cae5",
+    "bytes": 947684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      80.16087341308594,
+      46.92671203613281,
+      22.493896484375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.954787+00:00"
+  },
+  "07_axis_C2": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_C2.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_C2.stl",
+    "sha256": "360673ba138168e09d92610c845a228537ed4fef72a2346871fb838983badadc",
+    "bytes": 1018284,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      58.887054443359375,
+      50.33306884765625,
+      43.779052734375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:45:59.974224+00:00"
+  },
+  "08_vertebra_T6": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_T6.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_T6.stl",
+    "sha256": "c314395bea3dedcde83ca4c62ba0475c9451d8a97f98bd7035c3d858f2cefb43",
+    "bytes": 1414484,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      68.48907470703125,
+      75.6793212890625,
+      54.37939453125
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:00.003058+00:00"
+  },
+  "09_vertebra_L4": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_L4.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SPINAL_COLUMN/VERTEBRA_L4.stl",
+    "sha256": "03e8d57856d875dfd0cab8d25b807da76eb837ea6399fdf4b39eed584c1e346a",
+    "bytes": 2587484,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      97.50654602050781,
+      89.77412414550781,
+      51.786865234375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:00.053162+00:00"
+  },
+  "10_mandible": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SKULL/SKULL_MANDIBLE.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SKULL/SKULL_MANDIBLE.stl",
+    "sha256": "8095c784bf179f4daf4d979952840a12dfc2f150c5ae2901e2a682214e373e6f",
+    "bytes": 3503684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      121.59536743164062,
+      88.16422271728516,
+      104.726318359375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:01.493631+00:00"
+  },
+  "11_adult_cranium": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/SKULL/SKULL_CRANIAL_MAXILLA.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/SKULL/SKULL_CRANIAL_MAXILLA.stl",
+    "sha256": "cbd75bace69d687d5cddf2fb9550818614ad277c692351ed747eaca426d487c5",
+    "bytes": 29975884,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      137.67779541015625,
+      205.07626342773438,
+      173.675537109375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:04.567466+00:00"
+  },
+  "12_hip_bone": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/HIP_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/HIP_LEFT.stl",
+    "sha256": "91f9995e457846aeaa1791cbcb7cc4b7d3657f5f4da677a3454fa8da2f4b5d18",
+    "bytes": 10208684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      140.4015350341797,
+      139.14071655273438,
+      217.83099365234375
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.029649+00:00"
+  },
+  "13_sternum": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/THORAX/STERNUM.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/THORAX/STERNUM.stl",
+    "sha256": "42b5db4a94467868e16edb72e9917f61ce941898076f08fa446bec6e207e60eb",
+    "bytes": 3353684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      73.15261840820312,
+      76.73373413085938,
+      209.7379150390625
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.103913+00:00"
+  },
+  "14_rib_1": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/THORAX/RIB_1_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/THORAX/RIB_1_LEFT.stl",
+    "sha256": "17d9e4af28a4eaf780d0bb14ea6a8d006158d521fd05e0b0bf4795c8d8d8e404",
+    "bytes": 767684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      50.20330810546875,
+      72.48049926757812,
+      69.81982421875
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.129337+00:00"
+  },
+  "15_tibia": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_RIGHT/TIBIA_RIGHT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_RIGHT/TIBIA_RIGHT.stl",
+    "sha256": "a88be4d8cb5ca0e6b9d285af788636ba5d9f3ae96cba37575330a35a2dd4d500",
+    "bytes": 7656884,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      110.56012725830078,
+      79.83436584472656,
+      407.9674530029297
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.283886+00:00"
+  },
+  "16_fibula": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/FIBULA_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/LOWER_EXTREMITY_LEFT/FIBULA_LEFT.stl",
+    "sha256": "29ef584e6b747b23b23fe00f744cfa0b04087c0323c3f28d66e6ecaddb2a0041",
+    "bytes": 2955484,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      49.434173583984375,
+      34.52020263671875,
+      402.1826629638672
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.340078+00:00"
+  },
+  "17_calcaneus": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/CALCANEUS_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/CALCANEUS_LEFT.stl",
+    "sha256": "d5c031f6f1f0fec47ccaaa1a07cfbb2b5167178eedf5d03a9e28ab58182f1df2",
+    "bytes": 1881084,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      65.62936401367188,
+      77.68940734863281,
+      50.765830993652344
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.376466+00:00"
+  },
+  "18_talus": {
+    "status": "ACQUIRED_NOT_PRINT_VALIDATED",
+    "path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/TALUS_LEFT.stl",
+    "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/TALUS_LEFT.stl",
+    "sha256": "14a82c161a41c912329cc4af77f98b24ec5f29e0bc63ac314acaa51a9cc4b48f",
+    "bytes": 1238684,
+    "revision": "9cdfccfc74a42ea657c2adf055513e6371239f49",
+    "dimensions_native": [
+      47.77032470703125,
+      55.24598693847656,
+      46.95771026611328
+    ],
+    "units": "mm; STL exported from CT segmentation in 3D Slicer physical coordinate space",
+    "license": "CC BY 4.0",
+    "license_evidence": "dataset README.md and repository card at this revision",
+    "license_url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "downloaded_utc": "2026-12-04T17:46:06.401282+00:00"
+  }
+}

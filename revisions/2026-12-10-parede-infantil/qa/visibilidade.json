@@ -1,0 +1,27 @@
+{
+  "frente": {
+    "changed_pixels": 16,
+    "visible_pixels": 80276,
+    "pct": 0.0199
+  },
+  "atras": {
+    "changed_pixels": 0,
+    "visible_pixels": 80276,
+    "pct": 0.0
+  },
+  "lado_direito": {
+    "changed_pixels": 16,
+    "visible_pixels": 103704,
+    "pct": 0.0154
+  },
+  "lado_esquerdo": {
+    "changed_pixels": 53,
+    "visible_pixels": 103704,
+    "pct": 0.0511
+  },
+  "topo": {
+    "changed_pixels": 0,
+    "visible_pixels": 97546,
+    "pct": 0.0
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "infant_cranium_13_months",
+  "scale_anatomy": 1.2,
+  "eyelet_diameter_mm": 5.0,
+  "eyelet_bore_mm": 2.0,
+  "eyelet_depth_mm": 2.0,
+  "extents_mm": [
+    44.238813400268555,
+    67.95080947875977,
+    64.39507675170898
+  ],
+  "watertight": true,
+  "is_volume": true,
+  "components": 1,
+  "volume_mm3": 12573.5945072915,
+  "eyelet_overlap_mm3": 6.588994770286618,
+  "bore_thread_intersection_mm3": [
+    0,
+    0.23226631804680586
+  ],
+  "center_of_mass_mm": [
+    0.012103767105787668,
+    0.9529701748547498,
+    -0.13096887049732492
+  ],
+  "eyelet_center_mm": [
+    4.128955810546875,
+    31.755480000000002,
+    -6.010207305908204
+  ],
+  "elapsed_seconds": 14.677802354999585
+}

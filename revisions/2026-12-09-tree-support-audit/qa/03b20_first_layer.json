@@ -1,0 +1,72 @@
+{
+  "project": "/workspace/scratch/tree-support-audit/03b20/sanitized.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "vertebra_T6.stl | Support": {
+      "segments": 420,
+      "path_length_mm_approx": 1496.487671841316,
+      "extruded_filament_mm": 56.83514000000004
+    },
+    "vertebra_T6.stl | Brim": {
+      "segments": 221,
+      "path_length_mm_approx": 89.94333164446998,
+      "extruded_filament_mm": 3.349969999999999
+    },
+    "vertebra_T6.stl | Outer wall": {
+      "segments": 20,
+      "path_length_mm_approx": 6.487762321422865,
+      "extruded_filament_mm": 0.24269000000000007
+    },
+    "vertebra_T6.stl | Gap infill": {
+      "segments": 1,
+      "path_length_mm_approx": 0.3589219970968684,
+      "extruded_filament_mm": 0.00252
+    },
+    "axis_C2.stl | Support": {
+      "segments": 705,
+      "path_length_mm_approx": 1648.235909509026,
+      "extruded_filament_mm": 62.821629999999985
+    },
+    "axis_C2.stl | Support interface": {
+      "segments": 83,
+      "path_length_mm_approx": 61.58853866691599,
+      "extruded_filament_mm": 1.9026100000000001
+    },
+    "axis_C2.stl | Brim": {
+      "segments": 726,
+      "path_length_mm_approx": 272.81303613881465,
+      "extruded_filament_mm": 10.16130000000002
+    },
+    "axis_C2.stl | Outer wall": {
+      "segments": 28,
+      "path_length_mm_approx": 15.227942792363095,
+      "extruded_filament_mm": 0.5676400000000001
+    },
+    "axis_C2.stl | Gap infill": {
+      "segments": 10,
+      "path_length_mm_approx": 3.617801517034032,
+      "extruded_filament_mm": 0.15214
+    },
+    "sphenoid.stl | Support interface": {
+      "segments": 55,
+      "path_length_mm_approx": 47.708808244252936,
+      "extruded_filament_mm": 1.4727000000000001
+    },
+    "sphenoid.stl | Support": {
+      "segments": 911,
+      "path_length_mm_approx": 2223.9000901262416,
+      "extruded_filament_mm": 84.27525000000004
+    },
+    "sphenoid.stl | Brim": {
+      "segments": 41,
+      "path_length_mm_approx": 21.57937694130405,
+      "extruded_filament_mm": 0.8037399999999999
+    },
+    "sphenoid.stl | Outer wall": {
+      "segments": 8,
+      "path_length_mm_approx": 1.55382360372324,
+      "extruded_filament_mm": 0.05205
+    }
+  }
+}

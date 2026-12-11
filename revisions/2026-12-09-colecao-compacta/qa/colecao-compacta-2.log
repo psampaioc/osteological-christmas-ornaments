@@ -1,0 +1,9 @@
+[2026-12-09 22:32:53.693634] [0x00007f7a326a06c0] [warning] [BambuStudio.cpp:1917 run] cli mode, Current BambuStudio Version 02.09.02.62
+[2026-12-09 22:32:57.546554] [0x00007f7a326a06c0] [warning] [BambuStudio.cpp:3322 run] can not find system preset file: /workspace/scratch/bambu-studio/squashfs-root/resources/profiles/BBL/machine_full/Bambu Lab A1 mini 0.4 nozzle.json
+[2026-12-09 22:32:57.546578] [0x00007f7a326a06c0] [warning] [BambuStudio.cpp:3344 run] can not find system preset file: /workspace/scratch/bambu-studio/squashfs-root/resources/profiles/BBL/process_full/0.12mm High Quality @BBL A1M.json
+[2026-12-09 22:32:57.546599] [0x00007f7a326a06c0] [warning] [BambuStudio.cpp:4605 run] no filament colors found in projects
+[2026-12-09 22:32:57.547618] [0x00007f7a326a06c0] [warning] [MultiNozzleUtils.cpp:217 load_nozzle_infos_with_compatibility] building nozzle list from filament map and volume types
+[2026-12-09 22:33:29.983132] [0x00007f7a326a06c0] [error]   [GCode.cpp:2050 do_export] [WARNING]: the parent path colecao-compacta-2 is not there, create it!
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[2026-12-09 22:33:36.158934] [0x00007f7a326a06c0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65544, description: Wayland: Failed to connect to display
+[2026-12-09 22:33:36.158953] [0x00007f7a326a06c0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65544

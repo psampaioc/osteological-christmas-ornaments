@@ -1,0 +1,145 @@
+{
+  "method": "Mesh XML hashes, model transforms, effective support overrides, 3MF CRC, slicer results and log, embedded G-code hash, rough bed/cross-support and bore probes; no physical simulation or testing.",
+  "plates": {
+    "01": {
+      "project": "01_Cranio_Infantil.3mf",
+      "objects": [
+        "infant_cranium_13_months.stl"
+      ],
+      "slicer_result": 0,
+      "warning": "",
+      "time_seconds": 16147.931640625,
+      "mass_grams": 23.712200164794922,
+      "gcode_sha256": "e07b822d20cd8f77d8c9cbafe738373d84450cc4c34d3068412ef73553109a6f",
+      "project_sha256": "6a024bb145b2713413875c3fe10eaf0233ad7c91cd9aacdce64603f99e8bcefc",
+      "support_type": "normal(auto)",
+      "support_top_z_distance": "0.24",
+      "support_xy_distance": "0.45",
+      "tip_diameter_if_tree": null,
+      "filament_color_metadata": [
+        "#FFFFFF"
+      ],
+      "models": [
+        {
+          "name": "infant_cranium_13_months.stl",
+          "mesh_hash": "5038776cf854b62ab6488c2b11767ce5a310a6843e9aa6397963c5c8b93a9893"
+        }
+      ]
+    },
+    "02": {
+      "project": "02_Femur_Clavicula.3mf",
+      "objects": [
+        "femur.stl",
+        "clavicle.stl"
+      ],
+      "slicer_result": 0,
+      "warning": "",
+      "time_seconds": 7404.2080078125,
+      "mass_grams": 13.244179725646973,
+      "gcode_sha256": "42a9a1badcb03cc1bb21961142e0bf0e29280cc63acacda94d17d01b1b128f3e",
+      "project_sha256": "f7138027ff8dfda3b1e0cb28cde093b0abacd06acd3c9bc01493c8315aa18c6c",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_xy_distance": "0.45",
+      "tip_diameter_if_tree": "0.6",
+      "filament_color_metadata": [
+        "#FFFFFF"
+      ],
+      "models": [
+        {
+          "name": "femur.stl",
+          "mesh_hash": "b175c5a07f417a6d0cd8babe895433f635a372b402490f5b4ba822be89e06ef2"
+        },
+        {
+          "name": "clavicle.stl",
+          "mesh_hash": "13411ba5ce0a158f74c98e4ced0856474e4673ad9e282ccd9794b6459b0ab782"
+        }
+      ]
+    },
+    "03": {
+      "project": "03_C2_T6_Esfenoide.3mf",
+      "objects": [
+        "vertebra_T6.stl",
+        "axis_C2.stl",
+        "sphenoid.stl"
+      ],
+      "slicer_result": 0,
+      "warning": "",
+      "time_seconds": 19722.796875,
+      "mass_grams": 37.52168273925781,
+      "gcode_sha256": "bb1d5fa84eedf5be5f9609ed246a37bc3469efc389ebc6658f27e8f46e56c320",
+      "project_sha256": "452526babe42328d906bef92c11271c665ee761e3ded1e8f3637a0a4a52e7586",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_xy_distance": "0.45",
+      "tip_diameter_if_tree": "0.6",
+      "filament_color_metadata": [
+        "#FFFFFF"
+      ],
+      "models": [
+        {
+          "name": "vertebra_T6.stl",
+          "mesh_hash": "9dc70ac78922e55f63129cc560725ddfe0bcb69d3395924ff9894997caf28f48"
+        },
+        {
+          "name": "axis_C2.stl",
+          "mesh_hash": "0fc8d5726649b4dfff20de6236137ecfdc17425820e8f681835b92af1ce628f5"
+        },
+        {
+          "name": "sphenoid.stl",
+          "mesh_hash": "88ed2c4a2cfbb2edb0e00adfb5444827cb1b34e4832c4b7078bdd1c474e81ab4"
+        }
+      ]
+    },
+    "04": {
+      "project": "04_Bacia.3mf",
+      "objects": [
+        "pelvis_complete.stl"
+      ],
+      "slicer_result": 0,
+      "warning": "",
+      "time_seconds": 15380.9638671875,
+      "mass_grams": 29.6461181640625,
+      "gcode_sha256": "62f6677cbac2bd8487ed1bf4a447aca6c7a53af9e650c01a182b18d2803271bd",
+      "project_sha256": "42500e9cb2591556d4e6905ebee08fe1c0926741cdad5a85ec461be8342c3e11",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_xy_distance": "0.45",
+      "tip_diameter_if_tree": "0.6",
+      "filament_color_metadata": [
+        "#FFFFFF"
+      ],
+      "models": [
+        {
+          "name": "pelvis_complete.stl",
+          "mesh_hash": "c922ddebeb93805823ed7b49f29aea5a50c4f81a6b35781489d121a9818de21f"
+        }
+      ]
+    },
+    "05": {
+      "project": "05_Cranio_Adulto.3mf",
+      "objects": [
+        "adult_complete.stl"
+      ],
+      "slicer_result": 0,
+      "warning": "",
+      "time_seconds": 20378.80859375,
+      "mass_grams": 39.807373046875,
+      "gcode_sha256": "85fa43a470fd95f9df14eaf89aa5955b377e95717c76f40dbd12485f04c0f927",
+      "project_sha256": "c4429722108f7268a0b0721e44b17a7af14b7ce52810279405be8b6f6c5e2412",
+      "support_type": "normal(auto)",
+      "support_top_z_distance": "0.24",
+      "support_xy_distance": "0.35",
+      "tip_diameter_if_tree": null,
+      "filament_color_metadata": [
+        "#00AE42"
+      ],
+      "models": [
+        {
+          "name": "adult_complete.stl",
+          "mesh_hash": "3d35643f7004876ee4241d606d37994431145638bcf185d3e2c4786abf801cd0"
+        }
+      ]
+    }
+  }
+}

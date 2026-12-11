@@ -1,0 +1,4 @@
+[2026-12-07 13:59:05.155296] [0x00007f0bba49a6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:59:05.155356] [0x00007f0bba49a6c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:59:07.016709] [0x00007f0bae8f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!
+[2026-12-07 13:59:07.016746] [0x00007f0bae8f96c0] [error]   [SkeletalTrapezoidation.cpp:887 generateTransitionMids] transition on segment lies outside of segment!

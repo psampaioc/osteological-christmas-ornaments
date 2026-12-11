@@ -1,0 +1,20 @@
+{
+  "method": "Full transformed model vertex bounds; approximate support XY endpoint bounds only, not arcs, Z or nozzle collision. Blockers excluded.",
+  "object_bounds": {
+    "cranio_infantil_ligacoes_localizadas.stl": {
+      "min_mm": [
+        55.1094743346412,
+        66.0175798652994,
+        -1.900000000887303e-06
+      ],
+      "max_mm": [
+        121.62739593576987,
+        110.7745101794051,
+        64.3950787
+      ]
+    }
+  },
+  "potential_crossings": {
+    "1": []
+  }
+}

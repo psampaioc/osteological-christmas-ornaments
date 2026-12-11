@@ -1,0 +1,126 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "hip_bone",
+        "center_mm": [
+          21.618185422266283,
+          135.3636763243129,
+          17.742102710690574
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 2
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 16.76,
+            "line": "G3 X22.015 Y135.728 I-.163 J0 E.01005"
+          }
+        }
+      },
+      {
+        "name": "axis_C2",
+        "center_mm": [
+          106.99413397942517,
+          133.58601569419008,
+          36.69800434356674
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "vertebra_L4",
+        "center_mm": [
+          81.37212966018876,
+          18.81644815472211,
+          28.862109936245492
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "calcaneus",
+        "center_mm": [
+          14.499976577638858,
+          20.044775532812167,
+          21.647025193354033
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 22
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 20.6,
+            "line": "G2 X14.485 Y19.599 I-.561 J.082 E.00758"
+          }
+        }
+      },
+      {
+        "name": "tibia",
+        "center_mm": [
+          68.21050279905481,
+          123.823400949575,
+          6.511070533307912
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "patella",
+        "center_mm": [
+          123.88885521680918,
+          31.616934502205744,
+          6.334638899512787
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "atlas_C1",
+        "center_mm": [
+          118.38575355062154,
+          83.42526295293119,
+          26.291879403331087
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

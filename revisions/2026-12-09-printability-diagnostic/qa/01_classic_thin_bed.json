@@ -1,0 +1,20 @@
+{
+  "method": "Full transformed model vertex bounds; approximate support XY endpoint bounds only, not arcs, Z or nozzle collision. Blockers excluded.",
+  "object_bounds": {
+    "infant_cranium_13_months.stl": {
+      "min_mm": [
+        56.73890186363629,
+        67.65290638405088,
+        0.0
+      ],
+      "max_mm": [
+        123.2920272820331,
+        112.34529330348217,
+        64.3950806
+      ]
+    }
+  },
+  "potential_crossings": {
+    "1": []
+  }
+}

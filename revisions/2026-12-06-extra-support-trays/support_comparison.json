@@ -1,0 +1,71 @@
+[
+  {
+    "plate": 1,
+    "objects": [
+      "mandible_ornament.stl",
+      "sacrum_ornament.stl",
+      "scapula_ornament.stl"
+    ],
+    "baseline_support_time_seconds": 1313.66064453125,
+    "new_support_time_seconds": 5191.7998046875,
+    "new_total_time_seconds": 18278.5078125,
+    "new_total_filament_g": 42.537227630615234,
+    "new_warning": ""
+  },
+  {
+    "plate": 2,
+    "objects": [
+      "adult_cranium_ornament.stl",
+      "hip_bone_ornament.stl",
+      "axis_C2_ornament.stl",
+      "vertebra_L4_ornament.stl"
+    ],
+    "baseline_support_time_seconds": 3320.240966796875,
+    "new_support_time_seconds": 7642.3037109375,
+    "new_total_time_seconds": 26360.02734375,
+    "new_total_filament_g": 62.129268646240234,
+    "new_warning": ""
+  },
+  {
+    "plate": 3,
+    "objects": [
+      "talus_ornament.stl",
+      "vertebra_T6_ornament.stl",
+      "calcaneus_ornament.stl",
+      "sphenoid_ornament.stl"
+    ],
+    "baseline_support_time_seconds": 1627.632080078125,
+    "new_support_time_seconds": 4172.64208984375,
+    "new_total_time_seconds": 17309.95703125,
+    "new_total_filament_g": 42.19799041748047,
+    "new_warning": ""
+  },
+  {
+    "plate": 4,
+    "objects": [
+      "sternum_ornament.stl",
+      "femur_ornament.stl",
+      "tibia_ornament.stl",
+      "clavicle_ornament.stl"
+    ],
+    "baseline_support_time_seconds": 2136.7880859375,
+    "new_support_time_seconds": 3402.640380859375,
+    "new_total_time_seconds": 10684.2783203125,
+    "new_total_filament_g": 23.78485107421875,
+    "new_warning": ""
+  },
+  {
+    "plate": 5,
+    "objects": [
+      "patella_ornament.stl",
+      "atlas_C1_ornament.stl",
+      "rib_1_ornament.stl",
+      "fibula_ornament.stl"
+    ],
+    "baseline_support_time_seconds": 1571.528564453125,
+    "new_support_time_seconds": 2657.1064453125,
+    "new_total_time_seconds": 9300.8916015625,
+    "new_total_filament_g": 20.286903381347656,
+    "new_warning": ""
+  }
+]

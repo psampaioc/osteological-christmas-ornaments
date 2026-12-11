@@ -1,0 +1,32 @@
+{
+  "sphenoid_scaled120_trial.stl | Outer wall": {
+    "count": 4,
+    "nominal_min_width_mm": 0.135612,
+    "near_eyelet_center_distance_mm": 23.633053200549806,
+    "bounds_min_mm": [
+      141.719,
+      38.964,
+      4.64
+    ],
+    "bounds_max_mm": [
+      141.721,
+      38.967,
+      4.64
+    ]
+  },
+  "sphenoid_scaled120_trial.stl | Overhang wall": {
+    "count": 4,
+    "nominal_min_width_mm": 0.133741,
+    "near_eyelet_center_distance_mm": 23.63450030773109,
+    "bounds_min_mm": [
+      141.705,
+      38.933,
+      4.64
+    ],
+    "bounds_max_mm": [
+      141.716,
+      38.956,
+      4.64
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "project": "/workspace/scratch/sparse-supports/02_moderate/candidate.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "adult_complete.stl | Support": {
+      "segments": 463,
+      "path_length_mm_approx": 4431.639020027753,
+      "extruded_filament_mm": 165.06155000000015
+    },
+    "adult_complete.stl | Support transition": {
+      "segments": 47,
+      "path_length_mm_approx": 110.05199999999996,
+      "extruded_filament_mm": 3.381999999999999
+    },
+    "adult_complete.stl | Support interface": {
+      "segments": 49,
+      "path_length_mm_approx": 221.74058867647827,
+      "extruded_filament_mm": 6.81537
+    },
+    "adult_complete.stl | Brim": {
+      "segments": 198,
+      "path_length_mm_approx": 86.86161649373311,
+      "extruded_filament_mm": 3.235259999999998
+    },
+    "adult_complete.stl | Inner wall": {
+      "segments": 12,
+      "path_length_mm_approx": 10.332631741516538,
+      "extruded_filament_mm": 0.39359999999999995
+    },
+    "adult_complete.stl | Outer wall": {
+      "segments": 13,
+      "path_length_mm_approx": 13.231863814120919,
+      "extruded_filament_mm": 0.50081
+    },
+    "adult_complete.stl | Bottom surface": {
+      "segments": 15,
+      "path_length_mm_approx": 15.14784699146772,
+      "extruded_filament_mm": 0.57092
+    },
+    "pelvis_complete.stl | Support interface": {
+      "segments": 26,
+      "path_length_mm_approx": 56.5749544053881,
+      "extruded_filament_mm": 1.7452100000000004
+    },
+    "pelvis_complete.stl | Support": {
+      "segments": 817,
+      "path_length_mm_approx": 7883.484317390722,
+      "extruded_filament_mm": 293.6927500000004
+    },
+    "pelvis_complete.stl | Support transition": {
+      "segments": 10,
+      "path_length_mm_approx": 21.84700000000001,
+      "extruded_filament_mm": 0.67126
+    },
+    "pelvis_complete.stl | Brim": {
+      "segments": 25,
+      "path_length_mm_approx": 8.998973541449349,
+      "extruded_filament_mm": 0.3352499999999999
+    },
+    "pelvis_complete.stl | Outer wall": {
+      "segments": 11,
+      "path_length_mm_approx": 5.850411088739057,
+      "extruded_filament_mm": 0.22311
+    },
+    "pelvis_complete.stl | Gap infill": {
+      "segments": 2,
+      "path_length_mm_approx": 1.6921019979077658,
+      "extruded_filament_mm": 0.020220000000000002
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "method": "coarse extrusion centerline screen, radial < 0.65 mm, axial < 0.8 mm; G2/G3 sampled along arcs; no nozzle width, no physical testing",
+  "plates": {
+    "1": [
+      {
+        "name": "sternum",
+        "center_mm": [
+          60.1615920770067,
+          138.79121220027758,
+          8.515561932736997
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "tibia",
+        "center_mm": [
+          81.24314095642673,
+          77.3365471220264,
+          6.511070533307912
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 7
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 5.72,
+            "line": "G3 X81.441 Y77.946 I-.092 J.116 E.0028"
+          }
+        }
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          86.79984681721906,
+          44.63096296220619,
+          10.014128703336182
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

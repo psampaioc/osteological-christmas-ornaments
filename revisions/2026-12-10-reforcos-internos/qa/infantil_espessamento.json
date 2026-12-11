@@ -1,0 +1,7 @@
+{
+  "vertices_modified": 244,
+  "max_dx": 0.85,
+  "faces_flipped": 0,
+  "faces_45deg": 100,
+  "method": "Smooth natural inner-facing surface displacement along +X, no original outer surface movement intended; watertight does not establish no self-intersection or strength."
+}

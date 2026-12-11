@@ -1,0 +1,64 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "vertebra_T6",
+        "center_mm": [
+          137.87100895978207,
+          116.62433415514468,
+          32.8665128946256
+        ],
+        "axis": [
+          0.35825731324786375,
+          0.9336163747979245,
+          -0.0034874365375404566
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "axis_C2",
+        "center_mm": [
+          56.94123200416705,
+          102.80086624669022,
+          6.416152340582032
+        ],
+        "axis": [
+          0.20788426604285426,
+          -0.8441977845527372,
+          0.49407917633520443
+        ],
+        "hits": {
+          "Support": 11,
+          "Support interface": 7
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 5.36,
+            "line": "G2 X55.893 Y103.497 I-1.226 J.924 E.07146"
+          },
+          "Support interface": {
+            "z_mm": 6.32,
+            "line": "G1 X56.939 Y103.273 E.0847"
+          }
+        }
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          77.87930574977509,
+          40.632988934144045,
+          17.89322540002493
+        ],
+        "axis": [
+          0.014185387867803169,
+          -0.35469220664364565,
+          -0.934875506854951
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

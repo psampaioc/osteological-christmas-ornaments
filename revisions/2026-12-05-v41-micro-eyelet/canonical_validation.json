@@ -1,0 +1,25 @@
+{
+  "design": "Micro Eyelet v4.1",
+  "outer_diameter_mm": 5.0,
+  "minimum_inner_diameter_mm": 2.0,
+  "radial_wall_at_midplane_mm": 1.5,
+  "extrusion_depth_mm": 2.0,
+  "fillet_radius_mm": 0.35,
+  "nominal_embedment_mm": 0.7,
+  "root_width_mm": 4.1,
+  "exposed_stem_mm": 0,
+  "nominal_face_opening_mm": 2.7,
+  "nominal_radial_land_at_face_mm": 0.8,
+  "eyelet_bounds_mm": [
+    5.0,
+    5.000000178813934,
+    2.0
+  ],
+  "eyelet_watertight": true,
+  "eyelet_components": 1,
+  "coupon_watertight": true,
+  "coupon_components": 1,
+  "eyelet_probe_1_99mm_intersection_mm3": 0.0,
+  "coupon_probe_1_99mm_intersection_mm3": 0.0,
+  "note": "The 2 mm bore, 5 mm OD and 1.5 mm radial wall apply at the unfilleted midplane. A 0.35 mm fillet on both inner and outer edges leaves a 0.8 mm radial flat at each face; the entrances widen to 2.7 mm. Inspect toolpaths and physical fit."
+}

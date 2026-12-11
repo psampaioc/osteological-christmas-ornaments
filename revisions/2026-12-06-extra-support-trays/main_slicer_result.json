@@ -1,0 +1,601 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 1242.8828125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 33.58259201049805,
+                "Custom": 377.580322265625,
+                "Flush": 28.0,
+                "Gap infill": 359.2915954589844,
+                "Inner wall": 2670.1787109375,
+                "Internal solid infill": 1423.04443359375,
+                "Outer wall": 2933.990966796875,
+                "Overhang wall": 67.82923889160156,
+                "Sparse infill": 1360.1126708984375,
+                "Support": 5191.7998046875,
+                "Support interface": 35.24840545654297,
+                "Top surface": 36.3953742980957,
+                "Travel": 3779.1201171875,
+                "Undefined": 3760.8056640625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 42.537227630615234,
+                    "total_used_g": 42.537227630615234
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 17863.2421875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 56.496219635009766,
+                        "height": 43.50373840332031,
+                        "width": 64.09750366210938,
+                        "x": 84.63113403320313,
+                        "y": 97.67410278320313,
+                        "z": 1.3339843007997843e-08
+                    },
+                    "id": 5,
+                    "name": "mandible_ornament.stl",
+                    "triangle_count": 99670
+                },
+                {
+                    "bbox": {
+                        "depth": 78.81831359863281,
+                        "height": 51.07504653930664,
+                        "width": 84.84752655029297,
+                        "x": 70.14237213134766,
+                        "y": 6.2936906814575195,
+                        "z": -6.6533196729778865e-09
+                    },
+                    "id": 9,
+                    "name": "sacrum_ornament.stl",
+                    "triangle_count": 171784
+                },
+                {
+                    "bbox": {
+                        "depth": 84.94246673583984,
+                        "height": 53.381103515625,
+                        "width": 80.1802749633789,
+                        "x": 5.395919322967529,
+                        "y": 43.845924377441406,
+                        "z": 1.2187499009996827e-08
+                    },
+                    "id": 13,
+                    "name": "scapula_ornament.stl",
+                    "triangle_count": 161692
+                }
+            ],
+            "times": {
+                "conflict_check_time": 343,
+                "detect_overhangs_time": 280,
+                "export_gcode_time": 3767,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 16295,
+                "infill_generate_time": 1544,
+                "infill_time": 2849,
+                "ironing_time": 0,
+                "make_perimeters_time": 2939,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 0,
+                "prepare_infill_time": 1305,
+                "region_split_time": 2,
+                "skirt_brim_time": 9,
+                "slice_layers_time": 473,
+                "sliced_time": 27129,
+                "sliced_time_with_cache": 3776,
+                "support_detect_time": 2355,
+                "support_interface_time": 44,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2719,
+                "support_tree_generate_time": 35719,
+                "toolpath_time": 614,
+                "wall_time": 2464,
+                "wipe_tower_time": 30
+            },
+            "total_predication": 18278.5078125,
+            "triangle_count": 433146,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 0.5728059411048889,
+                "Bridge": 49.829959869384766,
+                "Brim": 2.1178107261657715,
+                "Custom": 377.3841857910156,
+                "Flush": 28.0,
+                "Gap infill": 784.1187744140625,
+                "Inner wall": 4078.544921875,
+                "Internal solid infill": 1845.465576171875,
+                "Outer wall": 4448.830078125,
+                "Overhang wall": 193.34033203125,
+                "Sparse infill": 1678.86279296875,
+                "Support": 7642.3037109375,
+                "Support interface": 78.42345428466797,
+                "Top surface": 95.7051010131836,
+                "Travel": 5074.7998046875,
+                "Undefined": 5056.580078125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 62.129268646240234,
+                    "total_used_g": 62.129268646240234
+                }
+            ],
+            "id": 2,
+            "layer_filament_change": 0,
+            "main_predication": 25944.86328125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 63.28272247314453,
+                        "height": 40.68223571777344,
+                        "width": 67.8263168334961,
+                        "x": 303.782470703125,
+                        "y": 92.32286071777344,
+                        "z": 1.1132819111026038e-09
+                    },
+                    "id": 17,
+                    "name": "adult_cranium_ornament.stl",
+                    "triangle_count": 629858
+                },
+                {
+                    "bbox": {
+                        "depth": 70.82897186279297,
+                        "height": 43.43536376953125,
+                        "width": 83.73529815673828,
+                        "x": 292.3053283691406,
+                        "y": 23.857715606689453,
+                        "z": 1.1343779249273211e-09
+                    },
+                    "id": 21,
+                    "name": "hip_bone_ornament.stl",
+                    "triangle_count": 234824
+                },
+                {
+                    "bbox": {
+                        "depth": 64.4568862915039,
+                        "height": 44.446434020996094,
+                        "width": 63.63144302368164,
+                        "x": 238.52886962890625,
+                        "y": 91.37329864501953,
+                        "z": 2.9501954657007445e-08
+                    },
+                    "id": 25,
+                    "name": "axis_C2_ornament.stl",
+                    "triangle_count": 50400
+                },
+                {
+                    "bbox": {
+                        "depth": 55.93886184692383,
+                        "height": 50.63841247558594,
+                        "width": 33.03409957885742,
+                        "x": 242.19287109375,
+                        "y": 28.92987060546875,
+                        "z": -3.7792968754502e-08
+                    },
+                    "id": 29,
+                    "name": "vertebra_L4_ornament.stl",
+                    "triangle_count": 82178
+                }
+            ],
+            "times": {
+                "conflict_check_time": 477,
+                "detect_overhangs_time": 358,
+                "export_gcode_time": 6081,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 39128,
+                "infill_generate_time": 1652,
+                "infill_time": 3552,
+                "ironing_time": 0,
+                "make_perimeters_time": 5675,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 1900,
+                "region_split_time": 1,
+                "skirt_brim_time": 19,
+                "slice_layers_time": 1143,
+                "sliced_time": 56060,
+                "sliced_time_with_cache": 6100,
+                "support_detect_time": 4880,
+                "support_interface_time": 60,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 4254,
+                "support_tree_generate_time": 91831,
+                "toolpath_time": 732,
+                "wall_time": 4531,
+                "wipe_tower_time": 35
+            },
+            "total_predication": 26360.02734375,
+            "triangle_count": 997260,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bridge": 23.48695945739746,
+                "Custom": 377.2022399902344,
+                "Flush": 28.0,
+                "Gap infill": 254.1293487548828,
+                "Inner wall": 2848.54052734375,
+                "Internal solid infill": 1106.31982421875,
+                "Outer wall": 2859.762939453125,
+                "Overhang wall": 58.43836212158203,
+                "Sparse infill": 2296.011962890625,
+                "Support": 4172.64208984375,
+                "Support interface": 34.14750289916992,
+                "Top surface": 16.82274627685547,
+                "Travel": 3251.91064453125,
+                "Undefined": 3233.853271484375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 42.19799041748047,
+                    "total_used_g": 42.19799041748047
+                }
+            ],
+            "id": 3,
+            "layer_filament_change": 0,
+            "main_predication": 16894.8125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 56.15583419799805,
+                        "height": 45.0,
+                        "width": 56.23485565185547,
+                        "x": 538.2534790039063,
+                        "y": 91.03825378417969,
+                        "z": 2.7000002233990017e-08
+                    },
+                    "id": 33,
+                    "name": "talus_ornament.stl",
+                    "triangle_count": 55064
+                },
+                {
+                    "bbox": {
+                        "depth": 61.31764602661133,
+                        "height": 52.0,
+                        "width": 59.714229583740234,
+                        "x": 532.4918212890625,
+                        "y": 23.546175003051758,
+                        "z": 3.999999975690116e-08
+                    },
+                    "id": 37,
+                    "name": "vertebra_T6_ornament.stl",
+                    "triangle_count": 57940
+                },
+                {
+                    "bbox": {
+                        "depth": 39.029422760009766,
+                        "height": 45.0,
+                        "width": 34.25142288208008,
+                        "x": 489.1537170410156,
+                        "y": 101.63887023925781,
+                        "z": -4.999999703159119e-08
+                    },
+                    "id": 41,
+                    "name": "calcaneus_ornament.stl",
+                    "triangle_count": 68082
+                },
+                {
+                    "bbox": {
+                        "depth": 38.8370361328125,
+                        "height": 30.421796798706055,
+                        "width": 62.03425598144531,
+                        "x": 456.01190185546875,
+                        "y": 39.536346435546875,
+                        "z": -6.353026549277274e-09
+                    },
+                    "id": 45,
+                    "name": "sphenoid_ornament.stl",
+                    "triangle_count": 38418
+                }
+            ],
+            "times": {
+                "conflict_check_time": 307,
+                "detect_overhangs_time": 177,
+                "export_gcode_time": 3560,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 11415,
+                "infill_generate_time": 1292,
+                "infill_time": 2172,
+                "ironing_time": 0,
+                "make_perimeters_time": 1737,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 4,
+                "prepare_infill_time": 880,
+                "region_split_time": 0,
+                "skirt_brim_time": 12,
+                "slice_layers_time": 298,
+                "sliced_time": 19785,
+                "sliced_time_with_cache": 3572,
+                "support_detect_time": 1636,
+                "support_interface_time": 18,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 1556,
+                "support_tree_generate_time": 29125,
+                "toolpath_time": 373,
+                "wall_time": 1439,
+                "wipe_tower_time": 26
+            },
+            "total_predication": 17309.95703125,
+            "triangle_count": 219504,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bridge": 39.64984130859375,
+                "Custom": 377.2727966308594,
+                "Flush": 28.0,
+                "Gap infill": 76.04969024658203,
+                "Inner wall": 1246.9638671875,
+                "Internal solid infill": 815.9193115234375,
+                "Outer wall": 1532.8564453125,
+                "Overhang wall": 210.36325073242188,
+                "Sparse infill": 785.0250854492188,
+                "Support": 3402.640380859375,
+                "Support interface": 121.2072525024414,
+                "Top surface": 53.2169303894043,
+                "Travel": 2012.997802734375,
+                "Undefined": 1994.9176025390625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 23.78485107421875,
+                    "total_used_g": 23.78485107421875
+                }
+            ],
+            "id": 4,
+            "layer_filament_change": 0,
+            "main_predication": 10269.0859375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 39.42919158935547,
+                        "height": 29.26842498779297,
+                        "width": 86.6076431274414,
+                        "x": 54.94881820678711,
+                        "y": -106.21261596679688,
+                        "z": -2.1896482849115273e-08
+                    },
+                    "id": 49,
+                    "name": "sternum_ornament.stl",
+                    "triangle_count": 97904
+                },
+                {
+                    "bbox": {
+                        "depth": 20.431108474731445,
+                        "height": 15.11589527130127,
+                        "width": 100.15451049804688,
+                        "x": 39.885128021240234,
+                        "y": -140.1887664794922,
+                        "z": 4.349365312350528e-09
+                    },
+                    "id": 53,
+                    "name": "femur_ornament.stl",
+                    "triangle_count": 248956
+                },
+                {
+                    "bbox": {
+                        "depth": 25.772371292114258,
+                        "height": 16.813146591186523,
+                        "width": 100.9347152709961,
+                        "x": 39.66371536254883,
+                        "y": -188.9583282470703,
+                        "z": -5.5932627418542324e-09
+                    },
+                    "id": 57,
+                    "name": "tibia_ornament.stl",
+                    "triangle_count": 183380
+                },
+                {
+                    "bbox": {
+                        "depth": 80.60648345947266,
+                        "height": 13.34959602355957,
+                        "width": 20.395668029785156,
+                        "x": 153.29318237304688,
+                        "y": -164.25384521484375,
+                        "z": -1.779785208100293e-09
+                    },
+                    "id": 77,
+                    "name": "clavicle_ornament.stl",
+                    "triangle_count": 61438
+                }
+            ],
+            "times": {
+                "conflict_check_time": 157,
+                "detect_overhangs_time": 144,
+                "export_gcode_time": 2377,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 9020,
+                "infill_generate_time": 850,
+                "infill_time": 1557,
+                "ironing_time": 0,
+                "make_perimeters_time": 1689,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 706,
+                "region_split_time": 0,
+                "skirt_brim_time": 38,
+                "slice_layers_time": 437,
+                "sliced_time": 15208,
+                "sliced_time_with_cache": 2415,
+                "support_detect_time": 1742,
+                "support_interface_time": 107,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 1968,
+                "support_tree_generate_time": 22770,
+                "toolpath_time": 211,
+                "wall_time": 1252,
+                "wipe_tower_time": 12
+            },
+            "total_predication": 10684.2783203125,
+            "triangle_count": 591678,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 0.5135352611541748,
+                "Bridge": 67.4524154663086,
+                "Custom": 377.6445617675781,
+                "Flush": 28.0,
+                "Gap infill": 90.79518127441406,
+                "Inner wall": 1175.9942626953125,
+                "Internal solid infill": 758.1487426757813,
+                "Outer wall": 1223.8905029296875,
+                "Overhang wall": 225.0062255859375,
+                "Sparse infill": 881.1918334960938,
+                "Support": 2657.1064453125,
+                "Support interface": 120.59808349609375,
+                "Top surface": 79.18376159667969,
+                "Travel": 1633.76708984375,
+                "Undefined": 1615.2625732421875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 20.286903381347656,
+                    "total_used_g": 20.286903381347656
+                }
+            ],
+            "id": 5,
+            "layer_filament_change": 0,
+            "main_predication": 8885.751953125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 60.09819030761719,
+                        "height": 20.912456512451172,
+                        "width": 59.81229782104492,
+                        "x": 311.6567687988281,
+                        "y": -117.8792953491211,
+                        "z": 3.7774412930957624e-08
+                    },
+                    "id": 61,
+                    "name": "patella_ornament.stl",
+                    "triangle_count": 45522
+                },
+                {
+                    "bbox": {
+                        "depth": 18.81429100036621,
+                        "height": 29.270334243774414,
+                        "width": 50.40312194824219,
+                        "x": 310.79620361328125,
+                        "y": -147.8258819580078,
+                        "z": 1.8112793043201236e-08
+                    },
+                    "id": 65,
+                    "name": "atlas_C1_ornament.stl",
+                    "triangle_count": 49636
+                },
+                {
+                    "bbox": {
+                        "depth": 83.67876434326172,
+                        "height": 9.453857421875,
+                        "width": 47.22882843017578,
+                        "x": 247.08560180664063,
+                        "y": -150.48788452148438,
+                        "z": 2.06250039269662e-09
+                    },
+                    "id": 69,
+                    "name": "rib_1_ornament.stl",
+                    "triangle_count": 45960
+                },
+                {
+                    "bbox": {
+                        "depth": 12.673752784729004,
+                        "height": 6.946282386779785,
+                        "width": 100.01777648925781,
+                        "x": 261.05810546875,
+                        "y": -183.80282592773438,
+                        "z": -4.149892873783756e-09
+                    },
+                    "id": 73,
+                    "name": "fibula_ornament.stl",
+                    "triangle_count": 89416
+                }
+            ],
+            "times": {
+                "conflict_check_time": 128,
+                "detect_overhangs_time": 105,
+                "export_gcode_time": 2242,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 7025,
+                "infill_generate_time": 590,
+                "infill_time": 1193,
+                "ironing_time": 0,
+                "make_perimeters_time": 971,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 603,
+                "region_split_time": 1,
+                "skirt_brim_time": 19,
+                "slice_layers_time": 193,
+                "sliced_time": 11835,
+                "sliced_time_with_cache": 2261,
+                "support_detect_time": 1081,
+                "support_interface_time": 91,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2342,
+                "support_tree_generate_time": 20035,
+                "toolpath_time": 139,
+                "wall_time": 777,
+                "wipe_tower_time": 9
+            },
+            "total_predication": 9300.8916015625,
+            "triangle_count": 230534,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 8402,
+        "export_slicedata_time": 0,
+        "export_time": 8406,
+        "import_time": 2672,
+        "load_slicedata_time": 0,
+        "prepare_time": 2854
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

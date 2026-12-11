@@ -1,0 +1,408 @@
+{
+  "method": "G-code extrusion E summed by feature. Different path lengths do not measure sufficiency or removability.",
+  "plates": {
+    "01": {
+      "baseline": {
+        "support_e_mm": 9032.639709999807,
+        "interface_e_mm": 127.47608999999983,
+        "model_e_mm": 19783.27277999996,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 610,
+          "Support interface": 122,
+          "Outer wall": 4764,
+          "Inner wall": 2837,
+          "Gap infill": 3885,
+          "Overhang wall": 641,
+          "Bridge": 24,
+          "Internal solid infill": 917,
+          "Top surface": 122
+        },
+        "settings": {
+          "support_top_z_distance": "0.12",
+          "support_bottom_z_distance": "0.12",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "1",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "candidate": {
+        "support_e_mm": 5484.819850000738,
+        "interface_e_mm": 442.7220000000026,
+        "model_e_mm": 19783.272779999956,
+        "feature_comments": {
+          "Custom": 2,
+          "Support interface": 344,
+          "Support": 444,
+          "Support transition": 13,
+          "Brim": 1,
+          "Outer wall": 4751,
+          "Inner wall": 2837,
+          "Gap infill": 3885,
+          "Overhang wall": 641,
+          "Bridge": 24,
+          "Internal solid infill": 917,
+          "Top surface": 122
+        },
+        "settings": {
+          "support_top_z_distance": "0.24",
+          "support_bottom_z_distance": "0.24",
+          "support_object_xy_distance": "0.45",
+          "tree_support_tip_diameter": "0.6",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "normal(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "1",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "relative_support_e": 0.6471033750469471,
+      "seconds": 16147.931640625,
+      "grams": 23.712200164794922,
+      "warning": ""
+    },
+    "02": {
+      "baseline": {
+        "support_e_mm": 3076.7963900001882,
+        "interface_e_mm": 335.61574000000195,
+        "model_e_mm": 5393.176789999996,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 322,
+          "Outer wall": 759,
+          "Gap infill": 387,
+          "Inner wall": 623,
+          "Overhang wall": 373,
+          "Internal solid infill": 327,
+          "Support interface": 223,
+          "Bridge": 24,
+          "Sparse infill": 552,
+          "Floating vertical shell": 305,
+          "Top surface": 196
+        },
+        "settings": {
+          "support_top_z_distance": "0.12",
+          "support_bottom_z_distance": "0.12",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "candidate": {
+        "support_e_mm": 2741.2501000000916,
+        "interface_e_mm": 456.7753000000042,
+        "model_e_mm": 5391.589199999995,
+        "feature_comments": {
+          "Custom": 2,
+          "Support interface": 259,
+          "Support": 330,
+          "Outer wall": 759,
+          "Gap infill": 387,
+          "Inner wall": 623,
+          "Overhang wall": 373,
+          "Internal solid infill": 327,
+          "Bridge": 24,
+          "Sparse infill": 550,
+          "Floating vertical shell": 303,
+          "Top surface": 196
+        },
+        "settings": {
+          "support_top_z_distance": "0.24",
+          "support_bottom_z_distance": "0.24",
+          "support_object_xy_distance": "0.45",
+          "tree_support_tip_diameter": "0.6",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "relative_support_e": 0.9371744320929716,
+      "seconds": 7404.2080078125,
+      "grams": 13.244179725646973,
+      "warning": ""
+    },
+    "03": {
+      "baseline": {
+        "support_e_mm": 4101.742540000374,
+        "interface_e_mm": 144.7340100000001,
+        "model_e_mm": 19584.171360000553,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 732,
+          "Support interface": 142,
+          "Outer wall": 2583,
+          "Gap infill": 1908,
+          "Overhang wall": 386,
+          "Inner wall": 2109,
+          "Internal solid infill": 1564,
+          "Bridge": 35,
+          "Sparse infill": 2062,
+          "Floating vertical shell": 1770,
+          "Top surface": 158
+        },
+        "settings": {
+          "support_top_z_distance": "0.12",
+          "support_bottom_z_distance": "0.12",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "candidate": {
+        "support_e_mm": 3770.887310000308,
+        "interface_e_mm": 200.98128000000094,
+        "model_e_mm": 19583.99514000056,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 751,
+          "Outer wall": 2583,
+          "Gap infill": 1905,
+          "Support interface": 175,
+          "Overhang wall": 386,
+          "Inner wall": 2109,
+          "Internal solid infill": 1565,
+          "Bridge": 35,
+          "Sparse infill": 2062,
+          "Floating vertical shell": 1769,
+          "Top surface": 158
+        },
+        "settings": {
+          "support_top_z_distance": "0.24",
+          "support_bottom_z_distance": "0.24",
+          "support_object_xy_distance": "0.45",
+          "tree_support_tip_diameter": "0.6",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "relative_support_e": 0.9353327501596491,
+      "seconds": 19722.796875,
+      "grams": 37.52168273925781,
+      "warning": ""
+    },
+    "04": {
+      "baseline": {
+        "support_e_mm": 3217.407790000189,
+        "interface_e_mm": 89.70044999999993,
+        "model_e_mm": 15360.892650000333,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 296,
+          "Outer wall": 2037,
+          "Gap infill": 1385,
+          "Inner wall": 1770,
+          "Support interface": 76,
+          "Overhang wall": 274,
+          "Internal solid infill": 1137,
+          "Bridge": 27,
+          "Sparse infill": 1775,
+          "Floating vertical shell": 1312,
+          "Top surface": 172
+        },
+        "settings": {
+          "support_top_z_distance": "0.12",
+          "support_bottom_z_distance": "0.12",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "candidate": {
+        "support_e_mm": 3087.4923900001795,
+        "interface_e_mm": 144.1053399999998,
+        "model_e_mm": 15366.917780000338,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 333,
+          "Outer wall": 2037,
+          "Gap infill": 1386,
+          "Inner wall": 1770,
+          "Support interface": 126,
+          "Overhang wall": 274,
+          "Internal solid infill": 1137,
+          "Bridge": 27,
+          "Sparse infill": 1776,
+          "Floating vertical shell": 1303,
+          "Top surface": 172
+        },
+        "settings": {
+          "support_top_z_distance": "0.24",
+          "support_bottom_z_distance": "0.24",
+          "support_object_xy_distance": "0.45",
+          "tree_support_tip_diameter": "0.6",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "0",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "relative_support_e": 0.9771672093804812,
+      "seconds": 15380.9638671875,
+      "grams": 29.6461181640625,
+      "warning": ""
+    },
+    "05": {
+      "baseline": {
+        "support_e_mm": 5109.464650000538,
+        "interface_e_mm": 133.90275999999977,
+        "model_e_mm": 24983.87194000136,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 599,
+          "Support interface": 102,
+          "Brim": 1,
+          "Inner wall": 1772,
+          "Outer wall": 2376,
+          "Bottom surface": 1,
+          "Overhang wall": 359,
+          "Internal solid infill": 2112,
+          "Bridge": 25,
+          "Sparse infill": 873,
+          "Floating vertical shell": 625,
+          "Gap infill": 3660,
+          "Top surface": 134
+        },
+        "settings": {
+          "support_top_z_distance": "0.12",
+          "support_bottom_z_distance": "0.12",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "tree(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "1",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "candidate": {
+        "support_e_mm": 3328.1621500001074,
+        "interface_e_mm": 157.57144999999971,
+        "model_e_mm": 24986.28771000136,
+        "feature_comments": {
+          "Custom": 2,
+          "Support": 276,
+          "Support transition": 20,
+          "Support interface": 96,
+          "Brim": 1,
+          "Inner wall": 1772,
+          "Outer wall": 2374,
+          "Bottom surface": 1,
+          "Overhang wall": 359,
+          "Internal solid infill": 2112,
+          "Bridge": 25,
+          "Sparse infill": 873,
+          "Floating vertical shell": 626,
+          "Gap infill": 3660,
+          "Top surface": 134
+        },
+        "settings": {
+          "support_top_z_distance": "0.24",
+          "support_bottom_z_distance": "0.24",
+          "support_object_xy_distance": "0.35",
+          "tree_support_tip_diameter": "0.8",
+          "support_threshold_angle": "20",
+          "support_interface_top_layers": "2",
+          "support_interface_spacing": "0.5",
+          "support_type": "normal(auto)",
+          "support_on_build_plate_only": "1",
+          "wall_generator": "classic",
+          "detect_thin_wall": "1",
+          "layer_height": "0.12",
+          "nozzle_diameter": [
+            "0.4"
+          ],
+          "curr_bed_type": "Textured PEI Plate"
+        }
+      },
+      "relative_support_e": 0.6647891187926023,
+      "seconds": 20378.80859375,
+      "grams": 39.807373046875,
+      "warning": ""
+    }
+  }
+}

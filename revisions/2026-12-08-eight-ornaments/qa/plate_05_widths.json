@@ -1,0 +1,103 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Support interface",
+        "segments": 8344,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Support",
+        "segments": 207011,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Brim",
+        "segments": 10,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Outer wall",
+        "segments": 217673,
+        "nominal_width_min_mm": 0.299432,
+        "lt_04_segments": 3911,
+        "lt_04_filament_mm": 20.752739999999996
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Inner wall",
+        "segments": 358868,
+        "nominal_width_min_mm": 0.255452,
+        "lt_04_segments": 7697,
+        "lt_04_filament_mm": 75.7714399999998
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Overhang wall",
+        "segments": 2978,
+        "nominal_width_min_mm": 0.320557,
+        "lt_04_segments": 114,
+        "lt_04_filament_mm": 0.4071099999999998
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Internal solid infill",
+        "segments": 32506,
+        "nominal_width_min_mm": 0.264228,
+        "lt_04_segments": 3447,
+        "lt_04_filament_mm": 41.65151000000002
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Top surface",
+        "segments": 197,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Gap infill",
+        "segments": 260,
+        "nominal_width_min_mm": 0.0650532,
+        "lt_04_segments": 260,
+        "lt_04_filament_mm": 0.43739000000000017
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Bridge",
+        "segments": 922,
+        "nominal_width_min_mm": 0.40225,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Sparse infill",
+        "segments": 9085,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "adult_complete_reinforced.stl",
+        "feature": "Floating vertical shell",
+        "segments": 41767,
+        "nominal_width_min_mm": 0.259643,
+        "lt_04_segments": 5463,
+        "lt_04_filament_mm": 79.4809400000003
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "method": "Nominal model path segments within about 1.0 mm (infant) or 1.5 mm (other) of connector center; endpoints approximated for curves; nearby original anatomy also counts. This cannot prove the connection has continuous paths, fusion, adhesion or strength.",
+  "results": [
+    {
+      "connector": "left",
+      "center_mesh_mm": [
+        -13.75099678,
+        -9.945327760000001,
+        7.77765121
+      ],
+      "center_on_plate_mm": [
+        85.4337226853344,
+        107.68862953829765,
+        44.1500019195459
+      ],
+      "nearby_model_segments": {
+        "Inner wall": 106,
+        "Outer wall": 200,
+        "Gap infill": 16
+      },
+      "n_layers": 17,
+      "z_min_max_mm": [
+        43.16,
+        45.08
+      ]
+    },
+    {
+      "connector": "right",
+      "center_mesh_mm": [
+        13.04900322,
+        -9.945327760000001,
+        6.57765121
+      ],
+      "center_on_plate_mm": [
+        77.59164215868137,
+        82.06165601116923,
+        42.9500019195459
+      ],
+      "nearby_model_segments": {
+        "Outer wall": 154,
+        "Inner wall": 89,
+        "Gap infill": 16,
+        "Overhang wall": 2
+      },
+      "n_layers": 17,
+      "z_min_max_mm": [
+        41.96,
+        43.88
+      ]
+    }
+  ]
+}

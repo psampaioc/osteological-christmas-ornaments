@@ -1,0 +1,52 @@
+{
+  "input": "deliverables/Infant_Cranium_and_Eyelet_A1_Mini_Test_Plate.zip",
+  "nested_project": "Infant_Cranium_and_Eyelet_A1_Mini.3mf",
+  "project_sha256": "c414ab8d784cb490cba659e95d88abeec99f3a7a2500ddf68a90c51c3d32f4a0",
+  "objects": [
+    "infant_cranium_13_months_ornament.stl",
+    "micro_eyelet_5mm_v41_coupon.stl"
+  ],
+  "settings": {
+    "printer_model": "Bambu Lab A1 mini",
+    "curr_bed_type": "Textured PEI Plate",
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "layer_height": "0.12",
+    "support_type": "tree(auto)",
+    "enable_support": "1",
+    "support_on_build_plate_only": "1",
+    "support_threshold_angle": "20",
+    "support_top_z_distance": "0.12",
+    "support_bottom_z_distance": "0.12",
+    "support_object_xy_distance": "0.35",
+    "support_interface_top_layers": "2",
+    "support_interface_bottom_layers": "2",
+    "support_interface_spacing": "0.5",
+    "tree_support_tip_diameter": "0.8",
+    "tree_support_branch_diameter": "2",
+    "tree_support_branch_distance": "5",
+    "wall_generator": "classic",
+    "detect_thin_wall": "0",
+    "outer_wall_speed": [
+      "60"
+    ],
+    "inner_wall_speed": [
+      "150"
+    ],
+    "filament_type": [
+      "PLA"
+    ],
+    "nozzle_temperature": [
+      "220"
+    ],
+    "nozzle_temperature_initial_layer": [
+      "220"
+    ],
+    "filament_colour": [
+      "#FFFFFF"
+    ]
+  },
+  "has_embedded_gcode": true,
+  "limitation": "File settings may not be the settings finally used if changed in slicer or on printer."
+}

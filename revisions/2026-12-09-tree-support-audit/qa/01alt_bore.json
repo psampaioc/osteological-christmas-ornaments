@@ -1,0 +1,29 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "infant_cranium_13_months",
+        "center_mm": [
+          120.28960396832743,
+          79.25963693865381,
+          33.76206661694876
+        ],
+        "axis": [
+          -0.24999999998149328,
+          -0.2588190449808405,
+          0.9330127019309326
+        ],
+        "hits": {
+          "Support interface": 10
+        },
+        "examples": {
+          "Support interface": {
+            "z_mm": 32.72,
+            "line": "G1 X120.814 Y79.06 E.17091"
+          }
+        }
+      }
+    ]
+  }
+}

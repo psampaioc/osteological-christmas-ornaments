@@ -1,0 +1,118 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "mandible",
+        "center_mm": [
+          58.15307475041503,
+          44.092537337852676,
+          20.84472416357437
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "vertebra_T6",
+        "center_mm": [
+          116.06109320223668,
+          49.06129825364303,
+          25.359099527994793
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 8
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 24.32,
+            "line": "G3 X116.667 Y49.59 I.009 J.168 E.00442"
+          }
+        }
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          130.5186937911035,
+          96.71457264963321,
+          15.402647686964274
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 9
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 14.36,
+            "line": "G3 X130.747 Y96.203 I.033 J.203 E.01193"
+          }
+        }
+      },
+      {
+        "name": "sternum",
+        "center_mm": [
+          31.951185559514734,
+          164.76171003827352,
+          8.515561932736997
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "femur",
+        "center_mm": [
+          93.66294578561268,
+          111.8642007984363,
+          4.34361115611142
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          58.37139841173919,
+          120.60174632598168,
+          10.014128703336182
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 3
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 8.96,
+            "line": "G3 X59.08 Y121.023 I.123 J.927 E.01225"
+          }
+        }
+      }
+    ]
+  }
+}

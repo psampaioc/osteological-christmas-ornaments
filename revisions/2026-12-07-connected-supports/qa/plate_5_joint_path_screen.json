@@ -1,0 +1,126 @@
+{
+  "method": "Samples G0/G1/G2/G3 extrusion centerlines against each nominal CAD reinforcement rod, accepting distances below radius\u22120.25 mm and projection 5\u201395%; includes underlying prior mesh, so not proof of actual rod deposition, support coverage or physical strength.",
+  "joints": [
+    {
+      "name": "jaw_left",
+      "axis_start_print_mm": [
+        76.83059330026123,
+        78.4467683804541,
+        24.549998059409177
+      ],
+      "axis_end_print_mm": [
+        76.03059330026123,
+        77.64676838045409,
+        22.949998059409175
+      ],
+      "radius_mm": 1.25,
+      "feature_hit_segments": {
+        "Inner wall": 309,
+        "Internal solid infill": 17
+      }
+    },
+    {
+      "name": "jaw_right",
+      "axis_start_print_mm": [
+        103.23059330026123,
+        79.2467683804541,
+        24.549998059409177
+      ],
+      "axis_end_print_mm": [
+        103.23059330026123,
+        79.2467683804541,
+        22.949998059409175
+      ],
+      "radius_mm": 1.25,
+      "feature_hit_segments": {
+        "Inner wall": 270,
+        "Internal solid infill": 2
+      }
+    },
+    {
+      "name": "posterior_base_left",
+      "axis_start_print_mm": [
+        82.03059330026123,
+        96.8467683804541,
+        16.94999805940918
+      ],
+      "axis_end_print_mm": [
+        82.03059330026123,
+        98.0467683804541,
+        16.94999805940918
+      ],
+      "radius_mm": 1.1,
+      "feature_hit_segments": {
+        "Inner wall": 145
+      }
+    },
+    {
+      "name": "posterior_base_right",
+      "axis_start_print_mm": [
+        96.83059330026123,
+        98.0467683804541,
+        16.94999805940918
+      ],
+      "axis_end_print_mm": [
+        96.83059330026123,
+        98.8467683804541,
+        16.94999805940918
+      ],
+      "radius_mm": 1.1,
+      "feature_hit_segments": {
+        "Inner wall": 114
+      }
+    },
+    {
+      "name": "spine_left",
+      "axis_start_print_mm": [
+        85.23059330026123,
+        86.8467683804541,
+        14.549998059409177
+      ],
+      "axis_end_print_mm": [
+        86.03059330026123,
+        86.4467683804541,
+        13.349998059409177
+      ],
+      "radius_mm": 1.2,
+      "feature_hit_segments": {
+        "Inner wall": 194
+      }
+    },
+    {
+      "name": "spine_right",
+      "axis_start_print_mm": [
+        94.83059330026123,
+        87.6467683804541,
+        17.349998059409177
+      ],
+      "axis_end_print_mm": [
+        93.63059330026122,
+        86.8467683804541,
+        13.349998059409177
+      ],
+      "radius_mm": 1.2,
+      "feature_hit_segments": {
+        "Inner wall": 606
+      }
+    },
+    {
+      "name": "cranial_shell_left",
+      "axis_start_print_mm": [
+        81.63059330026122,
+        93.6467683804541,
+        61.349998059409174
+      ],
+      "axis_end_print_mm": [
+        82.43059330026124,
+        92.4467683804541,
+        62.14999805940918
+      ],
+      "radius_mm": 1.0,
+      "feature_hit_segments": {
+        "Inner wall": 152
+      }
+    }
+  ]
+}
