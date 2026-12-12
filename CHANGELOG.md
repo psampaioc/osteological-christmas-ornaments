@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-12: acrescentar ensaio separado de apoios seletivos do infantil, ainda sem aprovação para impressão; entregas ativas preservadas.
+
 - 2026-12-11: inverter e inclinar a bacia da bandeja 02; registrar comparação de orientações e fatiamento das três bandejas.
 
 ## 2026-12-10 — Parede longa infantil conectada

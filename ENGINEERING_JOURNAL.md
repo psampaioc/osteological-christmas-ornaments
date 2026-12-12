@@ -1,5 +1,7 @@
 # Engineering journal
 
+- 2026-12-12: comparação por fatiamento de apoios automáticos e seletivos, bloqueios faciais, ângulos e orientações; a GUI não abriu, e a candidata apresenta regiões sem apoio próximo. Evidências em `revisions/2026-12-12-apoios-seletivos/`.
+
 - 2026-12-11: ensaiada a inversão da bacia com inclinação de 10°, fatiamento Bambu e verificação aproximada de argolas, suportes e junções; detalhes e limites em `revisions/2026-12-11-orientacoes/`.
 
 ## 2026-12-10 — União da parede infantil confirmada

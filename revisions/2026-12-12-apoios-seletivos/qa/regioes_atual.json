@@ -1,0 +1,62 @@
+{
+  "total_support_E_mm": 6319.02,
+  "regions": {
+    "olho_esq": {
+      "support_E_mm": 31.49,
+      "sampled_segments": 3798,
+      "center": [
+        -9.0,
+        2.0,
+        20.0
+      ],
+      "radii": [
+        6.0,
+        6.0,
+        8.0
+      ]
+    },
+    "olho_dir": {
+      "support_E_mm": 26.57,
+      "sampled_segments": 3136,
+      "center": [
+        9.0,
+        2.0,
+        20.0
+      ],
+      "radii": [
+        6.0,
+        6.0,
+        8.0
+      ]
+    },
+    "boca": {
+      "support_E_mm": 38.99,
+      "sampled_segments": 4604,
+      "center": [
+        0.0,
+        -11.5,
+        20.0
+      ],
+      "radii": [
+        13.0,
+        2.8,
+        8.0
+      ]
+    },
+    "interior_aproximado": {
+      "support_E_mm": 261.46,
+      "sampled_segments": 26865,
+      "center": [
+        0.0,
+        14.0,
+        -5.0
+      ],
+      "radii": [
+        11.0,
+        10.0,
+        12.0
+      ]
+    }
+  },
+  "method": "0.5mm approximate centerline samples, ellipsoids in source axes; not precise anatomical cavity boundaries or proof of path inside opening, nor support sufficiency."
+}

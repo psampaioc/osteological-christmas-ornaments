@@ -1,0 +1,246 @@
+{
+  "method": "Greedy 4mm sample clustering of previously support-near surfaces missed in manual candidate; excludes expanded front eye/mouth boxes, not a proof of required support or absence inside eyes. Enforcers 2mm radius; additive to original six.",
+  "points": [
+    {
+      "center": [
+        -1.50684,
+        10.03294,
+        -34.23149
+      ],
+      "neighbors": 16
+    },
+    {
+      "center": [
+        7.55281,
+        13.52123,
+        21.81872
+      ],
+      "neighbors": 16
+    },
+    {
+      "center": [
+        -6.48218,
+        12.69294,
+        22.77882
+      ],
+      "neighbors": 15
+    },
+    {
+      "center": [
+        -4.81107,
+        2.63956,
+        -35.32631
+      ],
+      "neighbors": 9
+    },
+    {
+      "center": [
+        3.90946,
+        -29.34287,
+        -3.00675
+      ],
+      "neighbors": 8
+    },
+    {
+      "center": [
+        0.02936,
+        -4.05236,
+        7.25949
+      ],
+      "neighbors": 7
+    },
+    {
+      "center": [
+        -2.88365,
+        -26.47452,
+        -0.27912
+      ],
+      "neighbors": 7
+    },
+    {
+      "center": [
+        11.94858,
+        -10.50859,
+        2.4615
+      ],
+      "neighbors": 6
+    },
+    {
+      "center": [
+        -0.29551,
+        -12.20544,
+        0.96249
+      ],
+      "neighbors": 6
+    },
+    {
+      "center": [
+        -12.51066,
+        -11.72201,
+        6.94455
+      ],
+      "neighbors": 6
+    },
+    {
+      "center": [
+        -2.65613,
+        15.26166,
+        -31.22041
+      ],
+      "neighbors": 5
+    },
+    {
+      "center": [
+        1.11056,
+        12.38592,
+        22.82704
+      ],
+      "neighbors": 5
+    },
+    {
+      "center": [
+        0.15293,
+        -17.31764,
+        -0.22738
+      ],
+      "neighbors": 5
+    },
+    {
+      "center": [
+        6.50241,
+        -3.83172,
+        -33.86834
+      ],
+      "neighbors": 5
+    },
+    {
+      "center": [
+        -5.60487,
+        -3.60992,
+        -33.59703
+      ],
+      "neighbors": 5
+    },
+    {
+      "center": [
+        -13.90505,
+        -9.37498,
+        -3.91338
+      ],
+      "neighbors": 4
+    },
+    {
+      "center": [
+        5.24741,
+        17.37914,
+        -29.06653
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        2.20131,
+        -23.17943,
+        -6.66734
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        2.29173,
+        -31.40402,
+        0.49908
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        11.76885,
+        -11.97272,
+        -5.54455
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        8.27559,
+        1.80708,
+        -34.85144
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        3.21491,
+        -13.63266,
+        -1.39641
+      ],
+      "neighbors": 3
+    },
+    {
+      "center": [
+        3.51735,
+        34.23449,
+        -7.01021
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        -6.13841,
+        -17.48449,
+        -3.57535
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        -10.30056,
+        14.19079,
+        21.96519
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        17.52551,
+        -8.9586,
+        -12.00474
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        1.83332,
+        19.38828,
+        22.05808
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        2.78232,
+        -0.06325,
+        8.42033
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        2.27202,
+        -18.44118,
+        -7.02207
+      ],
+      "neighbors": 2
+    },
+    {
+      "center": [
+        0.86295,
+        -33.24741,
+        -5.70908
+      ],
+      "neighbors": 2
+    }
+  ],
+  "uncovered_sample_points_after_limit": 31
+}
