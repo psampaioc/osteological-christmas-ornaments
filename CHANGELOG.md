@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-13 — apoios seletivos para as demais bandejas
+
+- Criada a skill de avaliação de peças delicadas, com cálculo amostral e limites.
+- Atualizadas as candidatas 02 e 03 nos links da coleção; o crânio infantil escolhido ficou inalterado. A referência anterior está no commit `09714ef`.
+- Na 02 o crânio adulto recebeu marcações seletivas; a bacia conservou o suporte anterior e o motor registrou 31 avisos de árvore. Na 03 foram revistas as cinco peças e suavizado de maneira limitada o esfenoide facetado. Nenhuma bandeja foi validada fisicamente.
+- Detalhes, evidências e limitações: `revisions/2026-12-13-apoios-delicados/README.md`.
+
+
 - 2026-12-12: acrescentar ensaio separado de apoios seletivos do infantil, ainda sem aprovação para impressão; entregas ativas preservadas.
 
 - 2026-12-11: inverter e inclinar a bacia da bandeja 02; registrar comparação de orientações e fatiamento das três bandejas.

@@ -1,0 +1,737 @@
+{
+  "method": "Approx raster 0.25mm; material beyond 0.5mm of most recent non-empty model layer or support within 0.5mm below, per model layer; components >=0.75mm\u00b2; ignores bridge feasibility, orientation, width accuracy and thermal/mechanical physics. Does not prove printability or absence of failures.",
+  "layers_with_candidates": 48,
+  "candidate_islands_sum": 69,
+  "total_uncovered_area_mm2_layers": 161.84,
+  "records": [
+    {
+      "z_mm": 0.32,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 5.19,
+      "largest_mm2": 1.62,
+      "centroids": [
+        {
+          "x_mm": 138.72,
+          "y_mm": 47.49,
+          "area_mm2": 1.5
+        },
+        {
+          "x_mm": 145.01,
+          "y_mm": 47.85,
+          "area_mm2": 1.62
+        }
+      ]
+    },
+    {
+      "z_mm": 0.44,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 13.19,
+      "largest_mm2": 11.75,
+      "centroids": [
+        {
+          "x_mm": 142.65,
+          "y_mm": 44.05,
+          "area_mm2": 0.94
+        },
+        {
+          "x_mm": 142.12,
+          "y_mm": 51.03,
+          "area_mm2": 11.75
+        }
+      ]
+    },
+    {
+      "z_mm": 0.56,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 3.44,
+      "largest_mm2": 1.75,
+      "centroids": [
+        {
+          "x_mm": 146.78,
+          "y_mm": 50.29,
+          "area_mm2": 1.75
+        }
+      ]
+    },
+    {
+      "z_mm": 0.8,
+      "candidate_islands_ge_0_75mm2": 3,
+      "uncovered_area_mm2": 24.44,
+      "largest_mm2": 18.44,
+      "centroids": [
+        {
+          "x_mm": 143.33,
+          "y_mm": 41.63,
+          "area_mm2": 3.31
+        },
+        {
+          "x_mm": 137.6,
+          "y_mm": 51.48,
+          "area_mm2": 18.44
+        },
+        {
+          "x_mm": 148.01,
+          "y_mm": 46.94,
+          "area_mm2": 2.19
+        }
+      ]
+    },
+    {
+      "z_mm": 1.88,
+      "candidate_islands_ge_0_75mm2": 7,
+      "uncovered_area_mm2": 16.56,
+      "largest_mm2": 3.38,
+      "centroids": [
+        {
+          "x_mm": 142.64,
+          "y_mm": 43.53,
+          "area_mm2": 2.62
+        },
+        {
+          "x_mm": 141.04,
+          "y_mm": 43.54,
+          "area_mm2": 0.75
+        },
+        {
+          "x_mm": 144.91,
+          "y_mm": 45.0,
+          "area_mm2": 0.88
+        },
+        {
+          "x_mm": 142.39,
+          "y_mm": 47.16,
+          "area_mm2": 3.38
+        },
+        {
+          "x_mm": 140.81,
+          "y_mm": 47.48,
+          "area_mm2": 1.69
+        },
+        {
+          "x_mm": 145.28,
+          "y_mm": 48.39,
+          "area_mm2": 3.19
+        },
+        {
+          "x_mm": 143.8,
+          "y_mm": 51.56,
+          "area_mm2": 1.94
+        }
+      ]
+    },
+    {
+      "z_mm": 2.72,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 10.06,
+      "largest_mm2": 9.5,
+      "centroids": [
+        {
+          "x_mm": 136.34,
+          "y_mm": 51.45,
+          "area_mm2": 9.5
+        }
+      ]
+    },
+    {
+      "z_mm": 3.8,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.38,
+      "largest_mm2": 1.31,
+      "centroids": [
+        {
+          "x_mm": 141.07,
+          "y_mm": 52.68,
+          "area_mm2": 1.31
+        }
+      ]
+    },
+    {
+      "z_mm": 4.16,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 2.06,
+      "largest_mm2": 1.88,
+      "centroids": [
+        {
+          "x_mm": 143.57,
+          "y_mm": 54.4,
+          "area_mm2": 1.88
+        }
+      ]
+    },
+    {
+      "z_mm": 23.12,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 2.31,
+      "largest_mm2": 2.31,
+      "centroids": [
+        {
+          "x_mm": 85.95,
+          "y_mm": 77.16,
+          "area_mm2": 2.31
+        }
+      ]
+    },
+    {
+      "z_mm": 25.4,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 0.81,
+      "largest_mm2": 0.81,
+      "centroids": [
+        {
+          "x_mm": 26.0,
+          "y_mm": 55.0,
+          "area_mm2": 0.81
+        }
+      ]
+    },
+    {
+      "z_mm": 27.44,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.62,
+      "largest_mm2": 1.5,
+      "centroids": [
+        {
+          "x_mm": 59.74,
+          "y_mm": 62.41,
+          "area_mm2": 1.5
+        }
+      ]
+    },
+    {
+      "z_mm": 28.76,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.0,
+      "largest_mm2": 1.0,
+      "centroids": [
+        {
+          "x_mm": 46.7,
+          "y_mm": 61.5,
+          "area_mm2": 1.0
+        }
+      ]
+    },
+    {
+      "z_mm": 29.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.44,
+      "largest_mm2": 1.44,
+      "centroids": [
+        {
+          "x_mm": 39.15,
+          "y_mm": 68.93,
+          "area_mm2": 1.44
+        }
+      ]
+    },
+    {
+      "z_mm": 34.16,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 2.94,
+      "largest_mm2": 2.75,
+      "centroids": [
+        {
+          "x_mm": 121.54,
+          "y_mm": 48.04,
+          "area_mm2": 2.75
+        }
+      ]
+    },
+    {
+      "z_mm": 34.76,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 12.69,
+      "largest_mm2": 10.25,
+      "centroids": [
+        {
+          "x_mm": 149.02,
+          "y_mm": 29.56,
+          "area_mm2": 2.0
+        },
+        {
+          "x_mm": 163.05,
+          "y_mm": 75.09,
+          "area_mm2": 10.25
+        }
+      ]
+    },
+    {
+      "z_mm": 35.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.19,
+      "largest_mm2": 1.19,
+      "centroids": [
+        {
+          "x_mm": 125.51,
+          "y_mm": 49.14,
+          "area_mm2": 1.19
+        }
+      ]
+    },
+    {
+      "z_mm": 35.96,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.94,
+      "largest_mm2": 1.94,
+      "centroids": [
+        {
+          "x_mm": 144.23,
+          "y_mm": 27.92,
+          "area_mm2": 1.94
+        }
+      ]
+    },
+    {
+      "z_mm": 36.08,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.06,
+      "largest_mm2": 0.94,
+      "centroids": [
+        {
+          "x_mm": 144.43,
+          "y_mm": 26.42,
+          "area_mm2": 0.94
+        }
+      ]
+    },
+    {
+      "z_mm": 36.68,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.25,
+      "largest_mm2": 1.25,
+      "centroids": [
+        {
+          "x_mm": 121.28,
+          "y_mm": 49.98,
+          "area_mm2": 1.25
+        }
+      ]
+    },
+    {
+      "z_mm": 37.4,
+      "candidate_islands_ge_0_75mm2": 5,
+      "uncovered_area_mm2": 7.5,
+      "largest_mm2": 1.81,
+      "centroids": [
+        {
+          "x_mm": 135.28,
+          "y_mm": 15.91,
+          "area_mm2": 1.81
+        },
+        {
+          "x_mm": 59.04,
+          "y_mm": 56.85,
+          "area_mm2": 1.06
+        },
+        {
+          "x_mm": 59.62,
+          "y_mm": 57.55,
+          "area_mm2": 1.25
+        },
+        {
+          "x_mm": 55.69,
+          "y_mm": 58.22,
+          "area_mm2": 1.0
+        },
+        {
+          "x_mm": 56.04,
+          "y_mm": 59.0,
+          "area_mm2": 1.06
+        }
+      ]
+    },
+    {
+      "z_mm": 38.24,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.38,
+      "largest_mm2": 1.25,
+      "centroids": [
+        {
+          "x_mm": 145.55,
+          "y_mm": 26.02,
+          "area_mm2": 1.25
+        }
+      ]
+    },
+    {
+      "z_mm": 38.36,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.88,
+      "largest_mm2": 1.31,
+      "centroids": [
+        {
+          "x_mm": 109.27,
+          "y_mm": 37.7,
+          "area_mm2": 1.31
+        }
+      ]
+    },
+    {
+      "z_mm": 38.72,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.44,
+      "largest_mm2": 1.44,
+      "centroids": [
+        {
+          "x_mm": 114.6,
+          "y_mm": 44.23,
+          "area_mm2": 1.44
+        }
+      ]
+    },
+    {
+      "z_mm": 38.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.81,
+      "largest_mm2": 1.75,
+      "centroids": [
+        {
+          "x_mm": 112.47,
+          "y_mm": 41.57,
+          "area_mm2": 1.75
+        }
+      ]
+    },
+    {
+      "z_mm": 41.24,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 3.06,
+      "largest_mm2": 1.56,
+      "centroids": [
+        {
+          "x_mm": 73.24,
+          "y_mm": 19.2,
+          "area_mm2": 1.56
+        },
+        {
+          "x_mm": 75.34,
+          "y_mm": 22.28,
+          "area_mm2": 1.0
+        }
+      ]
+    },
+    {
+      "z_mm": 41.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.19,
+      "largest_mm2": 0.75,
+      "centroids": [
+        {
+          "x_mm": 34.17,
+          "y_mm": 19.96,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 46.28,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.0,
+      "largest_mm2": 0.75,
+      "centroids": [
+        {
+          "x_mm": 143.02,
+          "y_mm": 36.56,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 46.88,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.31,
+      "largest_mm2": 1.12,
+      "centroids": [
+        {
+          "x_mm": 134.93,
+          "y_mm": 56.46,
+          "area_mm2": 1.12
+        }
+      ]
+    },
+    {
+      "z_mm": 47.48,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 0.75,
+      "largest_mm2": 0.75,
+      "centroids": [
+        {
+          "x_mm": 123.65,
+          "y_mm": 37.67,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 47.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.25,
+      "largest_mm2": 1.25,
+      "centroids": [
+        {
+          "x_mm": 132.81,
+          "y_mm": 24.3,
+          "area_mm2": 1.25
+        }
+      ]
+    },
+    {
+      "z_mm": 49.28,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.06,
+      "largest_mm2": 0.81,
+      "centroids": [
+        {
+          "x_mm": 63.37,
+          "y_mm": 46.06,
+          "area_mm2": 0.81
+        }
+      ]
+    },
+    {
+      "z_mm": 50.24,
+      "candidate_islands_ge_0_75mm2": 4,
+      "uncovered_area_mm2": 8.88,
+      "largest_mm2": 2.69,
+      "centroids": [
+        {
+          "x_mm": 119.24,
+          "y_mm": 35.67,
+          "area_mm2": 2.69
+        },
+        {
+          "x_mm": 54.43,
+          "y_mm": 48.37,
+          "area_mm2": 2.44
+        },
+        {
+          "x_mm": 55.39,
+          "y_mm": 49.59,
+          "area_mm2": 1.5
+        },
+        {
+          "x_mm": 52.26,
+          "y_mm": 51.23,
+          "area_mm2": 2.25
+        }
+      ]
+    },
+    {
+      "z_mm": 53.12,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 2.94,
+      "largest_mm2": 1.5,
+      "centroids": [
+        {
+          "x_mm": 53.61,
+          "y_mm": 41.93,
+          "area_mm2": 1.5
+        },
+        {
+          "x_mm": 163.6,
+          "y_mm": 50.85,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 53.72,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.44,
+      "largest_mm2": 0.81,
+      "centroids": [
+        {
+          "x_mm": 137.98,
+          "y_mm": 55.15,
+          "area_mm2": 0.81
+        }
+      ]
+    },
+    {
+      "z_mm": 53.84,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 0.88,
+      "largest_mm2": 0.81,
+      "centroids": [
+        {
+          "x_mm": 124.73,
+          "y_mm": 58.29,
+          "area_mm2": 0.81
+        }
+      ]
+    },
+    {
+      "z_mm": 54.92,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.06,
+      "largest_mm2": 1.06,
+      "centroids": [
+        {
+          "x_mm": 146.93,
+          "y_mm": 31.82,
+          "area_mm2": 1.06
+        }
+      ]
+    },
+    {
+      "z_mm": 56.36,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.25,
+      "largest_mm2": 0.75,
+      "centroids": [
+        {
+          "x_mm": 147.98,
+          "y_mm": 30.08,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 57.68,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.25,
+      "largest_mm2": 1.25,
+      "centroids": [
+        {
+          "x_mm": 129.34,
+          "y_mm": 23.6,
+          "area_mm2": 1.25
+        }
+      ]
+    },
+    {
+      "z_mm": 58.28,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.31,
+      "largest_mm2": 1.31,
+      "centroids": [
+        {
+          "x_mm": 127.18,
+          "y_mm": 21.14,
+          "area_mm2": 1.31
+        }
+      ]
+    },
+    {
+      "z_mm": 60.68,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.38,
+      "largest_mm2": 1.38,
+      "centroids": [
+        {
+          "x_mm": 144.88,
+          "y_mm": 56.38,
+          "area_mm2": 1.38
+        }
+      ]
+    },
+    {
+      "z_mm": 61.04,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.44,
+      "largest_mm2": 1.38,
+      "centroids": [
+        {
+          "x_mm": 158.39,
+          "y_mm": 51.51,
+          "area_mm2": 1.38
+        }
+      ]
+    },
+    {
+      "z_mm": 61.28,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.31,
+      "largest_mm2": 1.19,
+      "centroids": [
+        {
+          "x_mm": 158.2,
+          "y_mm": 50.74,
+          "area_mm2": 1.19
+        }
+      ]
+    },
+    {
+      "z_mm": 61.88,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.88,
+      "largest_mm2": 1.44,
+      "centroids": [
+        {
+          "x_mm": 142.93,
+          "y_mm": 38.53,
+          "area_mm2": 1.44
+        }
+      ]
+    },
+    {
+      "z_mm": 62.0,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.25,
+      "largest_mm2": 1.06,
+      "centroids": [
+        {
+          "x_mm": 114.63,
+          "y_mm": 17.03,
+          "area_mm2": 1.06
+        }
+      ]
+    },
+    {
+      "z_mm": 62.12,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 2.56,
+      "largest_mm2": 2.12,
+      "centroids": [
+        {
+          "x_mm": 129.62,
+          "y_mm": 30.9,
+          "area_mm2": 2.12
+        }
+      ]
+    },
+    {
+      "z_mm": 62.48,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 0.75,
+      "largest_mm2": 0.75,
+      "centroids": [
+        {
+          "x_mm": 142.06,
+          "y_mm": 42.46,
+          "area_mm2": 0.75
+        }
+      ]
+    },
+    {
+      "z_mm": 62.6,
+      "candidate_islands_ge_0_75mm2": 2,
+      "uncovered_area_mm2": 2.75,
+      "largest_mm2": 1.38,
+      "centroids": [
+        {
+          "x_mm": 140.0,
+          "y_mm": 37.6,
+          "area_mm2": 1.31
+        },
+        {
+          "x_mm": 132.38,
+          "y_mm": 48.16,
+          "area_mm2": 1.38
+        }
+      ]
+    },
+    {
+      "z_mm": 62.72,
+      "candidate_islands_ge_0_75mm2": 1,
+      "uncovered_area_mm2": 1.31,
+      "largest_mm2": 1.25,
+      "centroids": [
+        {
+          "x_mm": 134.79,
+          "y_mm": 47.06,
+          "area_mm2": 1.25
+        }
+      ]
+    }
+  ]
+}

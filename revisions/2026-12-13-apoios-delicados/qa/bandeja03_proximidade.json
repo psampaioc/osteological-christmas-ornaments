@@ -1,0 +1,35 @@
+{
+  "method": "6000 area-weighted surface samples per object, triangle normal below -0.707 Z, no same-model hit within 1mm below, proximity to nominal support paths within 0.9mm vertically. This is a geometric heuristic, not physics, need, failure probability or proof of coverage. Sphenoid uses old mesh surface coordinates; candidate smoothed by <=0.15mm; counts approximately comparable, not paired on new mesh.",
+  "objects": {
+    "femur": {
+      "selected_before": 1326,
+      "near_support_before": 1000,
+      "selected_after": 1326,
+      "near_support_after": 1000
+    },
+    "axis_C2": {
+      "selected_before": 873,
+      "near_support_before": 603,
+      "selected_after": 873,
+      "near_support_after": 603
+    },
+    "clavicle": {
+      "selected_before": 1321,
+      "near_support_before": 1102,
+      "selected_after": 1321,
+      "near_support_after": 1102
+    },
+    "vertebra_T6": {
+      "selected_before": 642,
+      "near_support_before": 201,
+      "selected_after": 642,
+      "near_support_after": 351
+    },
+    "sphenoid": {
+      "selected_before": 1044,
+      "near_support_before": 316,
+      "selected_after": 1043,
+      "near_support_after": 609
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "femur.stl": {
+    "vertices_before": 124538,
+    "vertices_after": 124538,
+    "faces_before": 249076,
+    "faces_after": 249076,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 1
+  },
+  "clavicle.stl": {
+    "vertices_before": 30716,
+    "vertices_after": 30716,
+    "faces_before": 61432,
+    "faces_after": 61432,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 1
+  },
+  "axis_C2.stl": {
+    "vertices_before": 25205,
+    "vertices_after": 25205,
+    "faces_before": 50422,
+    "faces_after": 50422,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 2,
+    "parts_after": 2
+  },
+  "vertebra_T6.stl": {
+    "vertices_before": 28824,
+    "vertices_after": 28824,
+    "faces_before": 57652,
+    "faces_after": 57652,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 9
+  },
+  "sphenoid.stl": {
+    "vertices_before": 19189,
+    "vertices_after": 76798,
+    "faces_before": 38406,
+    "faces_after": 153624,
+    "mesh_equal": false,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0335576017,
+    "parts_before": 1,
+    "parts_after": 17
+  },
+  "global_config_changes": {}
+}

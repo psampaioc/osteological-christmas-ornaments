@@ -1,5 +1,10 @@
 # Engineering journal
 
+## 2026-12-13 — avaliação das bandejas 02 e 03
+
+O motor CLI do Bambu Studio 02.09.02.62, sondas de trajetos e imagens projetadas foram usados porque a interface gráfica não ficou disponível. A candidata adulta economizou material de suporte nominal, mas teve 31 avisos internos de árvore e mais algumas regiões candidatas na triagem; não se presume sucesso. A bacia mantém a estratégia anterior após alternativas apresentarem erros ou trajetória próxima da argola. Na 03, fêmur, clavícula e C2 foram preservados, enquanto T6 e esfenoide receberam marcações seletivas; a alternativa com menos material mostrou pior triagem amostral. Uma suavização limitada reduziu as facetas do esfenoide, sem recuperar geometria. Registro completo em `revisions/2026-12-13-apoios-delicados/README.md`, incluindo pontos cegos, material, scripts e sondas.
+
+
 - 2026-12-12: comparação por fatiamento de apoios automáticos e seletivos, bloqueios faciais, ângulos e orientações; a GUI não abriu, e a candidata apresenta regiões sem apoio próximo. Evidências em `revisions/2026-12-12-apoios-seletivos/`.
 
 - 2026-12-11: ensaiada a inversão da bacia com inclinação de 10°, fatiamento Bambu e verificação aproximada de argolas, suportes e junções; detalhes e limites em `revisions/2026-12-11-orientacoes/`.

@@ -1,5 +1,10 @@
 # Design decisions
 
+## 2026-12-13 — suportes e esfenoide
+
+Conservar a orientação e os reforços existentes; usar marcadores seletivos quando as comparações indicam necessidade e verificar cada peça na prévia. Descartar a combinação de árvores da bacia que gerou erro e manter os suportes anteriores da bacia. A candidata adulta tem avisos internos que exigem revisão. Na 03 a cobertura amostral teve prioridade sobre uma alternativa manual mais leve; isso não estabelece o mínimo. A suavização do esfenoide é limitada a 0,15 mm e não inventa detalhes perdidos. Ver `revisions/2026-12-13-apoios-delicados/README.md`.
+
+
 - 2026-12-11: orientar a extremidade inferior do sacro para cima com inversão e inclinação de 10°, mantendo malhas e perfil; decisão sujeita a revisão visual e teste físico.
 
 ## 2026-12-10 — Continuação localizada da parede infantil

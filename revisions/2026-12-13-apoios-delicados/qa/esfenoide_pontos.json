@@ -1,0 +1,216 @@
+{
+  "method": "Greedy 4mm clusters of samples near normal supports but not auto-tree supports, excluding 7mm neighborhood of eyelet; not proof of need or success.",
+  "object": "sphenoid",
+  "difference_samples": 280,
+  "points": [
+    {
+      "center": [
+        -17.18369,
+        -2.13124,
+        7.35702
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 28
+    },
+    {
+      "center": [
+        19.49412,
+        -2.63909,
+        9.28541
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 19
+    },
+    {
+      "center": [
+        19.80641,
+        9.65499,
+        10.71907
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 18
+    },
+    {
+      "center": [
+        -7.25704,
+        5.46571,
+        2.35024
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 17
+    },
+    {
+      "center": [
+        -29.01321,
+        3.67474,
+        8.30216
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 15
+    },
+    {
+      "center": [
+        13.5607,
+        -8.23444,
+        5.26283
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 14
+    },
+    {
+      "center": [
+        -4.28161,
+        -4.19503,
+        1.82382
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 14
+    },
+    {
+      "center": [
+        11.5277,
+        8.48256,
+        3.49294
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 12
+    },
+    {
+      "center": [
+        -12.35855,
+        -1.72005,
+        2.88497
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 12
+    },
+    {
+      "center": [
+        9.96005,
+        -0.66545,
+        2.58206
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 11
+    },
+    {
+      "center": [
+        -12.87072,
+        -14.70486,
+        6.34325
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 11
+    },
+    {
+      "center": [
+        -17.94969,
+        -6.1344,
+        -4.24982
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 10
+    },
+    {
+      "center": [
+        3.31962,
+        4.8636,
+        2.81005
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 9
+    },
+    {
+      "center": [
+        -31.86227,
+        9.02939,
+        7.92435
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 7
+    },
+    {
+      "center": [
+        -15.81638,
+        -6.32619,
+        5.79095
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 7
+    },
+    {
+      "center": [
+        11.66748,
+        -12.10885,
+        5.30241
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 5
+    }
+  ],
+  "remaining_unclustered_samples": 51
+}
