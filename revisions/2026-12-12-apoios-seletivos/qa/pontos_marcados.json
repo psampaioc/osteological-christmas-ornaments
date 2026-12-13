@@ -1,5 +1,5 @@
 {
-  "method": "Greedy 4mm sample clustering of previously support-near surfaces missed in manual candidate; excludes expanded front eye/mouth boxes, not a proof of required support or absence inside eyes. Enforcers 2mm radius; additive to original six.",
+  "method": "Greedy 4mm sample clustering of previously support-near surfaces missed in manual candidate; excludes expanded front eye/mouth boxes, not proof of required support or absence inside eyes. The final experimental project uses 3.5mm-radius enforcer regions at these 30 points, plus six earlier 2.5mm-radius regions. The intermediate trial used 2mm radii at 15 points.",
   "points": [
     {
       "center": [
