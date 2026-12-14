@@ -8,7 +8,7 @@ Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu L
 | 02 | Bacia completa e crânio adulto com mandíbula | [Baixar](revisions/2026-12-09-colecao-compacta/plates/Bandeja_02_Bacia_Cranio_Adulto.3mf) |
 | 03 | Fêmur, clavícula, C2, T6 e esfenoide | [Baixar](revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf) |
 
-A bandeja 01 é o ensaio de apoios seletivos que o usuário escolheu testar; o nome anterior do arquivo foi preservado. As bandejas 02 e 03 são [candidatas revistas em 13/12](revisions/2026-12-13-apoios-delicados/README.md). A bandeja 02 teve avisos internos do gerador de árvores, e a bacia conserva os suportes anteriores; inspecione a prévia antes de decidir imprimir.
+O esfenoide da bandeja 03 foi [substituído pela fonte UCSF mais detalhada](revisions/2026-12-14-esfenoide-ucsf/README.md); sua base de contato é pequena e há detalhes finos. A bandeja 01 é o ensaio de apoios seletivos que o usuário escolheu testar; o nome anterior do arquivo foi preservado. A bandeja 02 segue a [revisão de 13/12](revisions/2026-12-13-apoios-delicados/README.md); a 03 foi atualizada com o novo esfenoide em 14/12. A bandeja 02 teve avisos internos do gerador de árvores, e a bacia conserva os suportes anteriores; inspecione a prévia antes de decidir imprimir.
 
 **São candidatas digitais, ainda sem ensaio físico.** Abra, confira a impressora e os suportes e refatie no Bambu Studio local. Contatos digitais e fatiamento não garantem resistência, aderência ou fácil remoção de suporte. A primeira impressão infantil foi parcialmente bem-sucedida, mas as alterações manuais que produziram esse resultado não foram registradas por completo.
 

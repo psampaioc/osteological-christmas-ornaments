@@ -1,5 +1,10 @@
 # Engineering journal
 
+## 2026-12-14 — esfenoide escaneado UCSF
+
+Recebidos o DAE original de 57.915 faces e texturas, CC BY 4.0. Uma abertura pequena foi reparada e dois fragmentos microscópicos descartados; a anatomia foi escalada uniformemente para largura 74,4 mm, reorientada e unida a argola 6 mm. A bandeja 03 mantém os demais objetos. Foram comparados suporte normal, árvore automática e marcadores; a opção com um marcador foi reaberta e refatiada. O modelo ainda tem detalhes mais estreitos que 0,4 mm em amostragem e área de contato direto estimada de 1,12 mm². Registro, parâmetros, evidências e limites em `revisions/2026-12-14-esfenoide-ucsf/README.md`.
+
+
 ## 2026-12-13 — avaliação das bandejas 02 e 03
 
 O motor CLI do Bambu Studio 02.09.02.62, sondas de trajetos e imagens projetadas foram usados porque a interface gráfica não ficou disponível. A candidata adulta economizou material de suporte nominal, mas teve 31 avisos internos de árvore e mais algumas regiões candidatas na triagem; não se presume sucesso. A bacia mantém a estratégia anterior após alternativas apresentarem erros ou trajetória próxima da argola. Na 03, fêmur, clavícula e C2 foram preservados, enquanto T6 e esfenoide receberam marcações seletivas; a alternativa com menos material mostrou pior triagem amostral. Uma suavização limitada reduziu as facetas do esfenoide, sem recuperar geometria. Registro completo em `revisions/2026-12-13-apoios-delicados/README.md`, incluindo pontos cegos, material, scripts e sondas.

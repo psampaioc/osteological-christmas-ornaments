@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-14 — esfenoide UCSF
+
+- Substituído o esfenoide da bandeja 03 por geometria escaneada UCSF enviada pelo usuário, preservando fonte, texturas, licença e histórico. A abertura local foi reparada e uma argola foi unida.
+- Fatiadas e comparadas estratégias de suporte; uma marcação seletiva foi mantida. A área de contato e detalhes finos exigem avaliação física. Consulte `revisions/2026-12-14-esfenoide-ucsf/README.md`.
+
+
 ## 2026-12-13 — apoios seletivos para as demais bandejas
 
 - Criada a skill de avaliação de peças delicadas, com cálculo amostral e limites.

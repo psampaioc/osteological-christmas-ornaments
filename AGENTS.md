@@ -2,7 +2,9 @@
 
 Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa antes de modificar o projeto. O manifesto histórico `projects/osteological-ornaments/collection.csv` documenta a aquisição anterior; a seleção ativa tem oito peças e está no README.
 
-Em 13 de dezembro, o usuário escolheu testar o ensaio infantil de `revisions/2026-12-12-apoios-seletivos/experimental/` como está. Os arquivos ativos 02 e 03 nos links da coleção foram atualizados; a referência anterior está no commit `09714ef`. Leia `revisions/2026-12-13-apoios-delicados/README.md` e use `.agents/skills/apoios-pecas-delicadas/SKILL.md`: a candidata 02 conserva suportes da bacia e teve 31 avisos internos do motor, sem validação física. Não alegar que está aprovada. O esfenoide da 03 foi suavizado de forma limitada, não substituído por anatomia de maior resolução.
+Em 13 de dezembro, o usuário escolheu testar o ensaio infantil de `revisions/2026-12-12-apoios-seletivos/experimental/` como está. Os arquivos ativos 02 e 03 nos links da coleção foram atualizados; a referência anterior está no commit `09714ef`. Leia `revisions/2026-12-13-apoios-delicados/README.md` e use `.agents/skills/apoios-pecas-delicadas/SKILL.md`: a candidata 02 conserva suportes da bacia e teve 31 avisos internos do motor, sem validação física. Não alegar que está aprovada. Naquela revisão, o esfenoide foi apenas suavizado; isso foi substituído na revisão de 14 de dezembro abaixo.
+
+Em 14 de dezembro, o usuário pediu para substituir o esfenoide facetado pelo escaneamento UCSF enviado. A revisão ativa é `revisions/2026-12-14-esfenoide-ucsf/`: a bandeja 03 contém a nova malha e uma marcação seletiva de suporte; os demais objetos foram preservados. A base direta é pequena, há detalhes com cordas amostradas abaixo de 0,4 mm e não há validação física. Fontes e texturas estão em `sources/originals/ucsf-sphenoid/`, CC BY 4.0.
 
 ## Objetivo ativo
 

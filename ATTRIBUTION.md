@@ -4,6 +4,10 @@
 
 Alavi, S. H. and Asseln, M., *Visible-Human-3d-Models* dataset, https://doi.org/10.57967/hf/10464, snapshot `9cdfccfc74a42ea657c2adf055513e6371239f49`. Dataset license: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/. Source: https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49 . Individual mesh paths and SHA-256 hashes appear in the per-piece QA JSON. V4 and v4.1 derivatives have been uniformly scaled, rotated and fused with a closed eyelet; v4.1 replaces the eyelet at the saved transform. Archived derivatives use earlier hooks. Some rendered previews simplify the surface for display.
 
+## Active sphenoid — UCSF scan (2026-12-14)
+
+“Sphenoid Bone”, SBCVL_UCSF, https://sketchfab.com/3d-models/sphenoid-bone-9d99fb27345e4fd9ad636f1908f1a97e . 3D scanning, mesh postprocessing/sculpting and texturing: Roberto Rodriguez Rubio, MD. Source license: Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/ . This project imported the user's original DAE, locally repaired a minute opening, removed two detached micro-fragments, resized and reoriented the bone, added a closed eyelet, and generated slicer supports. Source files and textures are in `sources/originals/ucsf-sphenoid/`; details are in `revisions/2026-12-14-esfenoide-ucsf/README.md`.
+
 ## Sphenoid
 
 BodyParts3D, Database Center for Life Science (DBCLS), `BodyParts3D_FJ6485_Sphenoid_bone.stl`, https://commons.wikimedia.org/wiki/File:BodyParts3D_FJ6485_Sphenoid_bone.stl. The file's Commons metadata states CC BY-SA 2.1 Japan, https://creativecommons.org/licenses/by-sa/2.1/jp/. This project's v4 and v4.1 derivatives are uniformly scaled, rotated and fused with a closed eyelet. The applicable share-alike license applies to the derivative.
@@ -22,4 +26,4 @@ The right hip is a further BoneHub Visible-Human-3d-Models segmentation (Alavi &
 
 ## Minimal recovery, 2026-12-09
 
-The active infant derivative reconstructs the earlier attributed version at 1.2 times its anatomical dimensions, retaining its earlier local bridge and eyelet backing, with two small jaw connections and bore clearance cuts. It remains subject to CC BY-SA 3.0. The sphenoid derivative remains subject to CC BY-SA 2.1 Japan. The combined pelvis and adult skull retain the BoneHub CC BY 4.0 attribution above. Reports, images and archives may contain these derivatives; the individual third-party terms continue to apply.
+The active infant derivative reconstructs the earlier attributed version at 1.2 times its anatomical dimensions, retaining its earlier local bridge and eyelet backing, with two small jaw connections and bore clearance cuts. It remains subject to CC BY-SA 3.0. The earlier BodyParts3D sphenoid derivative remains subject to CC BY-SA 2.1 Japan; the current UCSF-derived sphenoid is CC BY 4.0 as credited above. The combined pelvis and adult skull retain the BoneHub CC BY 4.0 attribution above. Reports, images and archives may contain these derivatives; the individual third-party terms continue to apply.

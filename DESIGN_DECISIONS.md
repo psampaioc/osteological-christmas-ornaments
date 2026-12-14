@@ -1,5 +1,10 @@
 # Design decisions
 
+## 2026-12-14 — novo esfenoide
+
+A origem UCSF substitui a malha BodyParts3D facetada, sem suavização global nem engrossamento arbitrário. Preservada a largura de 74,4 mm e a argola nominal de 6 mm da coleção; o formato da fonte é diferente. A estratégia de árvore com um marcador teve fatiamento sem o aviso interno encontrado nos ensaios com mais marcadores. As sondas não garantem estabilidade ou facilidade de retirada: há detalhes finos e pouco contato direto com a mesa. Ver `revisions/2026-12-14-esfenoide-ucsf/`.
+
+
 ## 2026-12-13 — suportes e esfenoide
 
 Conservar a orientação e os reforços existentes; usar marcadores seletivos quando as comparações indicam necessidade e verificar cada peça na prévia. Descartar a combinação de árvores da bacia que gerou erro e manter os suportes anteriores da bacia. A candidata adulta tem avisos internos que exigem revisão. Na 03 a cobertura amostral teve prioridade sobre uma alternativa manual mais leve; isso não estabelece o mínimo. A suavização do esfenoide é limitada a 0,15 mm e não inventa detalhes perdidos. Ver `revisions/2026-12-13-apoios-delicados/README.md`.

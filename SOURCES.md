@@ -1,10 +1,14 @@
 # Source register
 
-The v4.1 refinement reuses the 20 source STL meshes acquired for prior revisions, now preserved byte-for-byte in `sources/originals/`. Each active ornament retains the recorded v4 transform; source geometry is reconstructed only to replace the overlapping eyelet without cutting bone. The current infant model additionally has the documented local bridge and eyelet backing. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; no new model acquisition is needed when those originals are available.
+The v4.1 refinement reuses the 20 source STL meshes acquired for prior revisions, now preserved byte-for-byte in `sources/originals/`. Each active ornament retains the recorded v4 transform; source geometry is reconstructed only to replace the overlapping eyelet without cutting bone. The current infant model additionally has the documented local bridge and eyelet backing. Acquisition paths, hashes and source metadata are preserved in `provenance/` and the v4 QA records; those originals remain available as historical sources; the UCSF sphenoid described below was subsequently acquired.
 
 ## BoneHub CT meshes — 18 ornaments
 
 The 18 individual anatomical models are from BoneHub's *Visible-Human-3d-Models* dataset, revision `9cdfccfc74a42ea657c2adf055513e6371239f49`: https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49. The dataset states CC BY 4.0. Alavi, S. H., & Asseln, M. (2026), https://doi.org/10.57967/hf/10464. Related source: Andreassen et al. (2023), *Scientific Data* 10, 34, https://doi.org/10.1038/s41597-022-01905-2. The sacrum source includes coccyx; the adult cranial source combines maxilla and cranium.
+
+## Active sphenoid — UCSF scan, 2026-12-14
+
+SBCVL_UCSF, “Sphenoid Bone”, https://sketchfab.com/3d-models/sphenoid-bone-9d99fb27345e4fd9ad636f1908f1a97e. 3D scanning, mesh postprocessing/sculpting and texturing: Roberto Rodriguez Rubio, MD. CC BY 4.0. User-provided original DAE and texture files are preserved under `sources/originals/ucsf-sphenoid/`. The prior BodyParts3D mesh below remains in history and is not the active 03 sphenoid. See `revisions/2026-12-14-esfenoide-ucsf/README.md` for repair and print limitations.
 
 ## Sphenoid
 
