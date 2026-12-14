@@ -2,7 +2,7 @@
   "method": "Nominal G-code relative E for model/support/brim; projected XY first layer area union with line widths; approximates printed footprints, not adhesion, collisions, print quality or material strength.",
   "objects": {
     "axis_C2.stl": {
-      "model_filament_mm": 3329.4,
+      "model_filament_mm": 3329.0,
       "support_filament_mm": 490.8,
       "brim_filament_mm": 2.4,
       "first_layer_areas_mm2": {
@@ -12,7 +12,7 @@
       }
     },
     "clavicle.stl": {
-      "model_filament_mm": 1288.2,
+      "model_filament_mm": 1288.1,
       "support_filament_mm": 377.9,
       "brim_filament_mm": 3.2,
       "first_layer_areas_mm2": {
@@ -22,7 +22,7 @@
       }
     },
     "femur.stl": {
-      "model_filament_mm": 1891.1,
+      "model_filament_mm": 1890.8,
       "support_filament_mm": 353.3,
       "brim_filament_mm": 0,
       "first_layer_areas_mm2": {
@@ -31,16 +31,16 @@
       }
     },
     "sphenoid.stl": {
-      "model_filament_mm": 2008.8,
-      "support_filament_mm": 1371.3,
+      "model_filament_mm": 2000.0,
+      "support_filament_mm": 1321.3,
       "brim_filament_mm": 0,
       "first_layer_areas_mm2": {
-        "support": 1324.38,
+        "support": 1298.41,
         "model": 1.12
       }
     },
     "vertebra_T6.stl": {
-      "model_filament_mm": 2892.5,
+      "model_filament_mm": 2892.4,
       "support_filament_mm": 564.8,
       "brim_filament_mm": 3.1,
       "first_layer_areas_mm2": {

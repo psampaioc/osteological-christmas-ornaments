@@ -1,5 +1,10 @@
 # Engineering journal
 
+## Correção — argola de 5 mm no esfenoide UCSF
+
+Após o usuário questionar o diâmetro, foi confirmado que os demais ossos ampliados receberam a argola v4.1 sem ampliação: 5 mm externos e 2 mm internos. A versão UCSF anterior usou 6 mm por erro. Substituída pela argola correta no mesmo local; união CAD de 3,05 mm³, furo nominal verificado, uma malha fechada. A bandeja foi fatiada e refatiada sem erros; a sonda de argolas e as malhas dos outros quatro ossos foram conferidas. G-code indica cerca de 0,61° lateral e 8,04° em 3D no cenário central. A versão 6 mm está preservada no commit `ba7290d`; detalhes em `revisions/2026-12-14-esfenoide-ucsf/README.md`.
+
+
 ## 2026-12-14 — equilíbrio do novo esfenoide
 
 Após pergunta do usuário, foi calculada a suspensão do esfenoide UCSF pelo mesmo estimador dos outros e por centro de massa ponderado pelas extrusões de modelo do 3MF. A posição inicial havia usado centro de massa da malha sólida, sem a análise detalhada de suspensão. O G-code indica cenário central aproximado de 0,57° lateral e 7,61° em 3D; o contato de fio, apoios residuais e rotação livre alteram o resultado. O estimador antigo saturou a casca e não diferencia os casos de 10–30% neste modelo. A geometria foi mantida; detalhes e evidências na revisão de 14/12.

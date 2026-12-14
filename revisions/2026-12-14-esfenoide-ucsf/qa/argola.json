@@ -25,15 +25,15 @@
   ],
   "eyelet_center": [
     0.0,
-    9.184268039299827,
+    8.824268039299827,
     1.0
   ],
-  "eyelet_outer_diameter_mm": 6.0,
-  "eyelet_bore_diameter_mm": 2.4,
-  "bone_eyelet_intersection_mm3": 4.863956277158757,
+  "eyelet_outer_diameter_mm": 5.0,
+  "eyelet_bore_diameter_mm": 2.0,
+  "bone_eyelet_intersection_mm3": 3.0504426401157225,
   "bone_bore_intersection_mm3": 0.0,
   "local_vertical_chord_mm": 12.996469178291925,
-  "mesh_faces": 88646,
+  "mesh_faces": 88672,
   "mesh_watertight": true,
   "mesh_components": 1
 }

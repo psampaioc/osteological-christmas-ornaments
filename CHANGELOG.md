@@ -1,5 +1,10 @@
 # Changelog
 
+## Correção — argola de 5 mm
+
+- Corrigida a argola do esfenoide UCSF de 6 para 5 mm externos, com furo nominal de 2 mm; recalculado o equilíbrio e refatiada a bandeja 03. As versões anteriores permanecem no Git.
+
+
 ## 2026-12-14 — esfenoide UCSF
 
 - Substituído o esfenoide da bandeja 03 por geometria escaneada UCSF enviada pelo usuário, preservando fonte, texturas, licença e histórico. A abertura local foi reparada e uma argola foi unida.

@@ -1,8 +1,13 @@
 # Design decisions
 
+## Correção — argola UCSF
+
+A argola de 6 mm mencionada na decisão inicial foi um erro: o padrão da coleção após ampliação é de 5 mm externos e 2 mm internos. A argola atual foi corrigida no mesmo ponto, sem alterar os demais ossos; refeito o equilíbrio estimado e o fatiamento. A união digital não demonstra resistência física.
+
+
 ## 2026-12-14 — novo esfenoide
 
-A origem UCSF substitui a malha BodyParts3D facetada, sem suavização global nem engrossamento arbitrário. Preservada a largura de 74,4 mm e a argola nominal de 6 mm da coleção; o formato da fonte é diferente. A estratégia de árvore com um marcador teve fatiamento sem o aviso interno encontrado nos ensaios com mais marcadores. As sondas não garantem estabilidade ou facilidade de retirada: há detalhes finos e pouco contato direto com a mesa. Ver `revisions/2026-12-14-esfenoide-ucsf/`.
+A origem UCSF substitui a malha BodyParts3D facetada, sem suavização global nem engrossamento arbitrário. Preservada a largura de 74,4 mm; a argola inicialmente entregue tinha 6 mm por erro, corrigido depois para 5 mm; o formato da fonte é diferente. A estratégia de árvore com um marcador teve fatiamento sem o aviso interno encontrado nos ensaios com mais marcadores. As sondas não garantem estabilidade ou facilidade de retirada: há detalhes finos e pouco contato direto com a mesa. Ver `revisions/2026-12-14-esfenoide-ucsf/`.
 
 
 ## 2026-12-13 — suportes e esfenoide

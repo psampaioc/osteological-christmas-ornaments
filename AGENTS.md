@@ -4,6 +4,8 @@ Leia este arquivo, README.md, ATTRIBUTION.md, SOURCES.md e a revisão ativa ante
 
 Em 13 de dezembro, o usuário escolheu testar o ensaio infantil de `revisions/2026-12-12-apoios-seletivos/experimental/` como está. Os arquivos ativos 02 e 03 nos links da coleção foram atualizados; a referência anterior está no commit `09714ef`. Leia `revisions/2026-12-13-apoios-delicados/README.md` e use `.agents/skills/apoios-pecas-delicadas/SKILL.md`: a candidata 02 conserva suportes da bacia e teve 31 avisos internos do motor, sem validação física. Não alegar que está aprovada. Naquela revisão, o esfenoide foi apenas suavizado; isso foi substituído na revisão de 14 de dezembro abaixo.
 
+Correção posterior: a argola do esfenoide UCSF é de 5 mm externos e 2 mm internos, igual ao padrão dos demais. A versão anterior de 6 mm foi um erro e está no histórico `ba7290d`; o equilíbrio e o fatiamento foram refeitos.
+
 Em 14 de dezembro, o usuário pediu para substituir o esfenoide facetado pelo escaneamento UCSF enviado. A revisão ativa é `revisions/2026-12-14-esfenoide-ucsf/`: a bandeja 03 contém a nova malha e uma marcação seletiva de suporte; os demais objetos foram preservados. A base direta é pequena, há detalhes com cordas amostradas abaixo de 0,4 mm e não há validação física. Fontes e texturas estão em `sources/originals/ucsf-sphenoid/`, CC BY 4.0.
 
 ## Objetivo ativo

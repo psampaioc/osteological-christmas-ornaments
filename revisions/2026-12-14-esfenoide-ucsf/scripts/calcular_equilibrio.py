@@ -26,14 +26,14 @@ with zipfile.ZipFile(project) as z:
    e=d['E'];weighted+=mid*e;total+=e;counts[feature]+=1;totals[feature]+=e
   x,y=nx,ny
 world=weighted/total;com=((world-ba[9:])@np.linalg.inv(ba[:9].reshape(3,3))-ca[9:])@np.linalg.inv(ca[:9].reshape(3,3))+off
-cases=mc.estimated_mass_cases(mesh);radius=1.2;scenarios=[]
+cases=mc.estimated_mass_cases(mesh);radius=1.0;scenarios=[]
 for case in cases:
  c=np.array(case['estimated_center_of_mass_mm'])
  for dx in [-.1,0.,.1]:
   for dz in [-.4,0.,.4]:
    point=center+np.array([dx,math.sqrt(radius**2-dx**2),dz]);d=c-point;drop=-d[1];scenarios.append({'infill':case['infill_fraction'],'contact_mm':point.tolist(),'com_mm':c.tolist(),'inclination_deg':math.degrees(math.atan2(abs(d[0]),drop)),'tilt_3d_deg':math.degrees(math.atan2(np.hypot(d[0],d[2]),drop))})
 point=center+np.array([0.,radius,0.]);d=com-point;nominal={'contact_mm':point.tolist(),'com_mm':com.tolist(),'inclination_deg':math.degrees(math.atan2(abs(d[0]),-d[1])),'tilt_3d_deg':math.degrees(math.atan2(np.hypot(d[0],d[2]),-d[1])),'x_difference_mm':float(d[0]),'z_difference_mm':float(d[2])}
-out={'method':'Nominal midpoint of positive deposited extrusion E for this model only, weighted by E, G2/G3 using arc mean; excluding supports, brim and travel. Approximate center after removal; excludes density changes, physical inaccuracies and non-model extra material. Source offset inferred from stored mesh vertices, not stale source_offset. Uniform shell+10–30% infill cases are same estimator as other ornaments. Thread idealized 0.4–0.8mm, central top bore contact, +/-0.1mm x +/-0.4mm depth; no friction or knots. Not measured physical balance.','offset_mm':off.tolist(),'offset_error_max_mm':float(err),'eyelet_center_mm':center.tolist(),'ring_outer_mm':6,'hole_diameter_mm':2.4,'extruded_model_E_mm':total,'features_mm':dict(totals),'gcode_nominal':nominal,'mass_cases':cases,'scenarios':scenarios,'max_model_inclination_deg':max(s['inclination_deg'] for s in scenarios),'max_model_tilt_3d_deg':max(s['tilt_3d_deg'] for s in scenarios)}
+out={'method':'Nominal midpoint of positive deposited extrusion E for this model only, weighted by E, G2/G3 using arc mean; excluding supports, brim and travel. Approximate center after removal; excludes density changes, physical inaccuracies and non-model extra material. Source offset inferred from stored mesh vertices, not stale source_offset. Uniform shell+10–30% infill cases are same estimator as other ornaments. Thread idealized 0.4–0.8mm, central top bore contact, +/-0.1mm x +/-0.4mm depth; no friction or knots. Not measured physical balance.','offset_mm':off.tolist(),'offset_error_max_mm':float(err),'eyelet_center_mm':center.tolist(),'ring_outer_mm':5,'hole_diameter_mm':2.0,'extruded_model_E_mm':total,'features_mm':dict(totals),'gcode_nominal':nominal,'mass_cases':cases,'scenarios':scenarios,'max_model_inclination_deg':max(s['inclination_deg'] for s in scenarios),'max_model_tilt_3d_deg':max(s['tilt_3d_deg'] for s in scenarios)}
 
 contacts=[]
 for dx in [-.1,0.,.1]:
