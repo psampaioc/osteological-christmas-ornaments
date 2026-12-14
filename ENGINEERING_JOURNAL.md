@@ -1,5 +1,10 @@
 # Engineering journal
 
+## 2026-12-14 — equilíbrio do novo esfenoide
+
+Após pergunta do usuário, foi calculada a suspensão do esfenoide UCSF pelo mesmo estimador dos outros e por centro de massa ponderado pelas extrusões de modelo do 3MF. A posição inicial havia usado centro de massa da malha sólida, sem a análise detalhada de suspensão. O G-code indica cenário central aproximado de 0,57° lateral e 7,61° em 3D; o contato de fio, apoios residuais e rotação livre alteram o resultado. O estimador antigo saturou a casca e não diferencia os casos de 10–30% neste modelo. A geometria foi mantida; detalhes e evidências na revisão de 14/12.
+
+
 ## 2026-12-14 — esfenoide escaneado UCSF
 
 Recebidos o DAE original de 57.915 faces e texturas, CC BY 4.0. Uma abertura pequena foi reparada e dois fragmentos microscópicos descartados; a anatomia foi escalada uniformemente para largura 74,4 mm, reorientada e unida a argola 6 mm. A bandeja 03 mantém os demais objetos. Foram comparados suporte normal, árvore automática e marcadores; a opção com um marcador foi reaberta e refatiada. O modelo ainda tem detalhes mais estreitos que 0,4 mm em amostragem e área de contato direto estimada de 1,12 mm². Registro, parâmetros, evidências e limites em `revisions/2026-12-14-esfenoide-ucsf/README.md`.
