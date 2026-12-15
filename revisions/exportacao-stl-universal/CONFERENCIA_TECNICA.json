@@ -1,0 +1,270 @@
+{
+  "unidades": "mm (STL não armazena unidades)",
+  "observacoes": "STLs preservam apenas geometria imprimível e transformações; não contêm suportes nem perfis",
+  "objetos": [
+    {
+      "bandeja": "01_Cranio_infantil",
+      "nome_no_projeto": "cranio_infantil_ligacoes_localizadas.stl",
+      "stl_individual": "01_Cranio_infantil_com_mandibula.stl",
+      "triangulos": 700904,
+      "dimensoes_mm": [
+        66.51792160112868,
+        44.7569303141057,
+        64.3950806
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          55.1094743346412,
+          66.0175798652994,
+          -5.700000002661909e-06
+        ],
+        [
+          121.62739593576987,
+          110.7745101794051,
+          64.3950749
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -88.36843513520553,
+        -88.39604502235224,
+        5.700000002661909e-06
+      ],
+      "max_erro_stl_mm": 3.814453123140993e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 39,
+      "projeto_origem": "revisions/2026-12-12-apoios-seletivos/experimental/EXPERIMENTAL_Cranio_infantil_apoios_seletivos_NAO_IMPRIMIR.3mf",
+      "sha256_projeto": "4c911bb15ecdb20a64b41c67eea807d7f63cd8728c7879b5205ac43aaebd430b"
+    },
+    {
+      "bandeja": "02_Bacia_e_Cranio_adulto",
+      "nome_no_projeto": "pelvis_complete.stl",
+      "stl_individual": "02_Bacia_completa.stl",
+      "triangulos": 579110,
+      "dimensoes_mm": [
+        89.99256182806698,
+        70.46316157834306,
+        56.21383796560576
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          7.999999995343565,
+          9.999999955396056,
+          2.787660591252461e-08
+        ],
+        [
+          97.99256182341055,
+          80.46316153373913,
+          56.213837993482365
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -52.99628090937706,
+        -45.231580744567594,
+        -2.787660591252461e-08
+      ],
+      "max_erro_stl_mm": 1.9073437584893327e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 0,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_02_Bacia_Cranio_Adulto.3mf",
+      "sha256_projeto": "5199623c2ce14046fa90e1745b362483fb7cbc45d0df8877dc9332324e0d3294"
+    },
+    {
+      "bandeja": "02_Bacia_e_Cranio_adulto",
+      "nome_no_projeto": "adult_complete.stl",
+      "stl_individual": "03_Cranio_adulto_com_mandibula.stl",
+      "triangulos": 701030,
+      "dimensoes_mm": [
+        64.29828827998833,
+        68.27070805457109,
+        72.0
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          106.00000028080672,
+          10.000000009636295,
+          0.0
+        ],
+        [
+          170.29828856079504,
+          78.27070806420738,
+          72.0
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -138.1491444208009,
+        -44.13535403692184,
+        -0.0
+      ],
+      "max_erro_stl_mm": 3.8146484371281986e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 27,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_02_Bacia_Cranio_Adulto.3mf",
+      "sha256_projeto": "5199623c2ce14046fa90e1745b362483fb7cbc45d0df8877dc9332324e0d3294"
+    },
+    {
+      "bandeja": "03_Femur_Clavicula_Vertebras_Esfenoide",
+      "nome_no_projeto": "femur.stl",
+      "stl_individual": "04_Femur.stl",
+      "triangulos": 249076,
+      "dimensoes_mm": [
+        120.00083704475853,
+        23.180172124334298,
+        18.97112541659026
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          9.99999996331099,
+          7.000000040871194,
+          -7.940348822899068e-09
+        ],
+        [
+          130.0008370080695,
+          30.18017216520549,
+          18.97112540864991
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -70.00041848569025,
+        -18.59008610303834,
+        7.940348822899068e-09
+      ],
+      "max_erro_stl_mm": 1.9073215042908487e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 0,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "sha256_projeto": "1a4903211e7e548c0d59a17303ef719a4511899b6aa031ba6a6819665a4d616d"
+    },
+    {
+      "bandeja": "03_Femur_Clavicula_Vertebras_Esfenoide",
+      "nome_no_projeto": "clavicle.stl",
+      "stl_individual": "05_Clavicula.stl",
+      "triangulos": 61432,
+      "dimensoes_mm": [
+        96.22660340054395,
+        18.59155589776463,
+        15.25062591630519
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          9.999999979470523,
+          37.70000004274451,
+          3.9350398495230365e-09
+        ],
+        [
+          106.22660338001447,
+          56.29155594050914,
+          15.250625920240228
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -58.11330167974249,
+        -46.995777991626824,
+        -3.9350398495230365e-09
+      ],
+      "max_erro_stl_mm": 1.9064239609178912e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 0,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "sha256_projeto": "1a4903211e7e548c0d59a17303ef719a4511899b6aa031ba6a6819665a4d616d"
+    },
+    {
+      "bandeja": "03_Femur_Clavicula_Vertebras_Esfenoide",
+      "nome_no_projeto": "axis_C2.stl",
+      "stl_individual": "06_Vertebra_C2.stl",
+      "triangulos": 50422,
+      "dimensoes_mm": [
+        46.79808943505544,
+        55.159221431974515,
+        44.186850006605724
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          9.999999956330988,
+          63.79999998526388,
+          2.515868580132974e-08
+        ],
+        [
+          56.798089391386426,
+          118.9592214172384,
+          44.18685003176441
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -33.39904467385871,
+        -91.37961070125114,
+        -2.515868580132974e-08
+      ],
+      "max_erro_stl_mm": 1.9034820155638954e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 1,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "sha256_projeto": "1a4903211e7e548c0d59a17303ef719a4511899b6aa031ba6a6819665a4d616d"
+    },
+    {
+      "bandeja": "03_Femur_Clavicula_Vertebras_Esfenoide",
+      "nome_no_projeto": "vertebra_T6.stl",
+      "stl_individual": "07_Vertebra_T6.stl",
+      "triangulos": 57652,
+      "dimensoes_mm": [
+        50.692985390926026,
+        53.93840295559403,
+        47.013558048220354
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          64.30000000881594,
+          63.79999997016327,
+          -5.426243099293515e-08
+        ],
+        [
+          114.99298539974197,
+          117.7384029257573,
+          47.013557993957924
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -89.64649270427896,
+        -90.76920144796028,
+        5.426243099293515e-08
+      ],
+      "max_erro_stl_mm": 1.9072633392624994e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 8,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "sha256_projeto": "1a4903211e7e548c0d59a17303ef719a4511899b6aa031ba6a6819665a4d616d"
+    },
+    {
+      "bandeja": "03_Femur_Clavicula_Vertebras_Esfenoide",
+      "nome_no_projeto": "sphenoid.stl",
+      "stl_individual": "08_Esfenoide_UCSF.stl",
+      "triangulos": 88672,
+      "dimensoes_mm": [
+        74.26043608072362,
+        52.75843453074498,
+        38.557640196211324
+      ],
+      "limites_na_bandeja_mm": [
+        [
+          13.730814203093963,
+          121.49399695308898,
+          4.534828050850592e-07
+        ],
+        [
+          87.99125028381758,
+          174.25243148383396,
+          38.55764064969413
+        ]
+      ],
+      "deslocamento_individual_mm": [
+        -50.86103224345577,
+        -147.87321421846147,
+        -4.534828050850592e-07
+      ],
+      "max_erro_stl_mm": 1.9060945675164476e-06,
+      "partes_imprimiveis": 1,
+      "modificadores_nao_exportados": 1,
+      "projeto_origem": "revisions/2026-12-09-colecao-compacta/plates/Bandeja_03_Femur_Clavicula_Vertebras_Esfenoide.3mf",
+      "sha256_projeto": "1a4903211e7e548c0d59a17303ef719a4511899b6aa031ba6a6819665a4d616d"
+    }
+  ]
+}

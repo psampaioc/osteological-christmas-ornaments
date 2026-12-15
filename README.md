@@ -1,3 +1,5 @@
+> **Outra impressora:** [baixe os oito enfeites e as bandejas em STL](deliverables/Enfeites_Universais_STL.zip). Configure os suportes e os parâmetros novamente no seu fatiador; STL não os transporta. Veja [detalhes da exportação](revisions/exportacao-stl-universal/README.md).
+
 # Enfeites osteológicos
 
 Coleção pessoal de oito enfeites anatômicos para impressão em PLA na Bambu Lab A1 mini, com bico de 0,4 mm. A revisão atual mantém três bandejas e as argolas para pendurar.
