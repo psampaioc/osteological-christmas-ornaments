@@ -138,3 +138,7 @@ O 3MF enviado pelo usuário é idêntico ao projeto inicial, anterior às mudan�
 ## 2026-12-09 — orientação e árvores nas bandejas 02–04
 
 Após o pedido para avaliar todas as orientações, foi feita uma busca limitada de indicadores geométricos, seguida de refatiamentos e triagens. Mantiveram-se as poses dos crânios e da bandeja 03; 02 e 04 foram giradas 15° na mesa para melhorar o contato inicial sem modificar anatomia. Usou-se árvore com limite 30° e folga Z 0,24 mm. Pilares normais aproximavam mais percursos de algumas superfícies, mas o ensaio normal da 03 apresentou possível apoio na passagem da argola da C2; nenhum tipo tem remoção física comprovada. As versões escolhidas não representam necessariamente o menor suporte ou a orientação globalmente ideal. O esfenoide, o fêmur e a bacia não tiveram brim do modelo identificado; a adesão e a remoção exigem teste.
+
+## 2026-12-17 — folga de apoio após teste físico
+
+O usuário observou suportes muito difíceis de retirar no adulto impresso em outra impressora e pediu aumento moderado da folga em relação a 0,24 mm. Escolheu-se 0,30 mm nominal como ponto intermediário, sem alegar que a distância efetiva ou o comportamento dos suportes sejam idênticos entre PrusaSlicer e Bambu Studio. A capacidade de remoção e a sustentação exigem teste físico. A bacia usa árvore automática neste ensaio e permanece com contato direto reduzido.

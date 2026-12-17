@@ -1,3 +1,5 @@
+> **Bandejas Bambu após teste de remoção:** [crânio infantil](revisions/2026-12-17-suportes-remocao/plates/01_Cranio_infantil_apoios_030.3mf), [bacia](revisions/2026-12-17-suportes-remocao/plates/02_Bacia_apoios_030.3mf), [demais ossos](revisions/2026-12-17-suportes-remocao/plates/03_Femur_Clavicula_Vertebras_Esfenoide_apoios_030.3mf). Leia [testes e limitações](revisions/2026-12-17-suportes-remocao/README.md) antes de imprimir.
+
 > **Outra impressora:** [baixe os oito enfeites e as bandejas em STL](deliverables/Enfeites_Universais_STL.zip). Configure os suportes e os parâmetros novamente no seu fatiador; STL não os transporta. Veja [detalhes da exportação](revisions/exportacao-stl-universal/README.md).
 
 # Enfeites osteológicos

@@ -1,0 +1,282 @@
+{
+  "settings": {
+    "support_top_z_distance": "0.3",
+    "support_bottom_z_distance": "0.3",
+    "support_on_build_plate_only": "1",
+    "support_type": "tree(auto)",
+    "bridge_no_support": "1",
+    "brim_type": "outer_only",
+    "support_interface_spacing": "0.5",
+    "tree_support_tip_diameter": "0.6"
+  },
+  "feature_g": {
+    "Support": 8.459323765753929,
+    "Outer wall": 9.572379156438128,
+    "Brim": 0.037393386595531077,
+    "Gap infill": 0.2947718715633118,
+    "Support interface": 0.7245651022933685,
+    "Inner wall": 9.106350126234005,
+    "Overhang wall": 0.10881441229805507,
+    "Internal solid infill": 2.575784887738591,
+    "Bridge": 0.23584104746170112,
+    "Sparse infill": 9.11762693721123,
+    "Floating vertical shell": 2.9431948143382765,
+    "Top surface": 0.047204244655707286
+  },
+  "objects_g": {
+    "sphenoid.stl": {
+      "Support": 3.763924232848538,
+      "first layer Support": 0.2820385921760652,
+      "Outer wall": 2.470374757468981,
+      "first layer Outer wall": 0.0002172190819422968,
+      "Gap infill": 0.2633955698570123,
+      "Support interface": 0.08845842231001963,
+      "Inner wall": 1.732054136763952,
+      "Overhang wall": 0.010572959114932397,
+      "Internal solid infill": 0.6764648997602013,
+      "Bridge": 0.031356944959877536,
+      "Sparse infill": 0.42615440100696816,
+      "Top surface": 0.010588647325436523,
+      "Floating vertical shell": 0.3442125511552203
+    },
+    "vertebra_T6.stl": {
+      "Support": 1.410190902921106,
+      "first layer Support": 0.23112011894526052,
+      "Brim": 0.010234320441806919,
+      "first layer Brim": 0.010234320441806919,
+      "Outer wall": 2.242975160278251,
+      "first layer Outer wall": 0.0007357651424460415,
+      "Gap infill": 0.007344080824119383,
+      "first layer Gap infill": 7.516024804264561e-06,
+      "Overhang wall": 0.004467322330287122,
+      "Inner wall": 2.3058419356867192,
+      "Internal solid infill": 0.411615277358521,
+      "Support interface": 0.27095338018012743,
+      "Sparse infill": 2.7652862421755477,
+      "Floating vertical shell": 0.8465368826957016,
+      "Top surface": 0.002042390264073129,
+      "Bridge": 0.04049186782108919
+    },
+    "axis_C2.stl": {
+      "Support interface": 0.10820588271836688,
+      "first layer Support interface": 0.008256263770998851,
+      "Support": 1.4175002370432461,
+      "first layer Support": 0.2717283956743298,
+      "Brim": 0.0096868436509058,
+      "first layer Brim": 0.0096868436509058,
+      "Outer wall": 2.451341438718973,
+      "first layer Outer wall": 0.0016464568145627642,
+      "Gap infill": 0.007256393868069629,
+      "first layer Gap infill": 0.0004537650848098454,
+      "Inner wall": 2.5422026029267277,
+      "Overhang wall": 0.02257608055283813,
+      "Internal solid infill": 0.5516225347415629,
+      "Bridge": 0.05160529473553776,
+      "Sparse infill": 3.350570516848367,
+      "Floating vertical shell": 0.942419258506137,
+      "Top surface": 0.009471622877145584
+    },
+    "clavicle.stl": {
+      "Support": 0.9829882550579566,
+      "first layer Support": 0.22429324203435835,
+      "Support interface": 0.1176794740781997,
+      "first layer Support interface": 0.00162384908915946,
+      "Brim": 0.01747222250281843,
+      "first layer Brim": 0.01747222250281843,
+      "Outer wall": 0.9802603854364339,
+      "first layer Outer wall": 0.0006043540103524318,
+      "Inner wall": 1.029914645399869,
+      "first layer Inner wall": 0.00020848021183257653,
+      "Overhang wall": 0.03032784607159841,
+      "Bridge": 0.024897786579974518,
+      "Internal solid infill": 0.36858424582439225,
+      "Gap infill": 0.005110926692395152,
+      "Sparse infill": 1.0205727932525832,
+      "Floating vertical shell": 0.3671258387574113,
+      "Top surface": 0.01495927540010688
+    },
+    "femur.stl": {
+      "Support": 0.8847201378820727,
+      "first layer Support": 0.31427532959497606,
+      "Outer wall": 1.427427414534967,
+      "first layer Outer wall": 0.0006158070005303586,
+      "Inner wall": 1.4963368054565669,
+      "first layer Inner wall": 0.00029664437580641,
+      "Gap infill": 0.011664900321713854,
+      "first layer Gap infill": 2.1891913517183283e-05,
+      "Overhang wall": 0.040870204228399085,
+      "Internal solid infill": 0.5674979300539209,
+      "Support interface": 0.1392679430066585,
+      "Bridge": 0.0874891533652219,
+      "Sparse infill": 1.5550429839279372,
+      "Floating vertical shell": 0.44290028322384273,
+      "Top surface": 0.010142308788945183
+    }
+  },
+  "layers": 391,
+  "result": {
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 878.5,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+      {
+        "feature_type_times": {
+          "Bridge": 57.70595169067383,
+          "Brim": 19.6409854888916,
+          "Custom": 419.3450622558594,
+          "Flush": 28.0,
+          "Gap infill": 442.87298583984375,
+          "Inner wall": 4503.32861328125,
+          "Internal solid infill": 2058.462158203125,
+          "Outer wall": 6855.9951171875,
+          "Overhang wall": 177.52333068847656,
+          "Sparse infill": 2827.112060546875,
+          "Support": 4527.31982421875,
+          "Support interface": 469.3589782714844,
+          "Top surface": 33.20005798339844,
+          "Travel": 3860.078857421875,
+          "Undefined": 3841.979736328125
+        },
+        "filament_change_times": 0,
+        "filaments": [
+          {
+            "filament_id": "GFL99",
+            "id": 1,
+            "main_used_g": 43.294063568115234,
+            "total_used_g": 43.294063568115234
+          }
+        ],
+        "id": 1,
+        "layer_filament_change": 0,
+        "main_predication": 25805.302734375,
+        "obj_cached_cnt": 0,
+        "objects": [
+          {
+            "bbox": {
+              "depth": 28.37665557861328,
+              "height": 23.86655044555664,
+              "width": 120.18540954589844,
+              "x": 9.862829208374023,
+              "y": 4.306705951690674,
+              "z": -3.265235662460327
+            },
+            "id": 5,
+            "name": "femur.stl",
+            "triangle_count": 249076
+          },
+          {
+            "bbox": {
+              "depth": 27.787002563476562,
+              "height": 21.808210372924805,
+              "width": 96.727783203125,
+              "x": 9.69677734375,
+              "y": 32.904781341552734,
+              "z": -4.250290870666504
+            },
+            "id": 9,
+            "name": "clavicle.stl",
+            "triangle_count": 61432
+          },
+          {
+            "bbox": {
+              "depth": 77.5532455444336,
+              "height": 44.186851501464844,
+              "width": 79.03607940673828,
+              "x": -9.754219055175781,
+              "y": 48.085166931152344,
+              "z": 4.277334042512848e-09
+            },
+            "id": 13,
+            "name": "axis_C2.stl",
+            "triangle_count": 50422
+          },
+          {
+            "bbox": {
+              "depth": 77.00216674804688,
+              "height": 47.01355743408203,
+              "width": 79.84407043457031,
+              "x": 50.756996154785156,
+              "y": 46.382076263427734,
+              "z": -2.1187004151101974e-08
+            },
+            "id": 17,
+            "name": "vertebra_T6.stl",
+            "triangle_count": 57652
+          },
+          {
+            "bbox": {
+              "depth": 55.65399932861328,
+              "height": 38.557640075683594,
+              "width": 78.24494934082031,
+              "x": 10.664463996887207,
+              "y": 121.34969329833984,
+              "z": 4.0384585986430466e-07
+            },
+            "id": 21,
+            "name": "sphenoid.stl",
+            "triangle_count": 88672
+          }
+        ],
+        "times": {
+          "conflict_check_time": 792,
+          "detect_overhangs_time": 528,
+          "export_gcode_time": 9391,
+          "flush_plan_time": 0,
+          "generate_support_material_time": 46950,
+          "infill_generate_time": 8355,
+          "infill_time": 15221,
+          "ironing_time": 0,
+          "make_perimeters_time": 9213,
+          "multifilament_segment_2d_time": 0,
+          "other_slice_time": 24,
+          "prepare_infill_time": 6866,
+          "region_split_time": 2,
+          "skirt_brim_time": 96,
+          "slice_layers_time": 1827,
+          "sliced_time": 83617,
+          "sliced_time_with_cache": 9487,
+          "support_detect_time": 15419,
+          "support_interface_time": 673,
+          "support_normal_generate_time": 0,
+          "support_toolpath_time": 11049,
+          "support_tree_generate_time": 126227,
+          "toolpath_time": 1359,
+          "wall_time": 7384,
+          "wipe_tower_time": 41
+        },
+        "total_predication": 26262.548828125,
+        "triangle_count": 507254,
+        "warning_message": ""
+      }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+      "export_3mf_time": 3992,
+      "export_slicedata_time": 0,
+      "export_time": 3996,
+      "import_time": 1190,
+      "load_slicedata_time": 0,
+      "prepare_time": 1247
+    },
+    "upward_compatible_machine": [
+      "Bambu Lab P1S 0.4 nozzle",
+      "Bambu Lab P1P 0.4 nozzle",
+      "Bambu Lab X1 0.4 nozzle",
+      "Bambu Lab X1 Carbon 0.4 nozzle",
+      "Bambu Lab X1E 0.4 nozzle",
+      "Bambu Lab A1 0.4 nozzle",
+      "Bambu Lab H2D 0.4 nozzle",
+      "Bambu Lab H2D Pro 0.4 nozzle",
+      "Bambu Lab H2S 0.4 nozzle",
+      "Bambu Lab P2S 0.4 nozzle",
+      "Bambu Lab H2C 0.4 nozzle",
+      "Bambu Lab X2D 0.4 nozzle",
+      "Bambu Lab A2L 0.4 nozzle",
+      "Bambu Lab H3C 0.4 nozzle",
+      "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 2
+  }
+}

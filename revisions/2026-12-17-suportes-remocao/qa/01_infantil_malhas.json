@@ -1,0 +1,23 @@
+{
+  "cranio_infantil_ligacoes_localizadas.stl": {
+    "vertices_before": 350122,
+    "vertices_after": 350122,
+    "faces_before": 700904,
+    "faces_after": 700904,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 40,
+    "parts_after": 40
+  },
+  "global_config_changes": {
+    "support_bottom_z_distance": [
+      "0.30",
+      "0.3"
+    ],
+    "support_top_z_distance": [
+      "0.30",
+      "0.3"
+    ]
+  }
+}

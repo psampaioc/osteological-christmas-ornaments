@@ -190,3 +190,8 @@
 * Reavaliadas 25 poses aproximadas por objeto e refatiadas alternativas; preservadas as poses dos crânios e da bandeja 03, giradas 15° as posições de impressão de 02 e 04, sem alterar as malhas.
 * Aumentado o limite de suporte em árvore para 30° nas bandejas 02–04. Configurações por objeto, mesa, argolas, G-code e avisos foram verificados; suporte normal da 03 indicou possível obstrução da argola C2 e não foi adotado.
 * Registrados os casos onde o brim não apareceu, as limitações e um corpo de prova de remoção de suporte em árvore. Nenhuma bandeja foi aprovada fisicamente.
+
+## 2026-12-17 — ensaio de suportes para remoção
+
+- Criados projetos Bambu para o infantil, bacia e cinco outros ossos, com folga Z nominal de 0,30 mm e orientação preservada; adulto omitido por já ter sido impresso.
+- Registrados testes de fatiamento e limites de primeira camada e remoção em `revisions/2026-12-17-suportes-remocao/README.md`.

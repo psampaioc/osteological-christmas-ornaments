@@ -25,3 +25,7 @@ Use esta skill ao preparar ou revisar suportes para peças finas e anatômicas. 
 - Sondas e gráficos de trajetos: `revisions/2026-12-12-apoios-seletivos/scripts/`.
 - Posição da bacia, verificação de juntas, suporte e limites: `revisions/2026-12-11-orientacoes/`.
 - Fonte, atribuição e seleção: `SOURCES.md`, `ATTRIBUTION.md` e `README.md`.
+
+## Retorno físico posterior
+
+Em 17/12 o usuário relatou ótima qualidade no crânio adulto impresso em outra impressora com PrusaSlicer, mas suportes orgânicos espessos e fortemente aderidos; os ajustes exatos no momento da impressão não foram confirmados. Menor Branch Density não garante ramos mais macios nem contatos removíveis. A revisão `revisions/2026-12-17-suportes-remocao/` testa Z nominal 0,30 mm no Bambu, sem ensaio físico nem equivalência exata com PrusaSlicer. Avalie interface, pontos de contato e teste físico; não confunda massa de apoio com facilidade de remoção.
