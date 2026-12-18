@@ -1,0 +1,125 @@
+{
+  "method": "Current embedded G-code: model extrusion paths within 1.5mm of nominal joint center. Arcs approximated by chords; nearby original anatomy counts too. Presence is not proof of connectivity, bonding or strength.",
+  "results": [
+    {
+      "object": "pelvis_complete.stl",
+      "joint": [
+        "12_hip_bone.stl",
+        "03_sacrum.stl"
+      ],
+      "center_on_plate_mm": [
+        35.43832664987106,
+        24.774055625848817,
+        29.797374797467395
+      ],
+      "layers": 25,
+      "feature_counts": {
+        "Inner wall": 196,
+        "Outer wall": 237,
+        "Sparse infill": 73,
+        "Floating vertical shell": 72,
+        "Internal solid infill": 30,
+        "Gap infill": 1
+      },
+      "z_range": [
+        28.4,
+        31.28
+      ]
+    },
+    {
+      "object": "pelvis_complete.stl",
+      "joint": [
+        "21_hip_right_for_pelvis.stl",
+        "03_sacrum.stl"
+      ],
+      "center_on_plate_mm": [
+        67.61640606102242,
+        34.40937627107145,
+        20.721155643467366
+      ],
+      "layers": 25,
+      "feature_counts": {
+        "Inner wall": 236,
+        "Outer wall": 241,
+        "Sparse infill": 90,
+        "Gap infill": 38,
+        "Internal solid infill": 5,
+        "Floating vertical shell": 1
+      },
+      "z_range": [
+        19.28,
+        22.16
+      ]
+    },
+    {
+      "object": "pelvis_complete.stl",
+      "joint": [
+        "12_hip_bone.stl",
+        "21_hip_right_for_pelvis.stl"
+      ],
+      "center_on_plate_mm": [
+        53.84486381375098,
+        68.41974660759949,
+        45.379484498023345
+      ],
+      "layers": 25,
+      "feature_counts": {
+        "Inner wall": 277,
+        "Outer wall": 317,
+        "Sparse infill": 78,
+        "Overhang wall": 5,
+        "Gap infill": 4,
+        "Internal solid infill": 17,
+        "Floating vertical shell": 39
+      },
+      "z_range": [
+        43.88,
+        46.76
+      ]
+    },
+    {
+      "object": "adult_complete.stl",
+      "joint": "left",
+      "center_on_plate_mm": [
+        119.7798611638671,
+        53.11543622507513,
+        40.093988494873045
+      ],
+      "layers": 25,
+      "feature_counts": {
+        "Inner wall": 219,
+        "Outer wall": 247,
+        "Internal solid infill": 535,
+        "Gap infill": 1,
+        "Sparse infill": 8,
+        "Floating vertical shell": 23
+      },
+      "z_range": [
+        38.6,
+        41.48
+      ]
+    },
+    {
+      "object": "adult_complete.stl",
+      "joint": "right",
+      "center_on_plate_mm": [
+        146.08897803022708,
+        28.72014782356512,
+        38.85398849487305
+      ],
+      "layers": 25,
+      "feature_counts": {
+        "Inner wall": 181,
+        "Outer wall": 195,
+        "Internal solid infill": 417,
+        "Gap infill": 1,
+        "Sparse infill": 41,
+        "Floating vertical shell": 18
+      },
+      "z_range": [
+        37.4,
+        40.28
+      ]
+    }
+  ]
+}

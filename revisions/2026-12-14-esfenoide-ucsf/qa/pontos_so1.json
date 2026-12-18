@@ -1,0 +1,18 @@
+{
+  "method": "five strongest 4mm local clusters sampled near normal support and not near tree support, outside 7mm eyelet neighborhood; approximate, not proof of need",
+  "points": [
+    {
+      "center": [
+        -23.2136,
+        12.3814,
+        5.6411
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 25
+    }
+  ]
+}

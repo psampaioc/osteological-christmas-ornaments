@@ -1,0 +1,503 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Support",
+        "segments": 45620,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Support interface",
+        "segments": 494,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 22407,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 26387,
+        "nominal_width_min_mm": 0.403612,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Support",
+        "segments": 16620,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 12245,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 17048,
+        "nominal_width_min_mm": 0.409892,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Support",
+        "segments": 13782,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 18717,
+        "nominal_width_min_mm": 0.410762,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Support",
+        "segments": 45874,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 68689,
+        "nominal_width_min_mm": 0.346712,
+        "lt_04_segments": 8,
+        "lt_04_filament_mm": 0.005
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Support",
+        "segments": 38180,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 32530,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Support",
+        "segments": 26307,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 59125,
+        "nominal_width_min_mm": 0.335312,
+        "lt_04_segments": 27,
+        "lt_04_filament_mm": 0.28379000000000004
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 43832,
+        "nominal_width_min_mm": 0.408412,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 905,
+        "nominal_width_min_mm": 0.406232,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 715,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 28630,
+        "nominal_width_min_mm": 0.339652,
+        "lt_04_segments": 41,
+        "lt_04_filament_mm": 0.5612299999999999
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 1125,
+        "nominal_width_min_mm": 0.409992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 461,
+        "nominal_width_min_mm": 0.375452,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.00021
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 78627,
+        "nominal_width_min_mm": 0.348832,
+        "lt_04_segments": 10,
+        "lt_04_filament_mm": 0.08245
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 367,
+        "nominal_width_min_mm": 0.416182,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Bridge",
+        "segments": 11,
+        "nominal_width_min_mm": 0.457142,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Support interface",
+        "segments": 1231,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 482,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 12803,
+        "nominal_width_min_mm": 0.295332,
+        "lt_04_segments": 1588,
+        "lt_04_filament_mm": 18.69735000000001
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 6246,
+        "nominal_width_min_mm": 0.301144,
+        "lt_04_segments": 772,
+        "lt_04_filament_mm": 12.125650000000014
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 7528,
+        "nominal_width_min_mm": 0.266218,
+        "lt_04_segments": 802,
+        "lt_04_filament_mm": 13.971459999999995
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Support interface",
+        "segments": 302,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 39192,
+        "nominal_width_min_mm": 0.398882,
+        "lt_04_segments": 1,
+        "lt_04_filament_mm": 0.00044
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Support interface",
+        "segments": 411,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 8303,
+        "nominal_width_min_mm": 0.288094,
+        "lt_04_segments": 996,
+        "lt_04_filament_mm": 14.31226999999998
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 13250,
+        "nominal_width_min_mm": 0.334652,
+        "lt_04_segments": 1107,
+        "lt_04_filament_mm": 11.379709999999987
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Bridge",
+        "segments": 226,
+        "nominal_width_min_mm": 0.40383,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Support interface",
+        "segments": 687,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 7047,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 7369,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 7039,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 6574,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 9544,
+        "nominal_width_min_mm": 0.332721,
+        "lt_04_segments": 1244,
+        "lt_04_filament_mm": 13.570229999999972
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 12343,
+        "nominal_width_min_mm": 0.301185,
+        "lt_04_segments": 1890,
+        "lt_04_filament_mm": 23.083399999999997
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 4357,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 15339,
+        "nominal_width_min_mm": 0.294761,
+        "lt_04_segments": 1732,
+        "lt_04_filament_mm": 18.003369999999958
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 119,
+        "nominal_width_min_mm": 0.0743608,
+        "lt_04_segments": 119,
+        "lt_04_filament_mm": 0.2856199999999999
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Top surface",
+        "segments": 87,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "mandible_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 11653,
+        "nominal_width_min_mm": 0.263974,
+        "lt_04_segments": 2592,
+        "lt_04_filament_mm": 42.91125000000004
+      },
+      {
+        "name": "sphenoid_ornament.stl",
+        "feature": "Bridge",
+        "segments": 282,
+        "nominal_width_min_mm": 0.41425,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 4988,
+        "nominal_width_min_mm": 0.317803,
+        "lt_04_segments": 894,
+        "lt_04_filament_mm": 13.369800000000007
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 7051,
+        "nominal_width_min_mm": 0.286151,
+        "lt_04_segments": 1251,
+        "lt_04_filament_mm": 20.594729999999974
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Bridge",
+        "segments": 60,
+        "nominal_width_min_mm": 0.40425,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 31,
+        "nominal_width_min_mm": 0.0776563,
+        "lt_04_segments": 31,
+        "lt_04_filament_mm": 0.05654999999999999
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Top surface",
+        "segments": 30,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 12619,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Support interface",
+        "segments": 282,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 15233,
+        "nominal_width_min_mm": 0.281176,
+        "lt_04_segments": 2943,
+        "lt_04_filament_mm": 34.89777000000007
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 2,
+        "nominal_width_min_mm": 0.215194,
+        "lt_04_segments": 2,
+        "lt_04_filament_mm": 0.0050100000000000006
+      },
+      {
+        "name": "clavicle_ornament.stl",
+        "feature": "Top surface",
+        "segments": 1,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 5,
+        "nominal_width_min_mm": 0.230727,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.02179
+      },
+      {
+        "name": "femur_ornament.stl",
+        "feature": "Top surface",
+        "segments": 1,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_ornament.stl",
+        "feature": "Bridge",
+        "segments": 126,
+        "nominal_width_min_mm": 0.427842,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sternum_ornament.stl",
+        "feature": "Bridge",
+        "segments": 116,
+        "nominal_width_min_mm": 0.41185,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

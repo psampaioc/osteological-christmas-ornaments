@@ -1,0 +1,66 @@
+{
+  "method": "Nominal model extrusion paths, sampled 0.05mm, raster XY 0.1mm and Z 0.12mm; local component test for endpoint balls. This is approximate, not proof of layer fusion or strength and may include original anatomy.",
+  "results": {
+    "Cranio_infantil_sem_bolinha_paredes_finas.3mf": {
+      "endpoints_build_mm": [
+        [
+          97.5003680791149,
+          107.37004132666023,
+          43.3723469095459
+        ],
+        [
+          96.4208353433149,
+          107.60372716626023,
+          44.522346909545895
+        ]
+      ],
+      "layers_sampled": 37,
+      "occupancy_voxels": 7800,
+      "connectivity": {
+        "1": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": false
+        },
+        "3": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": false
+        }
+      }
+    },
+    "candidate_sliced.3mf": {
+      "endpoints_build_mm": [
+        [
+          97.5003680791149,
+          107.37004132666023,
+          43.372345009545896
+        ],
+        [
+          96.4208353433149,
+          107.60372716626023,
+          44.522345009545894
+        ]
+      ],
+      "layers_sampled": 37,
+      "occupancy_voxels": 9563,
+      "connectivity": {
+        "1": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": true
+        },
+        "3": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": true
+        }
+      }
+    }
+  },
+  "provenance": {
+    "baseline_commit": "4ba4133",
+    "baseline_3mf_sha256": "567a8047069873be8ae96de3f0ac9a0cf44352d79c021414ed9a20ce6ae50c57",
+    "candidate_3mf_sha256": "23df58980fd14ff094615536558f422f0302af7bc5ee63587339bf2cfca10b59"
+  }
+}

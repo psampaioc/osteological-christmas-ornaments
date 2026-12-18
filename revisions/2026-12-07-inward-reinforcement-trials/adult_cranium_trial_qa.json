@@ -1,0 +1,15 @@
+{
+  "name": "adult_cranium",
+  "rays": 2919,
+  "old_min_mm": 0.08037140493242512,
+  "new_min_mm": 0.08037140493242512,
+  "old_below_04": 17,
+  "new_below_04": 9,
+  "added_volume_percent": 14.203720851874934,
+  "external_shift_p95": 0.46976419860239693,
+  "external_shift_max": 0.4999466313184996,
+  "external_shift_gt_005": 1213,
+  "neg_voids_total_mm3": 0,
+  "positive_components": 1,
+  "watertight": true
+}

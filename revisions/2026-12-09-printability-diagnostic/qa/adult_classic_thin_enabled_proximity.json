@@ -1,0 +1,14 @@
+{
+  "project": "/workspace/scratch/printability-diagnostic/classic_adult/sanitized.3mf",
+  "thin_surface_samples": 20,
+  "matched_samples": 19,
+  "unmatched_samples": 1,
+  "method": "Area-sampled inward normal chord <0.4 mm; count points near model paths sampled at 0.2 mm, XY tolerance line half-width +0.10 mm, Z tolerance 0.13 mm. Heuristic only: surface coverage, centerline geometry, adjacent layers and overhangs limit accuracy; not physical extrusion or strength.",
+  "unmatched_source_xyz_mm": [
+    [
+      0.16703136828268933,
+      -4.3517609765535665,
+      22.92327779141717
+    ]
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "operation": "removed",
+  "volume_mm3": 0.008418964282706535,
+  "note": "Floating point mesh boolean: tiny numerical differences possible; no physical material estimate."
+}

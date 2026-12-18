@@ -1,0 +1,143 @@
+{
+  "name": "tibia",
+  "extents_mm": [
+    120.0,
+    24.734313011169434,
+    20.1757755279541
+  ],
+  "bone_max_mm": 120.0,
+  "volume_mm3": 10154.744174775436,
+  "eyelet_center_mm": [
+    -4.9,
+    6.108611148937697,
+    -0.5
+  ],
+  "root_overlap_mm3": 5.071204998517234,
+  "bore_thread_intersection_mm3": [
+    0,
+    0
+  ],
+  "corridor_material_removed_mm3": 0.0,
+  "corridor_cut_rejected_mm3": 0,
+  "integrity": {
+    "vertices": 91732,
+    "faces": 183464,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 10154.744174775436,
+    "surface_area_mm2": 4403.940962685163,
+    "extents_mm": [
+      120.0,
+      24.734313011169434,
+      20.1757755279541
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "balance": {
+    "model": "0.4\u20130.8 mm flexible thread, contact on top of inner bore; no rigid branch",
+    "thread_diameter_mm": [
+      0.4,
+      0.8
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 3963.5635502848227,
+        "infill_equivalent_volume_mm3": 619.1188466128792,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 5.682526172153151,
+        "estimated_center_of_mass_mm": [
+          -5.412745452569514,
+          0.07138393637212616,
+          0.04966280627383404
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 3963.5635502848227,
+        "infill_equivalent_volume_mm3": 1238.2376932257584,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 6.4502335419531205,
+        "estimated_center_of_mass_mm": [
+          -4.770212610257015,
+          0.06505424818787932,
+          0.043578697873937734
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 3963.5635502848227,
+        "infill_equivalent_volume_mm3": 1857.3565398386377,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 7.21794091175309,
+        "estimated_center_of_mass_mm": [
+          -4.264360631479604,
+          0.06007102385724191,
+          0.0387888131077253
+        ]
+      }
+    ],
+    "nominal_contact_point_mm": [
+      -4.9,
+      7.108611148937697,
+      -0.5
+    ],
+    "nominal_center_of_mass_mm": [
+      -4.770212610257015,
+      0.06505424818787932,
+      0.043578697873937734
+    ],
+    "nominal_initial_3d_rotation_deg": 4.536526169859365,
+    "max_3d_rotation_deg": 9.610740850148144,
+    "max_long_axis_inclination_deg": 5.962462780239523,
+    "minimum_initial_vertical_drop_mm": 7.0322146496721905,
+    "scenarios": 27,
+    "equilibrium_transform_4x4": [
+      [
+        0.9968671133338485,
+        0.024180466483534935,
+        0.07530779105828851,
+        -0.14958678276636928
+      ],
+      [
+        -0.018368671167610318,
+        0.9968671133338485,
+        -0.07693211470495531,
+        -0.1062020729904054
+      ],
+      [
+        -0.07693211470495531,
+        0.07530779105828851,
+        0.9941882046840753,
+        -0.9152070628310637
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "assumptions": "Single flexible-thread support at inner upper bore; \u00b10.1 mm lateral, \u00b10.4 mm through-hole contact; shell-equivalent + 10\u201330% infill; no friction, knot, supports, or material distortion modelled."
+  },
+  "source_sha256": "a88be4d8cb5ca0e6b9d285af788636ba5d9f3ae96cba37575330a35a2dd4d500",
+  "status": "EXPERIMENT_REVIEW",
+  "note": "Eyelet repositioned less than 0.3 mm to improve worst-case balance."
+}

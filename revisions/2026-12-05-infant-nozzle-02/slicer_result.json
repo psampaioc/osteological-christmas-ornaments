@@ -1,0 +1,126 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.07999999821186066,
+    "peak_rss_mb": 1430.91796875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 11.242871284484863,
+                "Bridge": 28.153425216674805,
+                "Custom": 506.5456237792969,
+                "Flush": 28.0,
+                "Gap infill": 1536.1387939453125,
+                "Inner wall": 5552.64453125,
+                "Internal solid infill": 1165.0953369140625,
+                "Outer wall": 3963.1650390625,
+                "Overhang wall": 143.5732421875,
+                "Sparse infill": 13.298897743225098,
+                "Support": 5220.9912109375,
+                "Support interface": 19.940771102905273,
+                "Top surface": 93.37703704833984,
+                "Travel": 5305.70751953125,
+                "Undefined": 5287.39501953125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 12.569825172424316,
+                    "total_used_g": 12.569825172424316
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 23024.736328125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 52.33309555053711,
+                        "height": 53.662567138671875,
+                        "width": 65.74546813964844,
+                        "x": 62.47620391845703,
+                        "y": 75.58223724365234,
+                        "z": -3.933593717420081e-08
+                    },
+                    "id": 5,
+                    "name": "infant_cranium_13_months_ornament.stl",
+                    "triangle_count": 692486
+                },
+                {
+                    "bbox": {
+                        "depth": 17.677669525146484,
+                        "height": 2.0,
+                        "width": 17.677671432495117,
+                        "x": 55.329959869384766,
+                        "y": 58.01390075683594,
+                        "z": 0.0
+                    },
+                    "id": 9,
+                    "name": "micro_eyelet_5mm_v41_coupon.stl",
+                    "triangle_count": 30068
+                }
+            ],
+            "times": {
+                "conflict_check_time": 1165,
+                "detect_overhangs_time": 398,
+                "export_gcode_time": 7221,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 51838,
+                "infill_generate_time": 592,
+                "infill_time": 4214,
+                "ironing_time": 0,
+                "make_perimeters_time": 8995,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 20,
+                "prepare_infill_time": 3622,
+                "region_split_time": 2,
+                "skirt_brim_time": 15,
+                "slice_layers_time": 1411,
+                "sliced_time": 74696,
+                "sliced_time_with_cache": 7236,
+                "support_detect_time": 3464,
+                "support_interface_time": 7,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 1461,
+                "support_tree_generate_time": 46917,
+                "toolpath_time": 792,
+                "wall_time": 7582,
+                "wipe_tower_time": 36
+            },
+            "total_predication": 23568.96875,
+            "triangle_count": 722554,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 6878,
+        "export_slicedata_time": 0,
+        "export_time": 6879,
+        "import_time": 2052,
+        "load_slicedata_time": 0,
+        "prepare_time": 2119
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.2 nozzle",
+        "Bambu Lab P1P 0.2 nozzle",
+        "Bambu Lab X1 0.2 nozzle",
+        "Bambu Lab X1 Carbon 0.2 nozzle",
+        "Bambu Lab X1E 0.2 nozzle",
+        "Bambu Lab A1 0.2 nozzle",
+        "Bambu Lab H2D 0.2 nozzle",
+        "Bambu Lab H2D Pro 0.2 nozzle",
+        "Bambu Lab H2S 0.2 nozzle",
+        "Bambu Lab P2S 0.2 nozzle",
+        "Bambu Lab H2C 0.2 nozzle",
+        "Bambu Lab X2D 0.2 nozzle",
+        "Bambu Lab A2L 0.2 nozzle",
+        "Bambu Lab H3C 0.2 nozzle",
+        "Bambu Lab P3C 0.2 nozzle"
+    ],
+    "wall_loops": 4
+}

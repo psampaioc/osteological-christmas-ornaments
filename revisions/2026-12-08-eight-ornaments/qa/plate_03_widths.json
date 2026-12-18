@@ -1,0 +1,247 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 34430,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 266,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 44619,
+        "nominal_width_min_mm": 0.349682,
+        "lt_04_segments": 127,
+        "lt_04_filament_mm": 0.16195999999999985
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 75410,
+        "nominal_width_min_mm": 0.298482,
+        "lt_04_segments": 223,
+        "lt_04_filament_mm": 1.7536999999999994
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 3036,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 41606,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Brim",
+        "segments": 247,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 97561,
+        "nominal_width_min_mm": 0.332052,
+        "lt_04_segments": 216,
+        "lt_04_filament_mm": 1.6424300000000003
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 49790,
+        "nominal_width_min_mm": 0.343992,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.00865
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 1226,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Support",
+        "segments": 57409,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Outer wall",
+        "segments": 92972,
+        "nominal_width_min_mm": 0.333942,
+        "lt_04_segments": 352,
+        "lt_04_filament_mm": 0.9680000000000001
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 243,
+        "nominal_width_min_mm": 0.355422,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.053959999999999994
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 885,
+        "nominal_width_min_mm": 0.350462,
+        "lt_04_segments": 4,
+        "lt_04_filament_mm": 0.011679999999999998
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 15596,
+        "nominal_width_min_mm": 0.269424,
+        "lt_04_segments": 2229,
+        "lt_04_filament_mm": 30.50848000000002
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Inner wall",
+        "segments": 146250,
+        "nominal_width_min_mm": 0.283072,
+        "lt_04_segments": 1020,
+        "lt_04_filament_mm": 8.490220000000003
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 437,
+        "nominal_width_min_mm": 0.320602,
+        "lt_04_segments": 23,
+        "lt_04_filament_mm": 0.05689999999999999
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 6934,
+        "nominal_width_min_mm": 0.311503,
+        "lt_04_segments": 1184,
+        "lt_04_filament_mm": 20.834309999999956
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 24203,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 17105,
+        "nominal_width_min_mm": 0.268761,
+        "lt_04_segments": 3024,
+        "lt_04_filament_mm": 39.16022999999989
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 19675,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 18169,
+        "nominal_width_min_mm": 0.284902,
+        "lt_04_segments": 3913,
+        "lt_04_filament_mm": 60.3061600000001
+      },
+      {
+        "name": "vertebra_T6_scaled120_trial.stl",
+        "feature": "Support interface",
+        "segments": 683,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 20557,
+        "nominal_width_min_mm": 0.273872,
+        "lt_04_segments": 1753,
+        "lt_04_filament_mm": 16.95601999999995
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 283,
+        "nominal_width_min_mm": 0.40037,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Sparse infill",
+        "segments": 9657,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Floating vertical shell",
+        "segments": 13364,
+        "nominal_width_min_mm": 0.274022,
+        "lt_04_segments": 2225,
+        "lt_04_filament_mm": 28.823880000000038
+      },
+      {
+        "name": "axis_C2_scaled120_trial.stl",
+        "feature": "Bridge",
+        "segments": 172,
+        "nominal_width_min_mm": 0.40804,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Gap infill",
+        "segments": 41,
+        "nominal_width_min_mm": 0.0733929,
+        "lt_04_segments": 41,
+        "lt_04_filament_mm": 0.06532
+      },
+      {
+        "name": "sphenoid_scaled120_trial.stl",
+        "feature": "Top surface",
+        "segments": 48,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

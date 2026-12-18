@@ -1,0 +1,32 @@
+{
+  "sacrum_scaled120_trial.stl | Overhang wall": {
+    "count": 1,
+    "nominal_min_width_mm": 0.297036,
+    "near_eyelet_center_distance_mm": 21.75724295411544,
+    "bounds_min_mm": [
+      35.015,
+      72.319,
+      42.44
+    ],
+    "bounds_max_mm": [
+      35.015,
+      72.319,
+      42.44
+    ]
+  },
+  "sacrum_scaled120_trial.stl | Inner wall": {
+    "count": 1,
+    "nominal_min_width_mm": 0.285212,
+    "near_eyelet_center_distance_mm": 21.761133001480612,
+    "bounds_min_mm": [
+      35.027,
+      72.309,
+      42.44
+    ],
+    "bounds_max_mm": [
+      35.027,
+      72.309,
+      42.44
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "patella_scaled120_trial.stl | Outer wall": {
+    "count": 1,
+    "nominal_min_width_mm": 0.2985,
+    "near_eyelet_center_distance_mm": 2.3009839332306887,
+    "bounds_min_mm": [
+      35.606,
+      142.676,
+      6.68
+    ],
+    "bounds_max_mm": [
+      35.606,
+      142.676,
+      6.68
+    ]
+  }
+}

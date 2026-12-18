@@ -1,0 +1,179 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 1243.859375,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 0.8183193802833557,
+                "Bridge": 82.1029281616211,
+                "Brim": 2.4003500938415527,
+                "Custom": 377.3487243652344,
+                "Flush": 28.0,
+                "Gap infill": 10.322199821472168,
+                "Inner wall": 5407.9931640625,
+                "Internal solid infill": 2576.273681640625,
+                "Outer wall": 5884.04150390625,
+                "Overhang wall": 306.77825927734375,
+                "Sparse infill": 2489.483154296875,
+                "Support": 6326.05419921875,
+                "Support interface": 156.8505096435547,
+                "Top surface": 57.74595260620117,
+                "Travel": 5214.7734375,
+                "Undefined": 5196.7099609375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 70.37330627441406,
+                    "total_used_g": 70.37330627441406
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 28487.212890625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 84.52937316894531,
+                        "height": 51.07504653930664,
+                        "width": 85.31075286865234,
+                        "x": 3.648254156112671,
+                        "y": 87.0370101928711,
+                        "z": 3.034667983570216e-08
+                    },
+                    "id": 5,
+                    "name": "sacrum_ornament.stl",
+                    "triangle_count": 171784
+                },
+                {
+                    "bbox": {
+                        "depth": 84.7825698852539,
+                        "height": 53.381103515625,
+                        "width": 79.42806243896484,
+                        "x": 62.07648468017578,
+                        "y": 4.264466762542725,
+                        "z": 4.218750149220796e-08
+                    },
+                    "id": 9,
+                    "name": "scapula_ornament.stl",
+                    "triangle_count": 161692
+                },
+                {
+                    "bbox": {
+                        "depth": 71.5647964477539,
+                        "height": 40.68223571777344,
+                        "width": 67.63783264160156,
+                        "x": 76.54734802246094,
+                        "y": 94.32215881347656,
+                        "z": 4.1113281668003765e-08
+                    },
+                    "id": 13,
+                    "name": "adult_cranium_ornament.stl",
+                    "triangle_count": 629858
+                },
+                {
+                    "bbox": {
+                        "depth": 48.317047119140625,
+                        "height": 45.0,
+                        "width": 47.047576904296875,
+                        "x": 125.1036605834961,
+                        "y": 8.06096363067627,
+                        "z": 0.0
+                    },
+                    "id": 17,
+                    "name": "talus_ornament.stl",
+                    "triangle_count": 55064
+                },
+                {
+                    "bbox": {
+                        "depth": 81.3113784790039,
+                        "height": 9.453857421875,
+                        "width": 41.7405891418457,
+                        "x": 10.730323791503906,
+                        "y": 10.906929016113281,
+                        "z": -9.374998555244929e-10
+                    },
+                    "id": 21,
+                    "name": "rib_1_ornament.stl",
+                    "triangle_count": 45960
+                },
+                {
+                    "bbox": {
+                        "depth": 100.37641906738281,
+                        "height": 6.946282386779785,
+                        "width": 16.01348876953125,
+                        "x": 151.537353515625,
+                        "y": 67.0250244140625,
+                        "z": -3.389892366811864e-09
+                    },
+                    "id": 25,
+                    "name": "fibula_ornament.stl",
+                    "triangle_count": 89416
+                }
+            ],
+            "times": {
+                "conflict_check_time": 953,
+                "detect_overhangs_time": 622,
+                "export_gcode_time": 9981,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 59669,
+                "infill_generate_time": 8616,
+                "infill_time": 17464,
+                "ironing_time": 0,
+                "make_perimeters_time": 31820,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 74,
+                "prepare_infill_time": 8848,
+                "region_split_time": 3,
+                "skirt_brim_time": 40,
+                "slice_layers_time": 4199,
+                "sliced_time": 121657,
+                "sliced_time_with_cache": 10021,
+                "support_detect_time": 24234,
+                "support_interface_time": 354,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 11542,
+                "support_tree_generate_time": 199962,
+                "toolpath_time": 955,
+                "wall_time": 27618,
+                "wipe_tower_time": 59
+            },
+            "total_predication": 28902.498046875,
+            "triangle_count": 1153774,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 7761,
+        "export_slicedata_time": 0,
+        "export_time": 7762,
+        "import_time": 7147,
+        "load_slicedata_time": 0,
+        "prepare_time": 7329
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

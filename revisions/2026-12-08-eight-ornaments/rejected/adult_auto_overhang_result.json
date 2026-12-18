@@ -1,0 +1,96 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 773.3671875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 35.93141174316406,
+                "Brim": 14.178866386413574,
+                "Custom": 377.62518310546875,
+                "Flush": 28.0,
+                "Gap infill": 3.85723876953125,
+                "Inner wall": 4707.9384765625,
+                "Internal solid infill": 1295.334228515625,
+                "Outer wall": 3726.288330078125,
+                "Overhang wall": 206.42591857910156,
+                "Sparse infill": 304.18896484375,
+                "Support": 3174.426025390625,
+                "Support interface": 127.75843048095703,
+                "Top surface": 26.039657592773438,
+                "Travel": 3410.920654296875,
+                "Undefined": 3392.502685546875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 41.79529571533203,
+                    "total_used_g": 41.79529571533203
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 17005.912109375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 96.10501098632813,
+                        "height": 49.08027267456055,
+                        "width": 92.61713409423828,
+                        "x": 47.186073303222656,
+                        "y": 38.3109245300293,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "adult_complete_ornament.stl",
+                    "triangle_count": 701302
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 463,
+                "export_gcode_time": 7652,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 37821,
+                "infill_generate_time": 2318,
+                "infill_time": 5703,
+                "ironing_time": 0,
+                "make_perimeters_time": 12285,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 17,
+                "prepare_infill_time": 3384,
+                "region_split_time": 2,
+                "skirt_brim_time": 22,
+                "slice_layers_time": 1717,
+                "sliced_time": 64588,
+                "sliced_time_with_cache": 7674,
+                "support_detect_time": 4233,
+                "support_interface_time": 97,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2637,
+                "support_tree_generate_time": 30563,
+                "toolpath_time": 596,
+                "wall_time": 10566,
+                "wipe_tower_time": 18
+            },
+            "total_predication": 17421.119140625,
+            "triangle_count": 701302,
+            "warning_message": "Unsupported overhangs were detected.\nModel \"adult_complete_ornament.stl\" has 1 overhang region(s) that could not get support. Try adjusting the support settings or re-orienting the object."
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 5665,
+        "export_slicedata_time": 0,
+        "export_time": 5667,
+        "import_time": 2644,
+        "load_slicedata_time": 0,
+        "prepare_time": 5619
+    },
+    "wall_loops": 4
+}

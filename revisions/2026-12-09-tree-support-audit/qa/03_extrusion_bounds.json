@@ -1,0 +1,17 @@
+{
+  "project": "revisions/2026-12-09-tree-support-audit/plates/03_C2_T6_Esfenoide.3mf",
+  "nominal_extrusion_centerline_bounds_mm": {
+    "min": [
+      27.25566082618078,
+      29.771,
+      0.2
+    ],
+    "max": [
+      151.309,
+      151.20110068130757,
+      47.0
+    ]
+  },
+  "segments": 630122,
+  "method": "E-positive non-Custom G-code endpoints and 0.25mm arc samples, excluding purge and travel. Centerline only; not line width or full nozzle/carriage envelope."
+}

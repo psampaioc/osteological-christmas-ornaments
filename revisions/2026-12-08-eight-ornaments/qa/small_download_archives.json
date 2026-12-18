@@ -1,0 +1,54 @@
+[
+  {
+    "file": "EIGHT_BANDEJA_01.zip",
+    "bytes": 24329816,
+    "sha256": "59ac48446b7a776231d0256f62e4b55ae5eca124b9073bf73be1fb2d3e8268b3",
+    "projects": [
+      "01_Cranio_Infantil.3mf"
+    ]
+  },
+  {
+    "file": "EIGHT_BANDEJA_02.zip",
+    "bytes": 8266361,
+    "sha256": "6b7bdbc06c164c1c6029405b86e6e79fe2612d4bd2597671a143499bb82f364f",
+    "projects": [
+      "02_Femur_Clavicula.3mf"
+    ]
+  },
+  {
+    "file": "EIGHT_BANDEJA_03.zip",
+    "bytes": 14085949,
+    "sha256": "0aa22c3e2f9ab60bf77fa76ce63920b1a9602a74e7af39099f59463f3dae82e8",
+    "projects": [
+      "03_C2_T6_Esfenoide.3mf"
+    ]
+  },
+  {
+    "file": "EIGHT_BANDEJA_04.zip",
+    "bytes": 18798002,
+    "sha256": "1de9bc420f9fa30d99bd0915a59e494f8dec430f0b5b8cba4907873b76c6b656",
+    "projects": [
+      "04_Bacia.3mf"
+    ]
+  },
+  {
+    "file": "EIGHT_BANDEJA_05.zip",
+    "bytes": 25053137,
+    "sha256": "66467b705dc4c5b5397f475136a44f4b44441285fa37eef0388c73c003ee8750",
+    "projects": [
+      "05_Cranio_Adulto.3mf"
+    ]
+  },
+  {
+    "file": "EIGHT_5_BANDEJAS_3MF.zip",
+    "bytes": 90517429,
+    "sha256": "fd965ef90b33e2033baf1a338a691564be99a810cb88fb07af11c785e03a1d63",
+    "projects": [
+      "01_Cranio_Infantil.3mf",
+      "02_Femur_Clavicula.3mf",
+      "03_C2_T6_Esfenoide.3mf",
+      "04_Bacia.3mf",
+      "05_Cranio_Adulto.3mf"
+    ]
+  }
+]

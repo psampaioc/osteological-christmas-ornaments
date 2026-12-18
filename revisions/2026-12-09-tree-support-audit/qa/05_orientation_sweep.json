@@ -1,0 +1,585 @@
+{
+  "project": "/workspace/osteological-christmas-ornaments/revisions/2026-12-09-removable-supports/plates/05_Cranio_Adulto.3mf",
+  "method": "Each object independently rotated at 25 small roll/pitch combinations around its bbox center then lowered to minimum z=0. Section at z=.1 is a geometric proxy for first 0.2mm layer, not actual contact/bed adhesion. Face areas count downward normals below 45deg, not actual required support. Bounding-box neighbor clearance is approximate and assumes the other objects remain in place. Does not check supports, toolpaths, bridges, eyelets, brim or physical removal.",
+  "objects": {
+    "adult_complete": {
+      "trials": [
+        {
+          "extra_roll_x_deg": -30.0,
+          "extra_pitch_y_deg": -30.0,
+          "section_area_at_0_1mm_mm2": 11.03224139054183,
+          "section_perimeter_mm": 15.614421146711976,
+          "downward_face_area_below_45deg_mm2": 3753.8212153585446,
+          "downward_projected_area_mm2": 3207.097252395024,
+          "bounds_mm": [
+            [
+              46.61468328633167,
+              63.557686815611504,
+              0.0
+            ],
+            [
+              126.62079848478069,
+              124.74898130829273,
+              63.69345125420005
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -30.0,
+          "extra_pitch_y_deg": -15.0,
+          "section_area_at_0_1mm_mm2": 4.510333162211508,
+          "section_perimeter_mm": 7.6082560005585975,
+          "downward_face_area_below_45deg_mm2": 3400.2182791446203,
+          "downward_projected_area_mm2": 2911.732564710871,
+          "bounds_mm": [
+            [
+              51.65131655150921,
+              63.557686815611504,
+              0.0
+            ],
+            [
+              124.77134952934966,
+              124.74898130829273,
+              67.5741401179604
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -30.0,
+          "extra_pitch_y_deg": 0.0,
+          "section_area_at_0_1mm_mm2": 35.86002419173073,
+          "section_perimeter_mm": 45.54992682611602,
+          "downward_face_area_below_45deg_mm2": 3264.915800366112,
+          "downward_projected_area_mm2": 2803.5392258391066,
+          "bounds_mm": [
+            [
+              57.85196152405247,
+              63.557686815611504,
+              0.0
+            ],
+            [
+              122.15024980245656,
+              124.74898130829273,
+              74.39117523007152
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -30.0,
+          "extra_pitch_y_deg": 15.0,
+          "section_area_at_0_1mm_mm2": 7.554687035354473,
+          "section_perimeter_mm": 14.120772086488913,
+          "downward_face_area_below_45deg_mm2": 3336.3705851473537,
+          "downward_projected_area_mm2": 2860.518388303348,
+          "bounds_mm": [
+            [
+              61.435812356112415,
+              63.557686815611504,
+              0.0
+            ],
+            [
+              120.77602811779391,
+              124.74898130829273,
+              80.72427191269985
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -30.0,
+          "extra_pitch_y_deg": 30.0,
+          "section_area_at_0_1mm_mm2": 2.788096566845314,
+          "section_perimeter_mm": 6.897027338107327,
+          "downward_face_area_below_45deg_mm2": 3423.5592382241143,
+          "downward_projected_area_mm2": 2915.487338106973,
+          "bounds_mm": [
+            [
+              62.57977343151213,
+              63.557686815611504,
+              0.0
+            ],
+            [
+              120.12073228306207,
+              124.74898130829273,
+              83.84185599390787
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -15.0,
+          "extra_pitch_y_deg": -30.0,
+          "section_area_at_0_1mm_mm2": 4.986795531860737,
+          "section_perimeter_mm": 8.054068138767246,
+          "downward_face_area_below_45deg_mm2": 3465.924052948421,
+          "downward_projected_area_mm2": 2932.2955879170977,
+          "bounds_mm": [
+            [
+              48.51960141946689,
+              59.3821081744389,
+              0.0
+            ],
+            [
+              126.1792945266665,
+              123.7520074665844,
+              67.04066996957278
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -15.0,
+          "extra_pitch_y_deg": -15.0,
+          "section_area_at_0_1mm_mm2": 2.7918836952358714,
+          "section_perimeter_mm": 7.308252836462676,
+          "downward_face_area_below_45deg_mm2": 3121.4670993535237,
+          "downward_projected_area_mm2": 2668.4627881327037,
+          "bounds_mm": [
+            [
+              52.60674017679191,
+              59.3821081744389,
+              0.0
+            ],
+            [
+              124.59585577841564,
+              123.7520074665844,
+              70.01820036248782
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -15.0,
+          "extra_pitch_y_deg": 0.0,
+          "section_area_at_0_1mm_mm2": 5.01806281963288,
+          "section_perimeter_mm": 12.12642424163311,
+          "downward_face_area_below_45deg_mm2": 3129.0516885868215,
+          "downward_projected_area_mm2": 2688.6323121655214,
+          "bounds_mm": [
+            [
+              57.85196152405247,
+              59.3821081744389,
+              0.0
+            ],
+            [
+              122.15024980245656,
+              123.7520074665844,
+              71.89973875524853
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -15.0,
+          "extra_pitch_y_deg": 15.0,
+          "section_area_at_0_1mm_mm2": 3.1781077411709924,
+          "section_perimeter_mm": 7.0471641894098305,
+          "downward_face_area_below_45deg_mm2": 3229.9554124975703,
+          "downward_projected_area_mm2": 2779.720994810179,
+          "bounds_mm": [
+            [
+              60.945729520489024,
+              59.3821081744389,
+              0.0
+            ],
+            [
+              121.57316027252932,
+              123.7520074665844,
+              76.27132663495178
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": -15.0,
+          "extra_pitch_y_deg": 30.0,
+          "section_area_at_0_1mm_mm2": 5.8679853680652965,
+          "section_perimeter_mm": 9.886829222183975,
+          "downward_face_area_below_45deg_mm2": 3327.0656914983747,
+          "downward_projected_area_mm2": 2840.9151131706867,
+          "bounds_mm": [
+            [
+              62.801975190814424,
+              59.3821081744389,
+              0.0
+            ],
+            [
+              121.65416788064857,
+              123.7520074665844,
+              79.11389409125849
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 0.0,
+          "extra_pitch_y_deg": -30.0,
+          "section_area_at_0_1mm_mm2": 8.271775128368551,
+          "section_perimeter_mm": 11.408931467201814,
+          "downward_face_area_below_45deg_mm2": 3137.6342164872526,
+          "downward_projected_area_mm2": 2632.213507421895,
+          "bounds_mm": [
+            [
+              51.452804012354704,
+              55.86529489006401,
+              0.0
+            ],
+            [
+              125.4939072421793,
+              124.1360029052963,
+              68.23412324808292
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 0.0,
+          "extra_pitch_y_deg": -15.0,
+          "section_area_at_0_1mm_mm2": 5.193715356634578,
+          "section_perimeter_mm": 10.997424512521642,
+          "downward_face_area_below_45deg_mm2": 2955.1430495770537,
+          "downward_projected_area_mm2": 2488.8690455334936,
+          "bounds_mm": [
+            [
+              54.07246132080434,
+              55.86529489006401,
+              0.0
+            ],
+            [
+              124.18760916167547,
+              124.1360029052963,
+              70.28072906635725
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 0.0,
+          "extra_pitch_y_deg": 0.0,
+          "section_area_at_0_1mm_mm2": 17.682690179724723,
+          "section_perimeter_mm": 15.095221629064715,
+          "downward_face_area_below_45deg_mm2": 2999.5444212835464,
+          "downward_projected_area_mm2": 2555.617380917186,
+          "bounds_mm": [
+            [
+              57.85196152405247,
+              55.86529489006401,
+              0.0
+            ],
+            [
+              122.15024980245656,
+              124.1360029052963,
+              72.0
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 0.0,
+          "extra_pitch_y_deg": 15.0,
+          "section_area_at_0_1mm_mm2": 5.8497816808861,
+          "section_perimeter_mm": 10.421261849919945,
+          "downward_face_area_below_45deg_mm2": 3102.562111618952,
+          "downward_projected_area_mm2": 2665.6077477814597,
+          "bounds_mm": [
+            [
+              60.3205621534879,
+              55.86529489006401,
+              0.0
+            ],
+            [
+              122.32040672037296,
+              124.1360029052963,
+              71.3748954928956
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 0.0,
+          "extra_pitch_y_deg": 30.0,
+          "section_area_at_0_1mm_mm2": 9.22220384690812,
+          "section_perimeter_mm": 18.28919400650611,
+          "downward_face_area_below_45deg_mm2": 3314.6566166989473,
+          "downward_projected_area_mm2": 2829.139776873736,
+          "bounds_mm": [
+            [
+              63.407223819081466,
+              55.86529489006401,
+              0.0
+            ],
+            [
+              123.0717179134473,
+              124.1360029052963,
+              72.79926541940355
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 15.0,
+          "extra_pitch_y_deg": -30.0,
+          "section_area_at_0_1mm_mm2": 1.786410352265376,
+          "section_perimeter_mm": 4.897530874849297,
+          "downward_face_area_below_45deg_mm2": 2980.4205729292144,
+          "downward_projected_area_mm2": 2498.918763901544,
+          "bounds_mm": [
+            [
+              55.12830634614682,
+              51.41448818797593,
+              0.0
+            ],
+            [
+              124.32121168025152,
+              126.30970255158825,
+              67.2799964460707
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 15.0,
+          "extra_pitch_y_deg": -15.0,
+          "section_area_at_0_1mm_mm2": 3.5053806938968775,
+          "section_perimeter_mm": 9.00486063724315,
+          "downward_face_area_below_45deg_mm2": 2731.4727887353088,
+          "downward_projected_area_mm2": 2290.521489458363,
+          "bounds_mm": [
+            [
+              55.92076744239449,
+              51.41448818797593,
+              0.0
+            ],
+            [
+              123.63731489538262,
+              126.30970255158825,
+              69.40328554261453
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 15.0,
+          "extra_pitch_y_deg": 0.0,
+          "section_area_at_0_1mm_mm2": 5.173090454135701,
+          "section_perimeter_mm": 11.714260568088068,
+          "downward_face_area_below_45deg_mm2": 2911.532393558585,
+          "downward_projected_area_mm2": 2450.24732027717,
+          "bounds_mm": [
+            [
+              57.85196152405247,
+              51.41448818797593,
+              0.0
+            ],
+            [
+              122.15024980245656,
+              126.30970255158825,
+              70.07724230006566
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 15.0,
+          "extra_pitch_y_deg": 15.0,
+          "section_area_at_0_1mm_mm2": 4.488306530462352,
+          "section_perimeter_mm": 9.763903724189834,
+          "downward_face_area_below_45deg_mm2": 3134.2861102552833,
+          "downward_projected_area_mm2": 2672.459086368135,
+          "bounds_mm": [
+            [
+              59.60475997750812,
+              51.41448818797593,
+              0.0
+            ],
+            [
+              122.89017793603645,
+              126.30970255158825,
+              69.00404701873587
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 15.0,
+          "extra_pitch_y_deg": 30.0,
+          "section_area_at_0_1mm_mm2": 5.5080754430944285,
+          "section_perimeter_mm": 11.984673187986623,
+          "downward_face_area_below_45deg_mm2": 3462.5041272595645,
+          "downward_projected_area_mm2": 2961.3527156102064,
+          "bounds_mm": [
+            [
+              63.229668599343626,
+              51.41448818797593,
+              0.0
+            ],
+            [
+              124.31538173178005,
+              126.30970255158825,
+              65.40597349784154
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 30.0,
+          "extra_pitch_y_deg": -30.0,
+          "section_area_at_0_1mm_mm2": 1.5752315512778705,
+          "section_perimeter_mm": 4.595460631670815,
+          "downward_face_area_below_45deg_mm2": 3129.5595125919813,
+          "downward_projected_area_mm2": 2627.3377810945117,
+          "bounds_mm": [
+            [
+              59.253351665383434,
+              49.11134653582043,
+              0.0
+            ],
+            [
+              122.91421954439194,
+              127.26566815309576,
+              66.32496273290998
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 30.0,
+          "extra_pitch_y_deg": -15.0,
+          "section_area_at_0_1mm_mm2": 1.5082601839630656,
+          "section_perimeter_mm": 4.467337596279787,
+          "downward_face_area_below_45deg_mm2": 2932.4572715615445,
+          "downward_projected_area_mm2": 2455.613698955889,
+          "bounds_mm": [
+            [
+              57.965457385052886,
+              49.11134653582043,
+              0.0
+            ],
+            [
+              122.92673891259133,
+              127.26566815309576,
+              67.64243852966709
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 30.0,
+          "extra_pitch_y_deg": 0.0,
+          "section_area_at_0_1mm_mm2": 7.182582363291181,
+          "section_perimeter_mm": 10.256808309216888,
+          "downward_face_area_below_45deg_mm2": 3030.3432541541792,
+          "downward_projected_area_mm2": 2544.9432121278624,
+          "bounds_mm": [
+            [
+              57.85196152405247,
+              49.11134653582043,
+              0.0
+            ],
+            [
+              122.15024980245656,
+              127.26566815309576,
+              68.38090663983516
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 30.0,
+          "extra_pitch_y_deg": 15.0,
+          "section_area_at_0_1mm_mm2": 8.79184312426929,
+          "section_perimeter_mm": 10.738547130694586,
+          "downward_face_area_below_45deg_mm2": 3464.4129377230065,
+          "downward_projected_area_mm2": 2928.7828526805124,
+          "bounds_mm": [
+            [
+              58.838088113807096,
+              49.11134653582043,
+              0.0
+            ],
+            [
+              123.4079403536278,
+              127.26566815309576,
+              67.03045582863895
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        },
+        {
+          "extra_roll_x_deg": 30.0,
+          "extra_pitch_y_deg": 30.0,
+          "section_area_at_0_1mm_mm2": 6.6252842555225975,
+          "section_perimeter_mm": 9.710850487433458,
+          "downward_face_area_below_45deg_mm2": 3732.597180708898,
+          "downward_projected_area_mm2": 3198.4318019509915,
+          "bounds_mm": [
+            [
+              61.77731931702324,
+              49.11134653582043,
+              0.0
+            ],
+            [
+              125.06958353643685,
+              127.26566815309576,
+              63.3396666314181
+            ]
+          ],
+          "within_180mm": true,
+          "bbox_margin_4mm_conflicts": [],
+          "section_error": null
+        }
+      ]
+    }
+  }
+}

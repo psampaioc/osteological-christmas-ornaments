@@ -1,0 +1,542 @@
+[
+  {
+    "name": "adult_cranium",
+    "sha256": "7078e8a535696b96f22fe1077ee1f79e2d430e05212c50a1e1fa1829f3f87041",
+    "integrity": {
+      "vertices": 314817,
+      "faces": 629898,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 27954.449040414576,
+      "surface_area_mm2": 22442.344747462474,
+      "extents_mm": [
+        48.33714485168457,
+        65.00247955322266,
+        72.0
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "atlas_C1",
+    "sha256": "862fcf75c9701334832c1ea47beec9da397ab7034b9bf85d294c0ac413d87358",
+    "integrity": {
+      "vertices": 24771,
+      "faces": 49562,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 5370.144159943301,
+      "surface_area_mm2": 3196.499000345605,
+      "extents_mm": [
+        60.0,
+        20.304073333740234,
+        35.1244010925293
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "axis_C2",
+    "sha256": "735c43666b4693e997c51c6909663d5324a7ba327bcd9f6cc4f9aabe595bacc7",
+    "integrity": {
+      "vertices": 25205,
+      "faces": 50422,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 20558.747277211587,
+      "surface_area_mm2": 6887.005197738436,
+      "extents_mm": [
+        62.39999961853027,
+        46.39072227478027,
+        53.33572006225586
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "calcaneus",
+    "sha256": "b9320ab54256501af010955549acefa893dc08eac645bf18e57f7e168df270b6",
+    "integrity": {
+      "vertices": 34022,
+      "faces": 68044,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 27007.60304988523,
+      "surface_area_mm2": 5535.129030869095,
+      "extents_mm": [
+        45.617361068725586,
+        38.835866928100586,
+        54.0
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "clavicle",
+    "sha256": "36fe428a1c71cdea02fe3d4d5cb360b867910ff0c1892739bdbc97d89733b241",
+    "integrity": {
+      "vertices": 30716,
+      "faces": 61432,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 6630.4535135173055,
+      "surface_area_mm2": 3177.566729405849,
+      "extents_mm": [
+        96.0,
+        20.805681228637695,
+        16.01951503753662
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "femur",
+    "sha256": "f456db582441fdc547aedc3c27d1d74a5e578c69f94e7d63750f313c47daeb7c",
+    "integrity": {
+      "vertices": 124538,
+      "faces": 249076,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 9987.434928222954,
+      "surface_area_mm2": 4462.481525073235,
+      "extents_mm": [
+        120.0,
+        23.55372142791748,
+        18.13907480239868
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "fibula",
+    "sha256": "90e7b3b0a2f9cc083db163112248bb99171d8618226d16753a96715ec18de25b",
+    "integrity": {
+      "vertices": 44737,
+      "faces": 89474,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 1824.0825204789508,
+      "surface_area_mm2": 1821.4862519479755,
+      "extents_mm": [
+        120.0,
+        14.177401542663574,
+        8.335538864135742
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "hip_bone",
+    "sha256": "5d062b3b845220b3d8004616b37250d8d1ef5d606aaf0bec7222ec9d1f8232be",
+    "integrity": {
+      "vertices": 117314,
+      "faces": 234632,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 20012.846723487648,
+      "surface_area_mm2": 8703.018338913926,
+      "extents_mm": [
+        52.594743728637695,
+        85.29331970214844,
+        52.12243843078613
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "infant_cranium_13_months",
+    "sha256": "c618e2395eb06b18e5d8b1421202f77d12c19d515d9bb00a212a18336ed49bff",
+    "integrity": {
+      "vertices": 347652,
+      "faces": 695968,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 12281.431081488887,
+      "surface_area_mm2": 21445.660136377242,
+      "extents_mm": [
+        44.238813400268555,
+        67.95080947875977,
+        64.39507675170898
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0.0
+    ]
+  },
+  {
+    "name": "mandible",
+    "sha256": "8a3db1031ee9c7a16bffd727d468bda8a5d939471fc236c026a0cd7d0da495c1",
+    "integrity": {
+      "vertices": 49752,
+      "faces": 99504,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 13312.850329319868,
+      "surface_area_mm2": 7629.425500315107,
+      "extents_mm": [
+        72.0,
+        62.01136779785156,
+        52.20448875427246
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "patella",
+    "sha256": "9db34c3d1b2095fae16c95c5ed401dea65313e8c8e33dd75cded8bbc9ca088d3",
+    "integrity": {
+      "vertices": 22763,
+      "faces": 45526,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 25549.576022111767,
+      "surface_area_mm2": 4942.505329813586,
+      "extents_mm": [
+        50.39999961853027,
+        51.381723403930664,
+        25.094948768615723
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "rib_1",
+    "sha256": "453bb03064a54352cc41d17f91b3f1a26fa2932e0e247e34b2767b0805eababd",
+    "integrity": {
+      "vertices": 22923,
+      "faces": 45846,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 8450.65130833458,
+      "surface_area_mm2": 4157.362014609089,
+      "extents_mm": [
+        96.0,
+        45.906843185424805,
+        11.344629287719727
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "sacrum",
+    "sha256": "c27b93d393b43527e1b086f631ac1dac9535454945498a510f2aeab0d92ee83c",
+    "integrity": {
+      "vertices": 85864,
+      "faces": 171772,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 36795.88401931527,
+      "surface_area_mm2": 11756.849524279049,
+      "extents_mm": [
+        62.60197448730469,
+        81.60000038146973,
+        61.290056228637695
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "scapula",
+    "sha256": "c6582274833ceede8f296b1c22df662e5facc3f702d8f1dd686c17a8962ba3c8",
+    "integrity": {
+      "vertices": 80829,
+      "faces": 161658,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 14864.748905768347,
+      "surface_area_mm2": 9571.57049957831,
+      "extents_mm": [
+        61.40248489379883,
+        81.5999984741211,
+        64.05731964111328
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "sphenoid",
+    "sha256": "45a39bd8ac43acb129c7d0184a44420f501b24aba9e7775a675f8b1c5f39403d",
+    "integrity": {
+      "vertices": 19189,
+      "faces": 38406,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 14213.53311196426,
+      "surface_area_mm2": 8447.22203537122,
+      "extents_mm": [
+        74.4000015258789,
+        46.5386905670166,
+        36.50615692138672
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "sternum",
+    "sha256": "cae2a96b0907e10c1562fad6d99731c80db3b55861b3529a675581f604eb424d",
+    "integrity": {
+      "vertices": 48932,
+      "faces": 97864,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 9633.248615327562,
+      "surface_area_mm2": 4635.272399365272,
+      "extents_mm": [
+        33.482985496520996,
+        99.34144973754883,
+        35.12211227416992
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "talus",
+    "sha256": "bbfcf2e3c060fadfcb2b1577bea5aed0c9099a0496e0dcffdad7f4c3dcc1d0ab",
+    "integrity": {
+      "vertices": 27517,
+      "faces": 55034,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 40426.82051217353,
+      "surface_area_mm2": 7089.198173620211,
+      "extents_mm": [
+        46.69293975830078,
+        47.86566925048828,
+        54.0
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "tibia",
+    "sha256": "ecec7c68c9c47cf13c3048c88b4ca990afc0bf54a7df0096ec6e7ddc4f953901",
+    "integrity": {
+      "vertices": 91726,
+      "faces": 183452,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 10154.752016413615,
+      "surface_area_mm2": 4403.9595003164695,
+      "extents_mm": [
+        120.0,
+        24.734313011169434,
+        20.1757755279541
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "vertebra_L4",
+    "sha256": "02c3635c487039b7b44d7746a87b918c17fe6c6c12c9e22d5b6c3c2ce8328b23",
+    "integrity": {
+      "vertices": 41087,
+      "faces": 82178,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 22707.384648224648,
+      "surface_area_mm2": 7599.81782778125,
+      "extents_mm": [
+        66.0,
+        36.76776885986328,
+        60.766096115112305
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  },
+  {
+    "name": "vertebra_T6",
+    "sha256": "1b38f2a2bfd14ffbd9ebf4333b549c4c1d2cb3d0db0e6aee875c23da4d2f8bd5",
+    "integrity": {
+      "vertices": 28824,
+      "faces": 57652,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 17114.189559709175,
+      "surface_area_mm2": 5992.177250238629,
+      "extents_mm": [
+        56.47141456604004,
+        46.54337120056152,
+        62.39999961853027
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    },
+    "bore_thread_intersection_mm3": [
+      0,
+      0
+    ]
+  }
+]

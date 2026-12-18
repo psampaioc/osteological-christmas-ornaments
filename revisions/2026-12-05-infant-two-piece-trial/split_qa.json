@@ -1,0 +1,28 @@
+{
+  "split_original_y_mm": 10.0,
+  "source_volume_mm3": 6978.814084149894,
+  "upper_with_eyelet": {
+    "volume_mm3": 1772.4089967495504,
+    "components": 1,
+    "watertight": true,
+    "cut_face_area_mm2": 129.53431418848186,
+    "extents_mm": [
+      36.054039001464844,
+      48.07463264465332,
+      19.26289939880371
+    ],
+    "bore_probe_intersection_mm3": 0.0
+  },
+  "lower": {
+    "volume_mm3": 5206.40508590424,
+    "components": 1,
+    "watertight": true,
+    "cut_face_area_mm2": 129.53431418848186,
+    "extents_mm": [
+      36.86567687988281,
+      53.66256523132324,
+      38.07944107055664
+    ]
+  },
+  "volume_error_mm3": -1.4961042325012386e-06
+}

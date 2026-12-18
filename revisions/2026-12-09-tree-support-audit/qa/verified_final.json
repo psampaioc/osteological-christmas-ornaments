@@ -1,0 +1,178 @@
+{
+  "method": "Mesh hashes, rigid component/roll transforms, effective support options, 3MF CRC, slicer warnings/logs, model bounds and sampled support/bore proximity. No physical guarantees.",
+  "results": {
+    "02": {
+      "project": "02_Femur_Clavicula.3mf",
+      "objects": [
+        "femur.stl",
+        "clavicle.stl"
+      ],
+      "roll_from_previous_degrees": 15.0,
+      "gcode_sha256": "3b13448a9bb537454dfe3142c401c7642155b40555e175f2c61deb874555990a",
+      "project_sha256": "1504337f989966075267659ebbe8488c5287621ff05503feeb9c0575b55b4043",
+      "time_seconds": 7679.91162109375,
+      "mass_grams": 13.598515510559082,
+      "support_threshold_angle": "30",
+      "brim_type": "outer_only",
+      "first_layer_features": {
+        "femur.stl | Support": {
+          "segments": 705,
+          "path_length_mm_approx": 2797.4580727130933,
+          "extruded_filament_mm": 105.07466999999994
+        },
+        "femur.stl | Outer wall": {
+          "segments": 12,
+          "path_length_mm_approx": 5.876616178886549,
+          "extruded_filament_mm": 0.22958
+        },
+        "femur.stl | Inner wall": {
+          "segments": 6,
+          "path_length_mm_approx": 2.512680199557819,
+          "extruded_filament_mm": 0.09946
+        },
+        "femur.stl | Gap infill": {
+          "segments": 5,
+          "path_length_mm_approx": 0.5404156572299363,
+          "extruded_filament_mm": 0.00735
+        },
+        "clavicle.stl | Support interface": {
+          "segments": 44,
+          "path_length_mm_approx": 34.654702671341376,
+          "extruded_filament_mm": 1.0716700000000003
+        },
+        "clavicle.stl | Support": {
+          "segments": 667,
+          "path_length_mm_approx": 2019.748094858443,
+          "extruded_filament_mm": 76.09980999999992
+        },
+        "clavicle.stl | Brim": {
+          "segments": 180,
+          "path_length_mm_approx": 86.5994115363282,
+          "extruded_filament_mm": 3.22542
+        },
+        "clavicle.stl | Outer wall": {
+          "segments": 13,
+          "path_length_mm_approx": 5.351470046874504,
+          "extruded_filament_mm": 0.20169999999999993
+        },
+        "clavicle.stl | Inner wall": {
+          "segments": 5,
+          "path_length_mm_approx": 1.870532366524571,
+          "extruded_filament_mm": 0.06989999999999999
+        }
+      }
+    },
+    "03": {
+      "project": "03_C2_T6_Esfenoide.3mf",
+      "objects": [
+        "vertebra_T6.stl",
+        "axis_C2.stl",
+        "sphenoid.stl"
+      ],
+      "roll_from_previous_degrees": 0.0,
+      "gcode_sha256": "8455d094bd7742826076fc6c10b8ac7b948e471ac615bfa4bb4fd8f8b80bcacb",
+      "project_sha256": "02d51804805c369c932585140e8af7f9bbb82dbc7bb6556d5dbc8704ddb667eb",
+      "time_seconds": 20937.44140625,
+      "mass_grams": 39.34498977661133,
+      "support_threshold_angle": "30",
+      "brim_type": "outer_only",
+      "first_layer_features": {
+        "vertebra_T6.stl | Support": {
+          "segments": 461,
+          "path_length_mm_approx": 1591.6908367147628,
+          "extruded_filament_mm": 59.71117999999996
+        },
+        "vertebra_T6.stl | Brim": {
+          "segments": 202,
+          "path_length_mm_approx": 87.51722405910988,
+          "extruded_filament_mm": 3.2597499999999977
+        },
+        "vertebra_T6.stl | Outer wall": {
+          "segments": 20,
+          "path_length_mm_approx": 6.487762321422865,
+          "extruded_filament_mm": 0.24269000000000007
+        },
+        "vertebra_T6.stl | Gap infill": {
+          "segments": 1,
+          "path_length_mm_approx": 0.3589219970968684,
+          "extruded_filament_mm": 0.00252
+        },
+        "axis_C2.stl | Support interface": {
+          "segments": 146,
+          "path_length_mm_approx": 101.28423836789591,
+          "extruded_filament_mm": 3.1427300000000016
+        },
+        "axis_C2.stl | Support": {
+          "segments": 832,
+          "path_length_mm_approx": 2447.1250764730457,
+          "extruded_filament_mm": 92.53794999999997
+        },
+        "axis_C2.stl | Brim": {
+          "segments": 161,
+          "path_length_mm_approx": 63.596892286454185,
+          "extruded_filament_mm": 2.3688199999999995
+        },
+        "axis_C2.stl | Outer wall": {
+          "segments": 28,
+          "path_length_mm_approx": 15.227942792363095,
+          "extruded_filament_mm": 0.5676400000000001
+        },
+        "axis_C2.stl | Gap infill": {
+          "segments": 10,
+          "path_length_mm_approx": 3.617801517034032,
+          "extruded_filament_mm": 0.15214
+        },
+        "sphenoid.stl | Support interface": {
+          "segments": 70,
+          "path_length_mm_approx": 59.308019580614605,
+          "extruded_filament_mm": 1.8312600000000003
+        },
+        "sphenoid.stl | Support": {
+          "segments": 952,
+          "path_length_mm_approx": 2863.402795149692,
+          "extruded_filament_mm": 108.35464999999999
+        },
+        "sphenoid.stl | Outer wall": {
+          "segments": 8,
+          "path_length_mm_approx": 1.55382360372324,
+          "extruded_filament_mm": 0.05205
+        }
+      }
+    },
+    "04": {
+      "project": "04_Bacia.3mf",
+      "objects": [
+        "pelvis_complete.stl"
+      ],
+      "roll_from_previous_degrees": -15.0,
+      "gcode_sha256": "573e2fd3d511408ef08dd79a963d4738bebedf20a10de9f7b235039e2741e014",
+      "project_sha256": "30f3dc6d293176bde75b55962b3551bf6291e9b0e99a1d4950652e2bcc2b8c0c",
+      "time_seconds": 16524.931640625,
+      "mass_grams": 31.14736557006836,
+      "support_threshold_angle": "30",
+      "brim_type": "auto_brim",
+      "first_layer_features": {
+        "pelvis_complete.stl | Support": {
+          "segments": 725,
+          "path_length_mm_approx": 2706.322148539822,
+          "extruded_filament_mm": 103.95332999999981
+        },
+        "pelvis_complete.stl | Outer wall": {
+          "segments": 13,
+          "path_length_mm_approx": 5.659023570987567,
+          "extruded_filament_mm": 0.21571
+        },
+        "pelvis_complete.stl | Gap infill": {
+          "segments": 2,
+          "path_length_mm_approx": 1.6911549035259106,
+          "extruded_filament_mm": 0.020200000000000003
+        }
+      }
+    },
+    "coupon": {
+      "sha256": "0e09496d38ec2b5af2e4a780e7e4193dec970b0fc9222f293659bab3d057ddc5",
+      "time_seconds": 1060.1934814453125,
+      "mass_grams": 0.9497455358505249
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "pitch_mm": 0.6,
+  "note": "Sampling at voxel centers; erosion by a 6-neighbor kernel identifies possible narrow connections, not a physical strength proof. Odd parity rays are skipped.",
+  "odd_rays": 0,
+  "results": [
+    {
+      "erosion_steps": 0,
+      "components": 1,
+      "largest": [
+        {
+          "voxels": 162587,
+          "volume_mm3": 35118.79,
+          "centroid": [
+            -0.3198432223978571,
+            4.567411432623629,
+            0.3033082462859724
+          ],
+          "bbox_min": [
+            -44.65,
+            -35.10993423461914,
+            -27.215006256103514
+          ],
+          "bbox_max": [
+            44.75,
+            35.09006576538086,
+            27.38499374389648
+          ]
+        }
+      ]
+    },
+    {
+      "erosion_steps": 1,
+      "components": 1,
+      "largest": [
+        {
+          "voxels": 123941,
+          "volume_mm3": 26771.26,
+          "centroid": [
+            -0.298705432423489,
+            4.698829612695299,
+            0.24953735739000038
+          ],
+          "bbox_min": [
+            -44.05,
+            -34.50993423461914,
+            -26.615006256103516
+          ],
+          "bbox_max": [
+            44.14999999999999,
+            34.49006576538086,
+            26.784993743896486
+          ]
+        }
+      ]
+    },
+    {
+      "erosion_steps": 2,
+      "components": 4,
+      "largest": [
+        {
+          "voxels": 88684,
+          "volume_mm3": 19155.74,
+          "centroid": [
+            -0.26723196969013685,
+            4.747395159634614,
+            0.14941573658964202
+          ],
+          "bbox_min": [
+            -43.45,
+            -33.90993423461914,
+            -25.415006256103517
+          ],
+          "bbox_max": [
+            43.55,
+            33.890065765380854,
+            26.184993743896484
+          ]
+        }
+      ]
+    }
+  ]
+}

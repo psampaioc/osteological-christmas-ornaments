@@ -1,0 +1,125 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 311.37890625,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 28.081945419311523,
+                "Custom": 407.739013671875,
+                "Flush": 28.0,
+                "Gap infill": 46.056396484375,
+                "Inner wall": 1451.9107666015625,
+                "Internal solid infill": 614.742919921875,
+                "Outer wall": 1652.02880859375,
+                "Overhang wall": 113.8755874633789,
+                "Sparse infill": 764.7440795898438,
+                "Support": 1098.67529296875,
+                "Support interface": 181.44888305664063,
+                "Top surface": 17.87831687927246,
+                "Travel": 1232.4215087890625,
+                "Undefined": 1214.163330078125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 13.580791473388672,
+                    "total_used_g": 13.580792427062988
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 7173.84375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 28.376659393310547,
+                        "height": 23.86655044555664,
+                        "width": 120.18540954589844,
+                        "x": 29.862167358398438,
+                        "y": 96.26463317871094,
+                        "z": -3.265235662460327
+                    },
+                    "id": 5,
+                    "name": "femur.stl",
+                    "triangle_count": 249076
+                },
+                {
+                    "bbox": {
+                        "depth": 29.205562591552734,
+                        "height": 26.1107120513916,
+                        "width": 96.72779083251953,
+                        "x": 41.57671356201172,
+                        "y": 51.801551818847656,
+                        "z": -6.095860481262207
+                    },
+                    "id": 9,
+                    "name": "clavicle.stl",
+                    "triangle_count": 61432
+                }
+            ],
+            "times": {
+                "conflict_check_time": 559,
+                "detect_overhangs_time": 312,
+                "export_gcode_time": 5966,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 10476,
+                "infill_generate_time": 1752,
+                "infill_time": 3553,
+                "ironing_time": 0,
+                "make_perimeters_time": 2219,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 13,
+                "prepare_infill_time": 1801,
+                "region_split_time": 0,
+                "skirt_brim_time": 163,
+                "slice_layers_time": 427,
+                "sliced_time": 23907,
+                "sliced_time_with_cache": 6129,
+                "support_detect_time": 2197,
+                "support_interface_time": 269,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2166,
+                "support_tree_generate_time": 14261,
+                "toolpath_time": 621,
+                "wall_time": 1792,
+                "wipe_tower_time": 24
+            },
+            "total_predication": 7619.32470703125,
+            "triangle_count": 310508,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 3657,
+        "export_slicedata_time": 0,
+        "export_time": 3659,
+        "import_time": 696,
+        "load_slicedata_time": 0,
+        "prepare_time": 733
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

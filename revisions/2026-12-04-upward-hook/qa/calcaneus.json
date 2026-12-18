@@ -1,0 +1,909 @@
+{
+  "id": "17",
+  "name": "calcaneus",
+  "source_category": "BoneHub",
+  "created_utc": "2026-12-04T19:06:34.130554+00:00",
+  "status": "PASS",
+  "source_path": "input/originals/17_calcaneus.stl",
+  "failures": [],
+  "warnings": [],
+  "source": {
+    "page": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/blob/9cdfccfc74a42ea657c2adf055513e6371239f49/README.md",
+    "source_sha256": "d5c031f6f1f0fec47ccaaa1a07cfbb2b5167178eedf5d03a9e28ab58182f1df2",
+    "bytes": 1881084,
+    "license": "CC BY 4.0",
+    "dataset_path": "visible_human_3d_models/CT/Mesh/01_Male/FOOT_LEFT/CALCANEUS_LEFT.stl",
+    "original_mesh": {
+      "vertices": 18812,
+      "faces": 37620,
+      "finite_vertices": true,
+      "watertight": true,
+      "winding_consistent": true,
+      "is_volume": true,
+      "components": 1,
+      "volume_mm3": 80337.6171368884,
+      "surface_area_mm2": 11346.520329395687,
+      "extents_mm": [
+        65.62936401367188,
+        77.68940734863281,
+        50.765830993652344
+      ],
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "non_two_face_edges": 0
+    }
+  },
+  "pose": {
+    "rotation_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    ],
+    "method": "preserved source superior +Z as display-up +Y",
+    "principal_variance_mm2": [
+      566.8494081682602,
+      200.4844417668591,
+      146.53072322797388
+    ]
+  },
+  "scale_factor_uniform": 0.5792295441006723,
+  "target_bone_max_dimension_mm": 45.0,
+  "source_dimensions_mm_after_pose": [
+    65.62936401367188,
+    50.765830993652344,
+    77.68940734863281
+  ],
+  "dimensions_mm": {
+    "width_x_mm": 38.01446659725623,
+    "height_y_mm": 29.405069142345027,
+    "depth_z_mm": 45.0,
+    "max_mm": 45.0
+  },
+  "bone_volume_mm3": 15612.450056524895,
+  "bone_surface_area_mm2": 3806.8354616406277,
+  "bone_topology_before_hook": {
+    "vertices": 18812,
+    "faces": 37620,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 15612.450056524895,
+    "surface_area_mm2": 3806.8354616406277,
+    "extents_mm": [
+      38.01446659725623,
+      29.405069142345027,
+      45.0
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "bone_sampled_local_thickness_mm": {
+    "sample_count": 1600,
+    "valid_rays": 1591,
+    "minimum_mm": 4.662810898006118,
+    "p05_mm": 8.205978385001242,
+    "median_mm": 19.86739331729612,
+    "method": "minimum inward-normal chord per uniformly sampled surface point; sampled, not exhaustive"
+  },
+  "attachment_attempts": [
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.0899,
+        0.676732148310088
+      ],
+      "yaw_deg": 0,
+      "overlap_mm3": 16.667998036782823,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.9747,
+      "worst_hanging_tilt_deg": 0.5606292214380478,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.5606292214380478,
+      "union_topology": {
+        "vertices": 21023,
+        "faces": 42042,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.50449998056,
+        "surface_area_mm2": 3953.3176057928986,
+        "extents_mm": [
+          38.01446723937988,
+          36.09153652191162,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.0899,
+        0.676732148310088
+      ],
+      "yaw_deg": 90,
+      "overlap_mm3": 16.89960054799302,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.2942,
+      "worst_hanging_tilt_deg": 0.8919636957295703,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8919636957295703,
+      "union_topology": {
+        "vertices": 20961,
+        "faces": 41918,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.2728957155,
+        "surface_area_mm2": 3953.9376598221706,
+        "extents_mm": [
+          38.01446723937988,
+          36.09153652191162,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.0899,
+        0.676732148310088
+      ],
+      "yaw_deg": 180,
+      "overlap_mm3": 16.667998033834994,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.9747,
+      "worst_hanging_tilt_deg": 0.5606292214380487,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.5606292214380487,
+      "union_topology": {
+        "vertices": 21023,
+        "faces": 42042,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.50449998056,
+        "surface_area_mm2": 3953.3176057928986,
+        "extents_mm": [
+          38.01446723937988,
+          36.09153652191162,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.0899,
+        0.676732148310088
+      ],
+      "yaw_deg": 270,
+      "overlap_mm3": 16.899600543206024,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.2942,
+      "worst_hanging_tilt_deg": 0.8919636957297845,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8919636957297845,
+      "union_topology": {
+        "vertices": 20961,
+        "faces": 41918,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.272895717091,
+        "surface_area_mm2": 3953.9376598221706,
+        "extents_mm": [
+          38.01446723937988,
+          36.09153652191162,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.43143994577602823,
+        15.1186,
+        0.676732148310088
+      ],
+      "yaw_deg": 0,
+      "overlap_mm3": 16.669188684422995,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.8922,
+      "worst_hanging_tilt_deg": 1.1200235959967864,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 1.1200235959967864,
+      "union_topology": {
+        "vertices": 21030,
+        "faces": 42056,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.503311013948,
+        "surface_area_mm2": 3953.329120712483,
+        "extents_mm": [
+          38.01446723937988,
+          36.120238304138184,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.43143994577602823,
+        15.1186,
+        0.676732148310088
+      ],
+      "yaw_deg": 90,
+      "overlap_mm3": 16.91241013880656,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.2051,
+      "worst_hanging_tilt_deg": 0.8904494899584604,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8904494899584604,
+      "union_topology": {
+        "vertices": 20962,
+        "faces": 41920,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.260089707524,
+        "surface_area_mm2": 3953.9544184696806,
+        "extents_mm": [
+          38.01446723937988,
+          36.120238304138184,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.43143994577602823,
+        15.1186,
+        0.676732148310088
+      ],
+      "yaw_deg": 180,
+      "overlap_mm3": 16.66918868341374,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.8922,
+      "worst_hanging_tilt_deg": 1.1200235959967872,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 1.1200235959967872,
+      "union_topology": {
+        "vertices": 21030,
+        "faces": 42056,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.503311013948,
+        "surface_area_mm2": 3953.329120712483,
+        "extents_mm": [
+          38.01446723937988,
+          36.120238304138184,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.43143994577602823,
+        15.1186,
+        0.676732148310088
+      ],
+      "yaw_deg": 270,
+      "overlap_mm3": 16.912410139200308,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.2051,
+      "worst_hanging_tilt_deg": 0.8904494899584762,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8904494899584762,
+      "union_topology": {
+        "vertices": 20962,
+        "faces": 41920,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.260089707524,
+        "surface_area_mm2": 3953.9544184696806,
+        "extents_mm": [
+          38.01446723937988,
+          36.120238304138184,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.0,
+        15.0427,
+        0.676732148310088
+      ],
+      "yaw_deg": 0,
+      "overlap_mm3": 16.689175665994114,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 7.109,
+      "worst_hanging_tilt_deg": 1.4642969883500307,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 1.4642969883500307,
+      "union_topology": {
+        "vertices": 21020,
+        "faces": 42036,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.483325793977,
+        "surface_area_mm2": 3953.1757651324087,
+        "extents_mm": [
+          38.01446723937988,
+          36.04433727264404,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.0,
+        15.0427,
+        0.676732148310088
+      ],
+      "yaw_deg": 90,
+      "overlap_mm3": 16.899044054223555,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.4271,
+      "worst_hanging_tilt_deg": 0.8944485739737477,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8944485739737477,
+      "union_topology": {
+        "vertices": 20961,
+        "faces": 41918,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.273455105451,
+        "surface_area_mm2": 3953.854239912087,
+        "extents_mm": [
+          38.01446723937988,
+          36.04433727264404,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.0,
+        15.0427,
+        0.676732148310088
+      ],
+      "yaw_deg": 180,
+      "overlap_mm3": 16.689175667690858,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 7.109,
+      "worst_hanging_tilt_deg": 1.4642969883492019,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 1.4642969883492019,
+      "union_topology": {
+        "vertices": 21020,
+        "faces": 42036,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.483325803043,
+        "surface_area_mm2": 3953.1757651324087,
+        "extents_mm": [
+          38.01446723937988,
+          36.04433727264404,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.0,
+        15.0427,
+        0.676732148310088
+      ],
+      "yaw_deg": 270,
+      "overlap_mm3": 16.89904407482174,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.4271,
+      "worst_hanging_tilt_deg": 0.8944485739737452,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.8944485739737452,
+      "union_topology": {
+        "vertices": 20961,
+        "faces": 41918,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.273455105451,
+        "surface_area_mm2": 3953.854239912087,
+        "extents_mm": [
+          38.01446723937988,
+          36.04433727264404,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.132,
+        1.1243002086231362
+      ],
+      "yaw_deg": 0,
+      "overlap_mm3": 16.67694133725036,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.8283,
+      "worst_hanging_tilt_deg": 0.7861020829432069,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.7861020829432069,
+      "union_topology": {
+        "vertices": 21004,
+        "faces": 42004,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.495554722096,
+        "surface_area_mm2": 3954.173498163951,
+        "extents_mm": [
+          38.01446723937988,
+          36.13363742828369,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.132,
+        1.1243002086231362
+      ],
+      "yaw_deg": 90,
+      "overlap_mm3": 16.910841394565015,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.240100000000002,
+      "worst_hanging_tilt_deg": 2.3460535529103406,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 2.3460535529103406,
+      "union_topology": {
+        "vertices": 20957,
+        "faces": 41910,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.261656757919,
+        "surface_area_mm2": 3954.439574802539,
+        "extents_mm": [
+          38.01446723937988,
+          36.13363742828369,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.132,
+        1.1243002086231362
+      ],
+      "yaw_deg": 180,
+      "overlap_mm3": 16.676941342970874,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 6.8283,
+      "worst_hanging_tilt_deg": 0.7861020829432058,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 0.7861020829432058,
+      "union_topology": {
+        "vertices": 21004,
+        "faces": 42004,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.495554722096,
+        "surface_area_mm2": 3954.173498163951,
+        "extents_mm": [
+          38.01446723937988,
+          36.13363742828369,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    },
+    {
+      "site_mm": [
+        0.2596897867068454,
+        15.132,
+        1.1243002086231362
+      ],
+      "yaw_deg": 270,
+      "overlap_mm3": 16.910841397371826,
+      "open_gap_overlap_mm3": 0.0,
+      "root_site_axis_thickness_mm": 12.240100000000002,
+      "worst_hanging_tilt_deg": 2.3460535529098894,
+      "preference_limit_deg": 16.0,
+      "candidate_score": 2.3460535529098894,
+      "union_topology": {
+        "vertices": 20957,
+        "faces": 41910,
+        "finite_vertices": true,
+        "watertight": true,
+        "winding_consistent": true,
+        "is_volume": true,
+        "components": 1,
+        "volume_mm3": 15685.261656760786,
+        "surface_area_mm2": 3954.439574802539,
+        "extents_mm": [
+          38.01446723937988,
+          36.13363742828369,
+          45.0
+        ],
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "non_two_face_edges": 0
+      }
+    }
+  ],
+  "attachment": {
+    "site_mm": [
+      0.2596897867068454,
+      15.0899,
+      0.676732148310088
+    ],
+    "site_vertical_chord_mm": 26.2633,
+    "site_width_x_chord_mm": 12.2942,
+    "site_depth_z_chord_mm": 6.9747,
+    "minimum_relevant_root_site_thickness_mm": 6.9747,
+    "nominal_root_embedded_depth_mm": 3.0,
+    "nominal_exposed_stem_mm": 0.75,
+    "root_overlap_volume_mm3": 16.667998036782823,
+    "open_gap_bone_intersection_volume_mm3": 0.0,
+    "hook_yaw_about_display_Y_deg": 0,
+    "root_translation_mm": [
+      0.2596897867068454,
+      14.3399,
+      0.676732148310088
+    ]
+  },
+  "hook_design": {
+    "outer_diameter_mm": 8.0,
+    "inner_diameter_mm": 5.0,
+    "radial_wall_mm": 1.5,
+    "extrusion_depth_mm": 2.8,
+    "minimum_clear_opening_mm": 2.5,
+    "exposed_stem_mm": 0.75,
+    "root_embedded_depth_mm": 3.0,
+    "root_flare_width_mm": 2.4,
+    "dimensions_after_placement_mm": [
+      7.999965569299897,
+      10.311649246574795,
+      2.8
+    ]
+  },
+  "boolean_union": {
+    "bone_volume_mm3": 15612.450056524895,
+    "hook_volume_mm3": 89.72243810656842,
+    "union_volume_mm3": 15685.50449998056,
+    "expected_union_volume_mm3": 15685.50449659468,
+    "volume_error_mm3": 3.385879608686082e-06,
+    "intersection_volume_mm3": 16.667998036782823,
+    "open_gap_clear_mm": true
+  },
+  "fused_mesh": {
+    "vertices": 21023,
+    "faces": 42042,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 15685.50449998056,
+    "surface_area_mm2": 3953.3176057928986,
+    "extents_mm": [
+      38.01446723937988,
+      36.09153652191162,
+      45.0
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "stl_reimport_validation": {
+    "vertices": 21023,
+    "faces": 42042,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 15685.50449998056,
+    "surface_area_mm2": 3953.3176057928986,
+    "extents_mm": [
+      38.01446723937988,
+      36.09153652191162,
+      45.0
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "a1_mini_fit": {
+    "build_volume_mm": [
+      180.0,
+      180.0,
+      180.0
+    ],
+    "safety_envelope_mm": [
+      160.0,
+      160.0,
+      160.0
+    ],
+    "full_ornament_bounds_mm": [
+      38.01446723937988,
+      36.09153652191162,
+      45.0
+    ],
+    "within_practical_envelope": true,
+    "stock_nozzle_mm": 0.4,
+    "hook_radial_wall_to_nozzle_ratio": 3.75,
+    "hook_depth_to_0.2_layer_height_layers": 13.999999999999998,
+    "slicer_application_run": false,
+    "fit_note": "All axes are checked against 160 mm practical envelope; features are assessed against Bambu's included 0.4 mm nozzle, not a Bambu Studio slice."
+  },
+  "suspension": {
+    "support_model": "single tree-branch contact point on the lower inner hook wall",
+    "branch_diameters_mm": [
+      1.0,
+      1.5,
+      2.0
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      0.0
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_density_assumption": "PLA 1.24 g/cm3; two 0.45 mm perimeter lines approximated by 0.9 mm shell; interior fill varied",
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 3557.9858452136086,
+        "infill_equivalent_volume_mm3": 1212.7518654766952,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 5.915714761255978,
+        "estimated_center_of_mass_mm": [
+          0.3168245084295613,
+          0.533392441824623,
+          0.8265064833667977
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 3557.9858452136086,
+        "infill_equivalent_volume_mm3": 2425.5037309533905,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 7.41952707444708,
+        "estimated_center_of_mass_mm": [
+          0.25285223469661794,
+          0.44273664227648407,
+          0.6596200308483489
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 3557.9858452136086,
+        "infill_equivalent_volume_mm3": 3638.255596430085,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 8.92333938763818,
+        "estimated_center_of_mass_mm": [
+          0.21044190963856305,
+          0.3826365129097434,
+          0.5489829018846443
+        ]
+      }
+    ],
+    "nominal_hook_inner_wall_touch_point_mm": [
+      0.2596897867068454,
+      16.5899,
+      0.676732148310088
+    ],
+    "nominal_contact_point_mm": [
+      0.2596897867068454,
+      16.5899,
+      0.6596200308483489
+    ],
+    "nominal_center_of_mass_mm": [
+      0.25285223469661794,
+      0.44273664227648407,
+      0.6596200308483489
+    ],
+    "nominal_initial_pose_tilt_deg": 0.024262023012477967,
+    "max_initial_pose_tilt_deg_over_variations": 0.5606292214380478,
+    "p95_initial_pose_tilt_deg_over_variations": 0.5606292214380478,
+    "minimum_vertical_drop_mm_over_variations": 16.056507558175376,
+    "stable_below_contact_all_variations": true,
+    "scenario_count": 27,
+    "worst_case_scenario": {
+      "branch_diameter_mm": 1.0,
+      "contact_x_offset_mm": -0.1,
+      "contact_z_offset_mm": 0.0,
+      "hook_inner_wall_contact_point_mm": [
+        0.1596897867068454,
+        16.59190080064064,
+        0.676732148310088
+      ],
+      "infill_fraction": 0.1,
+      "sliding_support_contact_point_mm": [
+        0.1596897867068454,
+        16.59190080064064,
+        0.8265064833667977
+      ],
+      "branch_axis_sliding_mm": 0.14977433505670967,
+      "center_of_mass_mm": [
+        0.3168245084295613,
+        0.533392441824623,
+        0.8265064833667977
+      ],
+      "vertical_drop_mm": 16.058508358816017,
+      "lateral_offset_3d_mm": 0.1571347217227159,
+      "initial_pose_tilt_deg": 0.5606292214380478,
+      "stable_below_contact": true
+    },
+    "best_case_scenario": {
+      "branch_diameter_mm": 1.0,
+      "contact_x_offset_mm": 0.0,
+      "contact_z_offset_mm": 0.0,
+      "hook_inner_wall_contact_point_mm": [
+        0.2596897867068454,
+        16.5899,
+        0.676732148310088
+      ],
+      "infill_fraction": 0.2,
+      "sliding_support_contact_point_mm": [
+        0.2596897867068454,
+        16.5899,
+        0.6596200308483489
+      ],
+      "branch_axis_sliding_mm": -0.01711211746173913,
+      "center_of_mass_mm": [
+        0.25285223469661794,
+        0.44273664227648407,
+        0.6596200308483489
+      ],
+      "vertical_drop_mm": 16.147163357723517,
+      "lateral_offset_3d_mm": 0.0068375520102274545,
+      "initial_pose_tilt_deg": 0.024262023012477967,
+      "stable_below_contact": true
+    },
+    "nominal_equilibrium_pose": "nominal branch center point; rotate COM below contact in 3D",
+    "equilibrium_transform_4x4": [
+      [
+        -0.9999999103441248,
+        0.00042345217210762735,
+        0.0,
+        0.5123545209409274
+      ],
+      [
+        0.00042345217210737474,
+        0.9999999103441248,
+        0.0,
+        -0.00010847882225206718
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        1.3192400616966977
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "contact_assumptions": "1-2 mm branch seated at inner lower arc; contact varied \u00b10.10 mm in the hook plane; branch-line sliding is projected within the available 2.8 mm channel clearance; shell-equivalent plus 10-30% infill mass."
+  },
+  "export": {
+    "path": "output/final/calcaneus_ornament.stl",
+    "sha256": "c94e823df62187fb3177219c3ddc9fca360b99f3585f4ea5320a8d5a3f451fa5",
+    "bytes": 2102184,
+    "reimport_pass": true
+  },
+  "visual": {
+    "front": "renders/refined/calcaneus_front.png",
+    "side": "renders/refined/calcaneus_side.png",
+    "perspective": "renders/refined/calcaneus_perspective.png",
+    "hanging": "renders/refined/calcaneus_hanging.png"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "method": "Nominal model extrusion paths, sampled 0.05mm, raster XY 0.1mm and Z 0.12mm; local component test for endpoint balls. This is approximate, not proof of layer fusion or strength and may include original anatomy.",
+  "results": {
+    "saida.3mf": {
+      "endpoints_build_mm": [
+        [
+          35.06455773005621,
+          65.27470006226731,
+          30.89468664791186
+        ],
+        [
+          35.88575705958416,
+          64.8982580983241,
+          30.04704264485246
+        ]
+      ],
+      "layers_sampled": 34,
+      "occupancy_voxels": 28118,
+      "connectivity": {
+        "1": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": true
+        },
+        "3": {
+          "first_touched": true,
+          "second_touched": true,
+          "same_component": true
+        }
+      }
+    }
+  }
+}

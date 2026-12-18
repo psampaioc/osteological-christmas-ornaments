@@ -1,0 +1,15 @@
+{
+  "name": "atlas_C1",
+  "rays": 2995,
+  "old_min_mm": 0.14226623365279512,
+  "new_min_mm": 0.24786499394286915,
+  "old_below_04": 2,
+  "new_below_04": 2,
+  "added_volume_percent": 2.9933645937304743,
+  "external_shift_p95": 0.18513074482456832,
+  "external_shift_max": 0.3912383770898794,
+  "external_shift_gt_005": 851,
+  "neg_voids_total_mm3": 0,
+  "positive_components": 1,
+  "watertight": true
+}

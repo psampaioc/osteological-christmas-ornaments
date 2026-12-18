@@ -1,0 +1,44 @@
+{
+  "method": "Full transformed model vertex bounds; approximate support XY endpoint bounds only, not arcs, Z or nozzle collision. Blockers excluded.",
+  "object_bounds": {
+    "vertebra_T6.stl": {
+      "min_mm": [
+        100.24190730881594,
+        96.44757107016328,
+        -5.426243099293515e-08
+      ],
+      "max_mm": [
+        150.93489269974197,
+        150.38597402575732,
+        47.013557993957924
+      ]
+    },
+    "axis_C2.stl": {
+      "min_mm": [
+        29.068279056330987,
+        95.2320500852639,
+        4.515868745613716e-08
+      ],
+      "max_mm": [
+        75.86636849138642,
+        150.3912715172384,
+        44.18685005176441
+      ]
+    },
+    "sphenoid.stl": {
+      "min_mm": [
+        40.59589361325965,
+        29.60807891694609,
+        -2.249720587599313e-08
+      ],
+      "max_mm": [
+        114.9879725397237,
+        75.1006541498444,
+        31.185913627672008
+      ]
+    }
+  },
+  "potential_crossings": {
+    "1": []
+  }
+}

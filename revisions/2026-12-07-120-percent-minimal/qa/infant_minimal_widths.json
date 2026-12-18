@@ -1,0 +1,79 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Support",
+        "segments": 167273,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Outer wall",
+        "segments": 359400,
+        "nominal_width_min_mm": 0.277732,
+        "lt_04_segments": 12516,
+        "lt_04_filament_mm": 34.595179999999964
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Inner wall",
+        "segments": 212156,
+        "nominal_width_min_mm": 0.254812,
+        "lt_04_segments": 8688,
+        "lt_04_filament_mm": 72.50415000000007
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Overhang wall",
+        "segments": 3441,
+        "nominal_width_min_mm": 0.321102,
+        "lt_04_segments": 347,
+        "lt_04_filament_mm": 0.9136099999999998
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Support interface",
+        "segments": 2492,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Internal solid infill",
+        "segments": 9021,
+        "nominal_width_min_mm": 0.345222,
+        "lt_04_segments": 611,
+        "lt_04_filament_mm": 4.51631000000001
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Gap infill",
+        "segments": 155,
+        "nominal_width_min_mm": 0.0737069,
+        "lt_04_segments": 153,
+        "lt_04_filament_mm": 0.2519
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Top surface",
+        "segments": 153,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "infant_scaled120_minimal_core_clear_trial.stl",
+        "feature": "Bridge",
+        "segments": 191,
+        "nominal_width_min_mm": 0.423502,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

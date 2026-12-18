@@ -1,0 +1,113 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "femur",
+        "center_mm": [
+          66.00233099403195,
+          26.542849370225845,
+          6.831174242223811
+        ],
+        "axis": [
+          0.0,
+          -0.25881904507913467,
+          0.9659258262953346
+        ],
+        "hits": {
+          "Support interface": 5,
+          "Support": 1
+        },
+        "examples": {
+          "Support interface": {
+            "z_mm": 5.72,
+            "line": "G1 X66.423 Y26.456 E.0236"
+          },
+          "Support": {
+            "z_mm": 6.2,
+            "line": "G1 X66.202 Y27.273 E.01438"
+          }
+        }
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          54.29503158481619,
+          48.79451068096452,
+          11.337257672127365
+        ],
+        "axis": [
+          0.0,
+          -0.25881904507913467,
+          0.9659258262953346
+        ],
+        "hits": {
+          "Support interface": 5
+        },
+        "examples": {
+          "Support interface": {
+            "z_mm": 10.28,
+            "line": "G1 X53.642 Y48.927 E.02641"
+          }
+        }
+      },
+      {
+        "name": "axis_C2",
+        "center_mm": [
+          37.87295290416705,
+          71.36881614669021,
+          6.416152340582032
+        ],
+        "axis": [
+          0.20788426604285426,
+          -0.8441977845527372,
+          0.49407917633520443
+        ],
+        "hits": {
+          "Support": 15,
+          "Support interface": 7
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 5.48,
+            "line": "G3 X38.207 Y72.19 I.714 J1.071 E.05805"
+          },
+          "Support interface": {
+            "z_mm": 6.44,
+            "line": "G1 X37.87 Y71.841 E.06363"
+          }
+        }
+      },
+      {
+        "name": "vertebra_T6",
+        "center_mm": [
+          101.92910165978208,
+          83.97676305514467,
+          32.8665128946256
+        ],
+        "axis": [
+          0.35825731324786375,
+          0.9336163747979245,
+          -0.0034874365375404566
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          47.28341214977508,
+          137.52491003414406,
+          17.89322540002493
+        ],
+        "axis": [
+          0.014185387867803169,
+          -0.35469220664364565,
+          -0.934875506854951
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

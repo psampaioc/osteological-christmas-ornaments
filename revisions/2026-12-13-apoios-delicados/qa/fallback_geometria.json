@@ -1,0 +1,25 @@
+{
+  "pelvis_complete.stl": {
+    "vertices_before": 289527,
+    "vertices_after": 289527,
+    "faces_before": 579110,
+    "faces_after": 579110,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 1
+  },
+  "adult_complete.stl": {
+    "vertices_before": 350381,
+    "vertices_after": 350381,
+    "faces_before": 701030,
+    "faces_after": 701030,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 28
+  },
+  "global_config_changes": {}
+}

@@ -1,0 +1,13 @@
+{
+  "samples": 5000,
+  "valid_rays": 5000,
+  "below_0_4_mm": 0,
+  "quantiles_mm": {
+    "0": 0.47265342101900826,
+    "0.001": 0.6481311309397033,
+    "0.01": 0.9745944996699265,
+    "0.05": 1.415195365848087,
+    "0.5": 4.041850358560834
+  },
+  "method": "surface-area random samples, inward normal chords, not true min wall thickness; different triangulation means independent samples, not paired."
+}

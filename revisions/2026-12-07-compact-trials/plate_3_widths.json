@@ -1,0 +1,599 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Support",
+        "segments": 38855,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 44990,
+        "nominal_width_min_mm": 0.417302,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Support interface",
+        "segments": 1156,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Support",
+        "segments": 15207,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 16932,
+        "nominal_width_min_mm": 0.417102,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Support",
+        "segments": 37720,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 39474,
+        "nominal_width_min_mm": 0.418232,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Support",
+        "segments": 20290,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 26906,
+        "nominal_width_min_mm": 0.405942,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Support",
+        "segments": 21417,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 21177,
+        "nominal_width_min_mm": 0.449992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 13706,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Bottom surface",
+        "segments": 7,
+        "nominal_width_min_mm": 0.57296,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Support",
+        "segments": 48172,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 44155,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Support",
+        "segments": 9624,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 31968,
+        "nominal_width_min_mm": 0.406052,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Outer wall",
+        "segments": 22521,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 218,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 55019,
+        "nominal_width_min_mm": 0.374646,
+        "lt_04_segments": 7,
+        "lt_04_filament_mm": 0.0635
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 808,
+        "nominal_width_min_mm": 0.413632,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 24389,
+        "nominal_width_min_mm": 0.403632,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 49746,
+        "nominal_width_min_mm": 0.327437,
+        "lt_04_segments": 3,
+        "lt_04_filament_mm": 0.0007
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 742,
+        "nominal_width_min_mm": 0.323925,
+        "lt_04_segments": 3,
+        "lt_04_filament_mm": 0.00336
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 27045,
+        "nominal_width_min_mm": 0.430202,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 237,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 975,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Bridge",
+        "segments": 154,
+        "nominal_width_min_mm": 0.41324,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 9886,
+        "nominal_width_min_mm": 0.262384,
+        "lt_04_segments": 1142,
+        "lt_04_filament_mm": 17.52936999999998
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 940,
+        "nominal_width_min_mm": 0.415542,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Inner wall",
+        "segments": 53132,
+        "nominal_width_min_mm": 0.355332,
+        "lt_04_segments": 9,
+        "lt_04_filament_mm": 0.06038
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Overhang wall",
+        "segments": 122,
+        "nominal_width_min_mm": 0.419992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 8203,
+        "nominal_width_min_mm": 0.272122,
+        "lt_04_segments": 1172,
+        "lt_04_filament_mm": 18.002639999999992
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 5210,
+        "nominal_width_min_mm": 0.261911,
+        "lt_04_segments": 1394,
+        "lt_04_filament_mm": 22.531239999999986
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Support interface",
+        "segments": 150,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 7675,
+        "nominal_width_min_mm": 0.302772,
+        "lt_04_segments": 823,
+        "lt_04_filament_mm": 9.44942999999999
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 5853,
+        "nominal_width_min_mm": 0.332798,
+        "lt_04_segments": 488,
+        "lt_04_filament_mm": 4.366769999999998
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 19915,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 7202,
+        "nominal_width_min_mm": 0.344501,
+        "lt_04_segments": 1138,
+        "lt_04_filament_mm": 22.990680000000037
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Support interface",
+        "segments": 789,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 6834,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 21767,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Internal solid infill",
+        "segments": 6405,
+        "nominal_width_min_mm": 0.318439,
+        "lt_04_segments": 609,
+        "lt_04_filament_mm": 6.234229999999997
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 15975,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 5208,
+        "nominal_width_min_mm": 0.292579,
+        "lt_04_segments": 1130,
+        "lt_04_filament_mm": 26.539669999999987
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 3125,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 13583,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 17587,
+        "nominal_width_min_mm": 0.270243,
+        "lt_04_segments": 3173,
+        "lt_04_filament_mm": 62.158540000000045
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 10277,
+        "nominal_width_min_mm": 0.296858,
+        "lt_04_segments": 2837,
+        "lt_04_filament_mm": 49.485090000000326
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 10904,
+        "nominal_width_min_mm": 0.262109,
+        "lt_04_segments": 1870,
+        "lt_04_filament_mm": 39.46549000000001
+      },
+      {
+        "name": "tibia_ornament.stl",
+        "feature": "Bridge",
+        "segments": 37,
+        "nominal_width_min_mm": 0.40158,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 3989,
+        "nominal_width_min_mm": 0.284763,
+        "lt_04_segments": 661,
+        "lt_04_filament_mm": 6.553080000000004
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Bridge",
+        "segments": 120,
+        "nominal_width_min_mm": 0.40194,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Top surface",
+        "segments": 38,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "patella_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 49,
+        "nominal_width_min_mm": 0.0766725,
+        "lt_04_segments": 49,
+        "lt_04_filament_mm": 0.08739000000000001
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 18932,
+        "nominal_width_min_mm": 0.256097,
+        "lt_04_segments": 2963,
+        "lt_04_filament_mm": 32.98757999999992
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Support interface",
+        "segments": 901,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Support interface",
+        "segments": 124,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Sparse infill",
+        "segments": 16709,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 22,
+        "nominal_width_min_mm": 0.078082,
+        "lt_04_segments": 22,
+        "lt_04_filament_mm": 0.02228
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Top surface",
+        "segments": 26,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Floating vertical shell",
+        "segments": 19110,
+        "nominal_width_min_mm": 0.252092,
+        "lt_04_segments": 2665,
+        "lt_04_filament_mm": 29.22358999999996
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Bridge",
+        "segments": 24,
+        "nominal_width_min_mm": 0.42252,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Bridge",
+        "segments": 169,
+        "nominal_width_min_mm": 0.424042,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Top surface",
+        "segments": 11,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "hip_bone_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 12,
+        "nominal_width_min_mm": 0.0837425,
+        "lt_04_segments": 12,
+        "lt_04_filament_mm": 0.01643
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 37,
+        "nominal_width_min_mm": 0.0736326,
+        "lt_04_segments": 37,
+        "lt_04_filament_mm": 0.06796
+      },
+      {
+        "name": "vertebra_L4_ornament.stl",
+        "feature": "Top surface",
+        "segments": 40,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Support interface",
+        "segments": 75,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Support interface",
+        "segments": 557,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "axis_C2_ornament.stl",
+        "feature": "Bridge",
+        "segments": 148,
+        "nominal_width_min_mm": 0.41608,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Gap infill",
+        "segments": 5,
+        "nominal_width_min_mm": 0.10066,
+        "lt_04_segments": 5,
+        "lt_04_filament_mm": 0.02156
+      },
+      {
+        "name": "atlas_C1_ornament.stl",
+        "feature": "Top surface",
+        "segments": 3,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "calcaneus_ornament.stl",
+        "feature": "Bridge",
+        "segments": 43,
+        "nominal_width_min_mm": 0.41072,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

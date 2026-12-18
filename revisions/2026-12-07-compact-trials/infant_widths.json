@@ -1,0 +1,215 @@
+{
+  "method": "slicer nominal line-width comments by current object and feature; <0.3999 mm flagged; not a physical wall-thickness measurement",
+  "plates": {
+    "1": [
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Support",
+        "segments": 33927,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Brim",
+        "segments": 2866,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Outer wall",
+        "segments": 61907,
+        "nominal_width_min_mm": 0.370872,
+        "lt_04_segments": 206,
+        "lt_04_filament_mm": 1.9984100000000005
+      },
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Inner wall",
+        "segments": 17292,
+        "nominal_width_min_mm": 0.323932,
+        "lt_04_segments": 112,
+        "lt_04_filament_mm": 1.3019800000000001
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Support",
+        "segments": 102521,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Brim",
+        "segments": 1006,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Outer wall",
+        "segments": 213879,
+        "nominal_width_min_mm": 0.204172,
+        "lt_04_segments": 579,
+        "lt_04_filament_mm": 4.515859999999999
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Brim",
+        "segments": 827,
+        "nominal_width_min_mm": 0.5,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Inner wall",
+        "segments": 1241,
+        "nominal_width_min_mm": 0.449992,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Outer wall",
+        "segments": 887,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Bottom surface",
+        "segments": 47,
+        "nominal_width_min_mm": 0.51113,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Internal solid infill",
+        "segments": 597,
+        "nominal_width_min_mm": 0.373415,
+        "lt_04_segments": 48,
+        "lt_04_filament_mm": 0.10207000000000004
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Inner wall",
+        "segments": 85711,
+        "nominal_width_min_mm": 0.338932,
+        "lt_04_segments": 55,
+        "lt_04_filament_mm": 0.4056300000000001
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Sparse infill",
+        "segments": 74,
+        "nominal_width_min_mm": 0.45,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Floating vertical shell",
+        "segments": 20,
+        "nominal_width_min_mm": 0.367325,
+        "lt_04_segments": 20,
+        "lt_04_filament_mm": 0.45828
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Bridge",
+        "segments": 27,
+        "nominal_width_min_mm": 0.41961,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Gap infill",
+        "segments": 2,
+        "nominal_width_min_mm": 0.232757,
+        "lt_04_segments": 1,
+        "lt_04_filament_mm": 0.00574
+      },
+      {
+        "name": "micro_eyelet_5mm_v41_coupon.stl",
+        "feature": "Top surface",
+        "segments": 14,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Overhang wall",
+        "segments": 2095,
+        "nominal_width_min_mm": 0.215477,
+        "lt_04_segments": 35,
+        "lt_04_filament_mm": 0.01254
+      },
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Overhang wall",
+        "segments": 155,
+        "nominal_width_min_mm": 0.419982,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Support interface",
+        "segments": 779,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Internal solid infill",
+        "segments": 2370,
+        "nominal_width_min_mm": 0.345292,
+        "lt_04_segments": 200,
+        "lt_04_filament_mm": 1.4662299999999993
+      },
+      {
+        "name": "upper_with_eyelet.stl",
+        "feature": "Support interface",
+        "segments": 52,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Bridge",
+        "segments": 131,
+        "nominal_width_min_mm": 0.421842,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Gap infill",
+        "segments": 76,
+        "nominal_width_min_mm": 0.0756272,
+        "lt_04_segments": 76,
+        "lt_04_filament_mm": 0.12961999999999999
+      },
+      {
+        "name": "lower.stl",
+        "feature": "Top surface",
+        "segments": 48,
+        "nominal_width_min_mm": 0.42,
+        "lt_04_segments": 0,
+        "lt_04_filament_mm": 0.0
+      }
+    ]
+  }
+}

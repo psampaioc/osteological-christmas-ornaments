@@ -1,0 +1,23 @@
+{
+  "pelvis_complete.stl": {
+    "vertices_before": 289527,
+    "vertices_after": 289527,
+    "faces_before": 579110,
+    "faces_after": 579110,
+    "mesh_equal": true,
+    "max_transform_diff": 0.0,
+    "max_comp_transform_diff": 0.0,
+    "parts_before": 1,
+    "parts_after": 1
+  },
+  "global_config_changes": {
+    "support_top_z_distance": [
+      "0.30",
+      "0.3"
+    ],
+    "support_bottom_z_distance": [
+      "0.30",
+      "0.3"
+    ]
+  }
+}

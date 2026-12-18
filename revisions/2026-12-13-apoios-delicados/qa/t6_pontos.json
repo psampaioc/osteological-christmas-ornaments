@@ -1,0 +1,112 @@
+{
+  "method": "Greedy 4mm clusters of samples near normal supports but not auto-tree supports, excluding 7mm neighborhood of eyelet; not proof of need or success.",
+  "object": "vertebra_T6",
+  "difference_samples": 129,
+  "points": [
+    {
+      "center": [
+        -11.91137,
+        1.94976,
+        -6.76194
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 24
+    },
+    {
+      "center": [
+        6.43411,
+        2.49018,
+        -6.37718
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 22
+    },
+    {
+      "center": [
+        -12.41403,
+        2.03755,
+        14.42041
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 19
+    },
+    {
+      "center": [
+        6.47757,
+        -7.64273,
+        -14.62649
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 13
+    },
+    {
+      "center": [
+        -8.61914,
+        -10.08472,
+        1.54775
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 11
+    },
+    {
+      "center": [
+        -18.89148,
+        0.4327,
+        -12.56906
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 9
+    },
+    {
+      "center": [
+        -5.25921,
+        -8.00844,
+        -18.39672
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 7
+    },
+    {
+      "center": [
+        0.39593,
+        -14.9129,
+        -28.9345
+      ],
+      "radii": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "samples_near": 7
+    }
+  ],
+  "remaining_unclustered_samples": 17
+}

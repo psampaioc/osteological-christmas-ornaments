@@ -1,0 +1,44 @@
+{
+  "project": "revisions/2026-12-09-removable-supports/qa/candidates/01_Infantil_Normal_30.3mf",
+  "total_interface_segments": 4029,
+  "sampled_midpoints": 503,
+  "ray_hits_anywhere_above": 399,
+  "ray_hits_under_1mm": 205,
+  "nominal_vertical_clearance_mm_quantiles": {
+    "0": 0.24769689800887207,
+    "0.05": 0.33117713284126327,
+    "0.25": 0.48069287673440186,
+    "0.5": 0.6288584498774981,
+    "0.75": 0.7878127511913391,
+    "0.95": 0.95927966229099,
+    "1": 0.991405086571163
+  },
+  "histogram_mm": {
+    "edges": [
+      0.0,
+      0.06,
+      0.12,
+      0.18,
+      0.24,
+      0.3,
+      0.36,
+      0.48,
+      0.6,
+      0.75,
+      1.0
+    ],
+    "counts": [
+      0,
+      0,
+      0,
+      0,
+      5,
+      15,
+      31,
+      41,
+      49,
+      64
+    ]
+  },
+  "method": "Every 8th straight support-interface centerline midpoint; upward ray to first intersection with original mesh, after inverse project transform, using nozzle Z position. Midpoints can be near edges or hit unrelated surfaces. This is a geometric indication only, not a physical air gap, strength, removability, or complete coverage certificate; no arc lines, extrusion width, heat or deformation."
+}

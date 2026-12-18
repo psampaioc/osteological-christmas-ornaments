@@ -1,0 +1,66 @@
+{
+  "project": "01_Infantil_Paredes_Finas_Teste.3mf",
+  "limitation": "Nominal slicer line widths and centerline length, not measured physical extrusion or guaranteed connectivity. Model only.",
+  "objects": {
+    "infant_cranium_13_months.stl": {
+      "length_mm": 252170.71831841412,
+      "under_0_3_mm": 19132.637116776477,
+      "under_0_4_mm": 30681.420355517756,
+      "width_min": 0.0481816,
+      "feature_under_0_3_mm": {
+        "Outer wall": 441.87796247640995,
+        "Gap infill": 18690.759154299936
+      },
+      "examples": [
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.18607,
+          "feature": "Outer wall",
+          "line": "G2 X93.553 Y89.185 I-.57 J.16 E.00137"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.216456,
+          "feature": "Outer wall",
+          "line": "G3 X93.469 Y89.042 I.996 J-.687 E.00235"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.22087,
+          "feature": "Outer wall",
+          "line": "G1 X93.514 Y89.019 E.00074"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.19152,
+          "feature": "Outer wall",
+          "line": "G1 X93.56 Y88.995 E.00062"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.214089,
+          "feature": "Outer wall",
+          "line": "G1 X91.946 Y88.076 E.0042"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.214089,
+          "feature": "Outer wall",
+          "line": "G1 X91.875 Y88.017 E.00129"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.230165,
+          "feature": "Gap infill",
+          "line": "G2 X92.198 Y88.751 I.483 J-.2 E.00238"
+        },
+        {
+          "z_mm": 0.2,
+          "width_mm": 0.230165,
+          "feature": "Gap infill",
+          "line": "G1 X92.46 Y88.731 E.004"
+        }
+      ]
+    }
+  }
+}

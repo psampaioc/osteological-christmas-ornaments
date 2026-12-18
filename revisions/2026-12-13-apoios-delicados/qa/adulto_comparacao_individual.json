@@ -1,0 +1,41 @@
+{
+  "antes": {
+    "surface_samples": 6000,
+    "selected_with_no_model_within_1mm_below": 684,
+    "near_support_segments": 189,
+    "percent_near": 27.63
+  },
+  "arvore_automatica": {
+    "surface_samples": 6000,
+    "selected_with_no_model_within_1mm_below": 684,
+    "near_support_segments": 313,
+    "percent_near": 45.76
+  },
+  "seletivo": {
+    "surface_samples": 6000,
+    "selected_with_no_model_within_1mm_below": 684,
+    "near_support_segments": 270,
+    "percent_near": 39.47
+  },
+  "face_antes": {
+    "total_support_E_mm": 3125.37,
+    "regions": {
+      "olho_esq": 0.0,
+      "olho_dir": 0.0,
+      "boca": 53.49,
+      "interior_aproximado": 0.0
+    },
+    "note": "0.5mm approximate centerline samples, ellipsoids in source axes; not precise anatomical cavity boundaries or proof of path inside opening, nor support sufficiency."
+  },
+  "face_seletivo": {
+    "total_support_E_mm": 1918.37,
+    "regions": {
+      "olho_esq": 0.0,
+      "olho_dir": 0.0,
+      "boca": 0.0,
+      "interior_aproximado": 0.0
+    },
+    "note": "0.5mm approximate centerline samples, ellipsoids in source axes; not precise anatomical cavity boundaries or proof of path inside opening, nor support sufficiency."
+  },
+  "warning": "Both are sampled geometric proxies; not evidence of physical support/removal or exact ocular anatomy."
+}

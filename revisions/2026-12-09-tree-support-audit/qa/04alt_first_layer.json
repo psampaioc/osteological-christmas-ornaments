@@ -1,0 +1,27 @@
+{
+  "project": "/workspace/scratch/tree-support-audit/04alt/sanitized.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "pelvis_complete.stl | Support": {
+      "segments": 528,
+      "path_length_mm_approx": 1855.0052900227931,
+      "extruded_filament_mm": 71.13291999999991
+    },
+    "pelvis_complete.stl | Support interface": {
+      "segments": 33,
+      "path_length_mm_approx": 25.918284468248743,
+      "extruded_filament_mm": 0.8066899999999999
+    },
+    "pelvis_complete.stl | Outer wall": {
+      "segments": 8,
+      "path_length_mm_approx": 2.7263220112063173,
+      "extruded_filament_mm": 0.10342
+    },
+    "pelvis_complete.stl | Gap infill": {
+      "segments": 2,
+      "path_length_mm_approx": 1.0897079313843705,
+      "extruded_filament_mm": 0.013249999999999998
+    }
+  }
+}

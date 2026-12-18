@@ -1,0 +1,177 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 884.12890625,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 36.75886917114258,
+                "Custom": 377.7326965332031,
+                "Flush": 28.0,
+                "Gap infill": 2.157294511795044,
+                "Inner wall": 3611.354248046875,
+                "Internal solid infill": 1733.01611328125,
+                "Outer wall": 4144.64990234375,
+                "Overhang wall": 305.7882080078125,
+                "Sparse infill": 2795.1025390625,
+                "Support": 6887.67529296875,
+                "Support interface": 314.67376708984375,
+                "Top surface": 9.948773384094238,
+                "Travel": 4892.14111328125,
+                "Undefined": 4873.5478515625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 61.00227355957031,
+                    "total_used_g": 61.00226974487305
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 24705.03125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 88.1950454711914,
+                        "height": 52.1224365234375,
+                        "width": 100.1635513305664,
+                        "x": 2.622676134109497,
+                        "y": 100.431884765625,
+                        "z": 9.382812322655809e-07
+                    },
+                    "id": 5,
+                    "name": "hip_bone_scaled120_trial.stl",
+                    "triangle_count": 234632
+                },
+                {
+                    "bbox": {
+                        "depth": 71.37554931640625,
+                        "height": 53.33572006225586,
+                        "width": 77.23534393310547,
+                        "x": 93.8307876586914,
+                        "y": 106.40550231933594,
+                        "z": -3.112792867909775e-08
+                    },
+                    "id": 9,
+                    "name": "axis_C2_scaled120_trial.stl",
+                    "triangle_count": 50422
+                },
+                {
+                    "bbox": {
+                        "depth": 23.553722381591797,
+                        "height": 18.139074325561523,
+                        "width": 120.0,
+                        "x": 12.0,
+                        "y": 79.77171325683594,
+                        "z": 2.372192398070183e-07
+                    },
+                    "id": 13,
+                    "name": "femur_scaled120_trial.stl",
+                    "triangle_count": 249076
+                },
+                {
+                    "bbox": {
+                        "depth": 24.73431396484375,
+                        "height": 20.1757755279541,
+                        "width": 120.0,
+                        "x": 12.0,
+                        "y": 11.999999046325684,
+                        "z": 3.602294995630473e-08
+                    },
+                    "id": 17,
+                    "name": "tibia_scaled120_trial.stl",
+                    "triangle_count": 183452
+                },
+                {
+                    "bbox": {
+                        "depth": 14.177399635314941,
+                        "height": 8.335538864135742,
+                        "width": 120.0,
+                        "x": 12.0,
+                        "y": 50.73431396484375,
+                        "z": -2.0678712076005468e-09
+                    },
+                    "id": 21,
+                    "name": "fibula_scaled120_trial.stl",
+                    "triangle_count": 89474
+                },
+                {
+                    "bbox": {
+                        "depth": 96.0,
+                        "height": 16.019515991210938,
+                        "width": 20.805681228637695,
+                        "x": 146.0,
+                        "y": 12.0,
+                        "z": -4.75605475003249e-07
+                    },
+                    "id": 25,
+                    "name": "clavicle_scaled120_trial.stl",
+                    "triangle_count": 61432
+                }
+            ],
+            "times": {
+                "conflict_check_time": 2747,
+                "detect_overhangs_time": 1889,
+                "export_gcode_time": 22199,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 94525,
+                "infill_generate_time": 6566,
+                "infill_time": 12089,
+                "ironing_time": 0,
+                "make_perimeters_time": 21743,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 63,
+                "prepare_infill_time": 5522,
+                "region_split_time": 3,
+                "skirt_brim_time": 287,
+                "slice_layers_time": 3827,
+                "sliced_time": 158836,
+                "sliced_time_with_cache": 22486,
+                "support_detect_time": 17315,
+                "support_interface_time": 2034,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 30347,
+                "support_tree_generate_time": 279726,
+                "toolpath_time": 2962,
+                "wall_time": 17913,
+                "wipe_tower_time": 299
+            },
+            "total_predication": 25120.169921875,
+            "triangle_count": 868488,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 9420,
+        "export_slicedata_time": 0,
+        "export_time": 9422,
+        "import_time": 4560,
+        "load_slicedata_time": 0,
+        "prepare_time": 4766
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

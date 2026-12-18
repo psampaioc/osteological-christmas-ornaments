@@ -1,0 +1,20 @@
+{
+  "method": "Sample G-code centerlines within nominal reinforcing rod; preexisting mesh may contribute, so not proof of structural deposition, bonding or strength.",
+  "axis_start_print_mm": [
+    85.23604130730712,
+    74.24008925543447,
+    26.749999978427734
+  ],
+  "axis_end_print_mm": [
+    80.02114547046712,
+    78.10336006937446,
+    21.349999978427736
+  ],
+  "radius_mm": 1.5,
+  "hits": {
+    "Inner wall": 1466
+  },
+  "examples": {
+    "Inner wall": "G1 X80.829 Y77.162 E.00804"
+  }
+}

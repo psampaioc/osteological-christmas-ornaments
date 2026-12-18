@@ -1,0 +1,128 @@
+{
+  "status": "experimental_not_physically_validated",
+  "structural_minimum_0_4mm_certified": false,
+  "models_non_infant_count": 19,
+  "non_infant_trays": 3,
+  "infant_trays": 1,
+  "infant_format": "two-piece, adhesive assembly, untested",
+  "source_mesh_payloads": "all 19 match preceding extra-support project at mesh XML element",
+  "minimum_axis_aligned_model_bbox_separation_mm": {
+    "plate_1": 12.899,
+    "plate_2": 11.859,
+    "plate_3": 11.378
+  },
+  "bed_endpoint_xy_bounds_mm": {
+    "plate_1": [
+      10.72,
+      169.29,
+      8.08,
+      170.08
+    ],
+    "plate_2": [
+      10.48,
+      162.51,
+      12.21,
+      169.11
+    ],
+    "plate_3": [
+      8.87,
+      164.77,
+      9.55,
+      166.25
+    ],
+    "infant": [
+      46.22,
+      133.55,
+      36.11,
+      146.55
+    ]
+  },
+  "checks_limitations": [
+    "bed bounds check extrusion endpoints only, not arc extrema",
+    "bbox separation and support-neighbor screen do not prove full 3D clearance",
+    "eyelet core screen ignores extrusion width and physical effects",
+    "line width comments are nominal slicer values, not physical wall-thickness measurements",
+    "no graphical Bambu Studio preview or physical test"
+  ],
+  "projects": {
+    "plate_1": {
+      "file": "Compact_Plate_1.3mf",
+      "sha256": "45adcc3615923fce92ba47765a885b9c0735c68a6618d3a5299ebcad3fb6edd3",
+      "objects": [
+        "sacrum_ornament.stl",
+        "scapula_ornament.stl",
+        "adult_cranium_ornament.stl",
+        "talus_ornament.stl",
+        "rib_1_ornament.stl",
+        "fibula_ornament.stl"
+      ],
+      "slicer_error": "Success.",
+      "slicer_warning": "",
+      "estimated_seconds": 30498.861328125,
+      "estimated_g": 73.71238708496094,
+      "eyelet_core_flags": 0
+    },
+    "plate_2": {
+      "file": "Compact_Plate_2.3mf",
+      "sha256": "4f017397606c23ef7baca670fc318e779569cbc20f1a4062d695d22921ff7ca5",
+      "objects": [
+        "mandible_ornament.stl",
+        "vertebra_T6_ornament.stl",
+        "sphenoid_ornament.stl",
+        "sternum_ornament.stl",
+        "femur_ornament.stl",
+        "clavicle_ornament.stl"
+      ],
+      "slicer_error": "Success.",
+      "slicer_warning": "",
+      "estimated_seconds": 22325.37890625,
+      "estimated_g": 49.43739700317383,
+      "eyelet_core_flags": 0
+    },
+    "plate_3": {
+      "file": "Compact_Plate_3.3mf",
+      "sha256": "6d1139185621cd2532adf56617b452ba5beac2712db435456efb096aa8037b36",
+      "objects": [
+        "hip_bone_ornament.stl",
+        "axis_C2_ornament.stl",
+        "vertebra_L4_ornament.stl",
+        "calcaneus_ornament.stl",
+        "tibia_ornament.stl",
+        "patella_ornament.stl",
+        "atlas_C1_ornament.stl"
+      ],
+      "slicer_error": "Success.",
+      "slicer_warning": "",
+      "estimated_seconds": 24988.9765625,
+      "estimated_g": 63.57581329345703,
+      "eyelet_core_flags": 0
+    },
+    "infant": {
+      "file": "Infant_Two_Piece_Compact_Profile_Trial.3mf",
+      "sha256": "80da09d3a9b7af7176a5da339d1798e38b689d0406631764361ac053f768f449",
+      "objects": [
+        "lower.stl",
+        "upper_with_eyelet.stl",
+        "micro_eyelet_5mm_v41_coupon.stl"
+      ],
+      "slicer_error": "Success.",
+      "slicer_warning": "",
+      "estimated_seconds": 12016.275390625,
+      "estimated_g": 19.7208251953125,
+      "eyelet_core_flags": 0
+    },
+    "femur": {
+      "file": "Femur_and_Coupon_Compact_Profile.3mf",
+      "sha256": "9c96588a2a94eb2bc1693590e6e78fe60208bc577e9f13c144ffadccfc28424f",
+      "objects": [
+        "femur_ornament.stl",
+        "micro_eyelet_5mm_v41_coupon.stl"
+      ],
+      "slicer_error": "Success.",
+      "slicer_warning": "",
+      "estimated_seconds": 2850.545166015625,
+      "estimated_g": 5.753688812255859,
+      "eyelet_core_flags": 0
+    }
+  }
+}

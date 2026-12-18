@@ -1,0 +1,15 @@
+{
+  "name": "vertebra_T6",
+  "rays": 3000,
+  "old_min_mm": 1.4872534010884948,
+  "new_min_mm": 1.4872534010884948,
+  "old_below_04": 0,
+  "new_below_04": 0,
+  "added_volume_percent": 0.6552135394587877,
+  "external_shift_p95": 0.11339326384861134,
+  "external_shift_max": 0.2680900255889919,
+  "external_shift_gt_005": 440,
+  "neg_voids_total_mm3": 0,
+  "positive_components": 1,
+  "watertight": true
+}

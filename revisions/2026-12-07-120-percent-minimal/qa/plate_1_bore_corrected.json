@@ -1,0 +1,96 @@
+{
+  "method": "Conservative approximate screen for 0.8 mm thread core against nominal extrusion width and layer height within the eyelet depth; arc paths sampled at 0.08 mm; may flag false positives and does not check full access corridor or physical printing",
+  "plates": {
+    "1": [
+      {
+        "name": "sacrum",
+        "center_mm": [
+          38.765569644912766,
+          85.27191076002126,
+          25.36566396178198
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 17
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 24.32,
+            "line": "G1 X38.714 Y85.306 E.00012"
+          }
+        }
+      },
+      {
+        "name": "vertebra_L4",
+        "center_mm": [
+          127.32675949621583,
+          133.51278837082967,
+          34.634532774229456
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "talus",
+        "center_mm": [
+          78.47586033946496,
+          116.08874920437273,
+          27.433732986450195
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "calcaneus",
+        "center_mm": [
+          14.499916258664772,
+          119.46863805832089,
+          25.97642908761566
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {
+          "Support": 19
+        },
+        "examples": {
+          "Support": {
+            "z_mm": 24.92,
+            "line": "G1 X14.747 Y119.188 E.00167"
+          }
+        }
+      },
+      {
+        "name": "sternum",
+        "center_mm": [
+          101.08839144395665,
+          83.74504157629485,
+          10.218675610019258
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

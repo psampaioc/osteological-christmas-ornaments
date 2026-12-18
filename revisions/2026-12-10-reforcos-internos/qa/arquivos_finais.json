@@ -1,0 +1,20 @@
+{
+  "infant": {
+    "sha256": "567a8047069873be8ae96de3f0ac9a0cf44352d79c021414ed9a20ce6ae50c57",
+    "vertices": 348288,
+    "matched_ref_samples": 18331,
+    "nearest_error_mm_max": 3.831228690754756e-06,
+    "support_type": "normal(auto)",
+    "enable_support": "1",
+    "has_gcode": true
+  },
+  "adult": {
+    "sha256": "29698155362ccce072479720a833bafaad8594752057ea31298e91b944d1fac6",
+    "vertices": 350381,
+    "matched_ref_samples": 18442,
+    "nearest_error_mm_max": 2.1530133128169565e-06,
+    "support_type": "normal(auto)",
+    "enable_support": "1",
+    "has_gcode": true
+  }
+}

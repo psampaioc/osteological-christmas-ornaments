@@ -1,0 +1,37 @@
+{
+  "project": "revisions/2026-12-09-removable-supports/plates/02_Femur_Clavicula.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "femur.stl | Support interface": {
+      "segments": 14,
+      "path_length_mm_approx": 7.66265861709681,
+      "extruded_filament_mm": 0.23640999999999998
+    },
+    "femur.stl | Support": {
+      "segments": 767,
+      "path_length_mm_approx": 2460.885411376524,
+      "extruded_filament_mm": 92.72018000000007
+    },
+    "femur.stl | Outer wall": {
+      "segments": 6,
+      "path_length_mm_approx": 2.9612312267664453,
+      "extruded_filament_mm": 0.11601
+    },
+    "femur.stl | Gap infill": {
+      "segments": 6,
+      "path_length_mm_approx": 1.485831193676433,
+      "extruded_filament_mm": 0.024519999999999997
+    },
+    "clavicle.stl | Support": {
+      "segments": 586,
+      "path_length_mm_approx": 1804.8264897214347,
+      "extruded_filament_mm": 67.96948999999991
+    },
+    "clavicle.stl | Outer wall": {
+      "segments": 12,
+      "path_length_mm_approx": 3.567183913796657,
+      "extruded_filament_mm": 0.13376000000000002
+    }
+  }
+}

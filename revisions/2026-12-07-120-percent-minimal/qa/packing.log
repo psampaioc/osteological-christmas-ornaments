@@ -1,0 +1,7 @@
+iteration 0 plates 5
+iteration 66 plates 4
+final groups
+1 ['sacrum_ornament', 'calcaneus_ornament', 'sternum_ornament', 'talus_ornament', 'vertebra_L4_ornament']
+2 ['tibia_ornament', 'clavicle_ornament', 'hip_bone_ornament', 'fibula_ornament', 'femur_ornament', 'axis_C2_ornament']
+3 ['mandible_ornament', 'vertebra_T6_ornament', 'adult_cranium_ornament', 'patella_ornament']
+4 ['scapula_ornament', 'rib_1_ornament', 'sphenoid_ornament', 'atlas_C1_ornament']

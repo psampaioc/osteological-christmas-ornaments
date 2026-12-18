@@ -1,0 +1,22 @@
+{
+  "method": "Conservative approximate 0.8-mm thread-core, nominal line width, arcs sampled at 0.08 mm; not physical fit or whole access corridor.",
+  "plates": {
+    "1": [
+      {
+        "name": "cranio_infantil_120_sem_bolinha",
+        "center_mm": [
+          117.92339816445406,
+          76.7271796413585,
+          30.362143303637694
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

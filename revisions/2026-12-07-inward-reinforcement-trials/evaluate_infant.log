@@ -1,0 +1,28 @@
+components 30 negatives 29 positive 1
+cleaned volume 8149.03003126541 watertight True is_volume True elapsed 4.2
+old material removed 4.0495086750524933e-07 elapsed 8.2
+bore/thread intersections [0.0, 2.0131644437627882e-05] elapsed 9.3
+dome outward sampled 1191 elapsed 9.4
+valid rays 1190 elapsed 10.3
+{
+  "source_volume_mm3": 6978.814084149894,
+  "final_volume_mm3": 8149.03003126541,
+  "extra_mm3": 1170.2159471155155,
+  "removed_volume_mm3": 4.0495086750524933e-07,
+  "bore_thread_intersection_mm3": [
+    0.0,
+    2.0131644437627882e-05
+  ],
+  "selected_rays": 1191,
+  "valid_rays": 1190,
+  "old_chord_min_mm": 0.01765758233596737,
+  "new_chord_min_mm": 0.01765758233596737,
+  "old_below_04_count": 33,
+  "new_below_04_count": 5,
+  "external_shift_p95_mm": 0.0,
+  "external_shift_max_mm": 0.0,
+  "external_shift_gt_005_count": 0,
+  "old_p05": 0.4707580061512751,
+  "new_p05": 0.9440760175737435,
+  "note": "Outward radial dome surface sampled along original normals. Positive shift means new surface protrudes; no full exterior or global thickness guarantee."
+}

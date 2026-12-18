@@ -1,0 +1,42 @@
+{
+  "project": "revisions/2026-12-09-removable-supports/plates/01_Cranio_Infantil.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "infant_cranium_13_months.stl | Support interface": {
+      "segments": 52,
+      "path_length_mm_approx": 126.46260247817447,
+      "extruded_filament_mm": 3.90372
+    },
+    "infant_cranium_13_months.stl | Support": {
+      "segments": 550,
+      "path_length_mm_approx": 4080.7520344006825,
+      "extruded_filament_mm": 152.00000999999963
+    },
+    "infant_cranium_13_months.stl | Support transition": {
+      "segments": 9,
+      "path_length_mm_approx": 13.84699999999998,
+      "extruded_filament_mm": 0.42557
+    },
+    "infant_cranium_13_months.stl | Brim": {
+      "segments": 99,
+      "path_length_mm_approx": 25.792075081573312,
+      "extruded_filament_mm": 0.9606299999999998
+    },
+    "infant_cranium_13_months.stl | Outer wall": {
+      "segments": 20,
+      "path_length_mm_approx": 5.5881058092302585,
+      "extruded_filament_mm": 0.19064000000000003
+    },
+    "infant_cranium_13_months.stl | Inner wall": {
+      "segments": 5,
+      "path_length_mm_approx": 1.4115408643513754,
+      "extruded_filament_mm": 0.052599999999999994
+    },
+    "infant_cranium_13_months.stl | Gap infill": {
+      "segments": 2,
+      "path_length_mm_approx": 0.41796856425685935,
+      "extruded_filament_mm": 0.00638
+    }
+  }
+}

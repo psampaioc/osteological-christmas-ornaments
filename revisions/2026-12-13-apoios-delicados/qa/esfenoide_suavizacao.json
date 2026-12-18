@@ -1,0 +1,23 @@
+{
+  "method": "one loop subdivision, displacement relative to exact piecewise linear subdivision capped to 0.15mm, protected all vertices within 7mm of eyelet center, fading to 10mm; smooths source, does not add anatomic information",
+  "input_faces": 38406,
+  "output_faces": 153624,
+  "max_shift_mm": 0.15000000000000316,
+  "p99_shift_mm": 0.15000000000000063,
+  "watertight": true,
+  "is_volume": true,
+  "components": 1,
+  "old_volume": 14213.53311196426,
+  "new_volume": 14204.36142079067,
+  "old_extents": [
+    74.4000015258789,
+    46.5386905670166,
+    36.50615692138672
+  ],
+  "new_extents": [
+    74.34782838821411,
+    46.434337854385376,
+    36.3513905959433
+  ],
+  "fixed_near_eyelet": true
+}

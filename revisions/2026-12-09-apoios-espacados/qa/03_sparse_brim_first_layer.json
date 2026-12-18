@@ -1,0 +1,112 @@
+{
+  "project": "/workspace/scratch/sparse-supports/03_sparse_brim/candidate.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "sphenoid.stl | Support": {
+      "segments": 952,
+      "path_length_mm_approx": 2863.2703533924555,
+      "extruded_filament_mm": 108.3500599999999
+    },
+    "sphenoid.stl | Support interface": {
+      "segments": 70,
+      "path_length_mm_approx": 59.307614885927194,
+      "extruded_filament_mm": 1.8312600000000003
+    },
+    "sphenoid.stl | Outer wall": {
+      "segments": 7,
+      "path_length_mm_approx": 2.3991834253111834,
+      "extruded_filament_mm": 0.09322
+    },
+    "vertebra_T6.stl | Support": {
+      "segments": 461,
+      "path_length_mm_approx": 1591.6821181298728,
+      "extruded_filament_mm": 59.71117999999996
+    },
+    "vertebra_T6.stl | Brim": {
+      "segments": 202,
+      "path_length_mm_approx": 87.51854851961897,
+      "extruded_filament_mm": 3.2597499999999977
+    },
+    "vertebra_T6.stl | Outer wall": {
+      "segments": 18,
+      "path_length_mm_approx": 6.598905251268436,
+      "extruded_filament_mm": 0.24669000000000005
+    },
+    "vertebra_T6.stl | Gap infill": {
+      "segments": 1,
+      "path_length_mm_approx": 0.3592352989337153,
+      "extruded_filament_mm": 0.00252
+    },
+    "axis_C2.stl | Support interface": {
+      "segments": 146,
+      "path_length_mm_approx": 101.28190685651828,
+      "extruded_filament_mm": 3.1427300000000016
+    },
+    "axis_C2.stl | Support": {
+      "segments": 832,
+      "path_length_mm_approx": 2447.1139212426206,
+      "extruded_filament_mm": 92.53794999999997
+    },
+    "axis_C2.stl | Brim": {
+      "segments": 161,
+      "path_length_mm_approx": 63.60085289432417,
+      "extruded_filament_mm": 2.3688199999999995
+    },
+    "axis_C2.stl | Outer wall": {
+      "segments": 24,
+      "path_length_mm_approx": 14.80869781115694,
+      "extruded_filament_mm": 0.5520299999999999
+    },
+    "axis_C2.stl | Gap infill": {
+      "segments": 10,
+      "path_length_mm_approx": 3.6185466327671847,
+      "extruded_filament_mm": 0.15214
+    },
+    "clavicle.stl | Support": {
+      "segments": 667,
+      "path_length_mm_approx": 2019.7400150828098,
+      "extruded_filament_mm": 76.0998099999999
+    },
+    "clavicle.stl | Support interface": {
+      "segments": 44,
+      "path_length_mm_approx": 34.653733393950816,
+      "extruded_filament_mm": 1.0716700000000003
+    },
+    "clavicle.stl | Brim": {
+      "segments": 179,
+      "path_length_mm_approx": 86.59584934260958,
+      "extruded_filament_mm": 3.225429999999998
+    },
+    "clavicle.stl | Outer wall": {
+      "segments": 12,
+      "path_length_mm_approx": 5.373865946388454,
+      "extruded_filament_mm": 0.20262999999999998
+    },
+    "clavicle.stl | Inner wall": {
+      "segments": 5,
+      "path_length_mm_approx": 1.8705323665245808,
+      "extruded_filament_mm": 0.06989999999999999
+    },
+    "femur.stl | Support": {
+      "segments": 705,
+      "path_length_mm_approx": 2797.459480052004,
+      "extruded_filament_mm": 105.07466999999994
+    },
+    "femur.stl | Outer wall": {
+      "segments": 7,
+      "path_length_mm_approx": 5.253073179937526,
+      "extruded_filament_mm": 0.20647
+    },
+    "femur.stl | Inner wall": {
+      "segments": 6,
+      "path_length_mm_approx": 2.5131377077421657,
+      "extruded_filament_mm": 0.09946
+    },
+    "femur.stl | Gap infill": {
+      "segments": 5,
+      "path_length_mm_approx": 0.5389686606849308,
+      "extruded_filament_mm": 0.00734
+    }
+  }
+}

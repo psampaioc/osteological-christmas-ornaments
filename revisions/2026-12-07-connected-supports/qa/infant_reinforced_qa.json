@@ -1,0 +1,254 @@
+{
+  "source_sha256": "c618e2395eb06b18e5d8b1421202f77d12c19d515d9bb00a212a18336ed49bff",
+  "baseline_volume_mm3": 12281.431081488887,
+  "result_volume_mm3": 12304.701540116555,
+  "added_mm3": 23.27045862766863,
+  "source_material_removed_mm3": -8.886478604826682e-08,
+  "source_extents_mm": [
+    44.238813400268555,
+    67.95080947875977,
+    64.39507675170898
+  ],
+  "result_extents_mm": [
+    44.238813400268555,
+    67.95080947875977,
+    64.39507675170898
+  ],
+  "bore_thread_obstruction_mm3": [
+    0.0,
+    0.0
+  ],
+  "joints": [
+    {
+      "name": "jaw_left",
+      "endpoint_main_mm": [
+        -13.35099678,
+        -9.14532776,
+        7.37765121
+      ],
+      "endpoint_other_mm": [
+        -14.15099678,
+        -10.74532776,
+        8.17765121
+      ],
+      "radius_mm": 1.25,
+      "overlap_with_prior_mm3": 14.473496743114147,
+      "total_joint_mm3": 17.484003922977095
+    },
+    {
+      "name": "jaw_right",
+      "endpoint_main_mm": [
+        13.04900322,
+        -9.14532776,
+        6.57765121
+      ],
+      "endpoint_other_mm": [
+        13.04900322,
+        -10.74532776,
+        6.57765121
+      ],
+      "radius_mm": 1.25,
+      "overlap_with_prior_mm3": 13.003093211953336,
+      "total_joint_mm3": 15.726126906278878
+    },
+    {
+      "name": "posterior_base_left",
+      "endpoint_main_mm": [
+        -8.15099678,
+        -16.74532776,
+        -11.02234879
+      ],
+      "endpoint_other_mm": [
+        -8.15099678,
+        -16.74532776,
+        -12.22234879
+      ],
+      "radius_mm": 1.1,
+      "overlap_with_prior_mm3": 5.924254818109424,
+      "total_joint_mm3": 9.929488377220052
+    },
+    {
+      "name": "posterior_base_right",
+      "endpoint_main_mm": [
+        6.64900322,
+        -16.74532776,
+        -12.22234879
+      ],
+      "endpoint_other_mm": [
+        6.64900322,
+        -16.74532776,
+        -13.02234879
+      ],
+      "radius_mm": 1.1,
+      "overlap_with_prior_mm3": 5.477836463070854,
+      "total_joint_mm3": 8.415202263288355
+    },
+    {
+      "name": "spine_left",
+      "endpoint_main_mm": [
+        -4.95099678,
+        -19.14532776,
+        -1.02234879
+      ],
+      "endpoint_other_mm": [
+        -4.15099678,
+        -20.34532776,
+        -0.62234879
+      ],
+      "radius_mm": 1.2,
+      "overlap_with_prior_mm3": 11.928689715884103,
+      "total_joint_mm3": 13.736227803348593
+    },
+    {
+      "name": "spine_right",
+      "endpoint_main_mm": [
+        4.64900322,
+        -16.34532776,
+        -1.82234879
+      ],
+      "endpoint_other_mm": [
+        3.44900322,
+        -20.34532776,
+        -1.02234879
+      ],
+      "radius_mm": 1.2,
+      "overlap_with_prior_mm3": 21.87308991205099,
+      "total_joint_mm3": 26.150151614942672
+    },
+    {
+      "name": "cranial_shell_left",
+      "endpoint_main_mm": [
+        -8.55099678,
+        27.65467224,
+        -7.82234879
+      ],
+      "endpoint_other_mm": [
+        -7.75099678,
+        28.45467224,
+        -6.62234879
+      ],
+      "radius_mm": 1.0,
+      "overlap_with_prior_mm3": 4.697297326705915,
+      "total_joint_mm3": 9.207016050726159
+    }
+  ],
+  "integrity": {
+    "vertices": 349792,
+    "faces": 700248,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 12304.701540116555,
+    "surface_area_mm2": 21426.570545120103,
+    "extents_mm": [
+      44.238813400268555,
+      67.95080947875977,
+      64.39507675170898
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "thread_balance": {
+    "model": "0.4\u20130.8 mm flexible thread, contact on top of inner bore; no rigid branch",
+    "thread_diameter_mm": [
+      0.4,
+      0.8
+    ],
+    "contact_variations_x_mm": [
+      -0.1,
+      0.0,
+      0.1
+    ],
+    "contact_variations_z_mm": [
+      -0.4,
+      0.0,
+      0.4
+    ],
+    "infill_fractions": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "mass_cases": [
+      {
+        "infill_fraction": 0.1,
+        "shell_equivalent_volume_mm3": 12304.701540116555,
+        "infill_equivalent_volume_mm3": 0.0,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 15.25782990974453,
+        "estimated_center_of_mass_mm": [
+          -0.10613027196890606,
+          2.226333930546851,
+          -1.4091654057089622
+        ]
+      },
+      {
+        "infill_fraction": 0.2,
+        "shell_equivalent_volume_mm3": 12304.701540116555,
+        "infill_equivalent_volume_mm3": 0.0,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 15.25782990974453,
+        "estimated_center_of_mass_mm": [
+          -0.10613027196890606,
+          2.226333930546851,
+          -1.4091654057089622
+        ]
+      },
+      {
+        "infill_fraction": 0.3,
+        "shell_equivalent_volume_mm3": 12304.701540116555,
+        "infill_equivalent_volume_mm3": 0.0,
+        "estimated_mass_g_at_PLA_1.24_g_cm3": 15.25782990974453,
+        "estimated_center_of_mass_mm": [
+          -0.10613027196890606,
+          2.226333930546851,
+          -1.4091654057089622
+        ]
+      }
+    ],
+    "nominal_contact_point_mm": [
+      4.128955810546875,
+      32.755480000000006,
+      -6.010207305908204
+    ],
+    "nominal_center_of_mass_mm": [
+      -0.10613027196890606,
+      2.226333930546851,
+      -1.4091654057089622
+    ],
+    "nominal_initial_3d_rotation_deg": 11.576061815748842,
+    "max_3d_rotation_deg": 12.233819380756218,
+    "max_long_axis_inclination_deg": 8.08318089635378,
+    "minimum_initial_vertical_drop_mm": 30.52413350655977,
+    "scenarios": 27,
+    "equilibrium_transform_4x4": [
+      [
+        -0.9796591744830906,
+        0.155091761325324,
+        0.1273359627918135,
+        3.859135699004175
+      ],
+      [
+        0.13590098216384705,
+        0.9796591744830906,
+        -0.1476442511512422,
+        -0.7822282035063708
+      ],
+      [
+        -0.1476442511512422,
+        -0.1273359627918135,
+        -0.9808092208385231,
+        -7.124506879501272
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "assumptions": "Single flexible-thread support at inner upper bore; \u00b10.1 mm lateral, \u00b10.4 mm through-hole contact; shell-equivalent + 10\u201330% infill; no friction, knot, supports, or material distortion modelled."
+  },
+  "elapsed_seconds": 12.64
+}

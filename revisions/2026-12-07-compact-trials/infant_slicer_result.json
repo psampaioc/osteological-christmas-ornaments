@@ -1,0 +1,140 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 811.3125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 3.818380117416382,
+                "Bridge": 6.372859477996826,
+                "Brim": 100.6460952758789,
+                "Custom": 377.5950927734375,
+                "Flush": 28.0,
+                "Gap infill": 1.6424463987350464,
+                "Inner wall": 1389.5172119140625,
+                "Internal solid infill": 57.87863540649414,
+                "Outer wall": 2649.417236328125,
+                "Overhang wall": 54.56002426147461,
+                "Sparse infill": 2.725489377975464,
+                "Support": 4548.67724609375,
+                "Support interface": 27.738677978515625,
+                "Top surface": 5.00380277633667,
+                "Travel": 2780.609619140625,
+                "Undefined": 2762.172607421875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 19.7208251953125,
+                    "total_used_g": 19.7208251953125
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 11601.1171875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 36.893802642822266,
+                        "height": 38.07944107055664,
+                        "width": 53.681884765625,
+                        "x": 74.76081085205078,
+                        "y": 101.67732238769531,
+                        "z": 4.721677271390945e-09
+                    },
+                    "id": 5,
+                    "name": "lower.stl",
+                    "triangle_count": 518784
+                },
+                {
+                    "bbox": {
+                        "depth": 40.24196243286133,
+                        "height": 19.26289939880371,
+                        "width": 51.129722595214844,
+                        "x": 79.06249237060547,
+                        "y": 39.36452102661133,
+                        "z": -3.0761704294945957e-09
+                    },
+                    "id": 9,
+                    "name": "upper_with_eyelet.stl",
+                    "triangle_count": 184334
+                },
+                {
+                    "bbox": {
+                        "depth": 17.677671432495117,
+                        "height": 2.0,
+                        "width": 17.677669525146484,
+                        "x": 48.64337158203125,
+                        "y": 79.9150390625,
+                        "z": 0.0
+                    },
+                    "id": 13,
+                    "name": "micro_eyelet_5mm_v41_coupon.stl",
+                    "triangle_count": 30068
+                }
+            ],
+            "times": {
+                "conflict_check_time": 370,
+                "detect_overhangs_time": 385,
+                "export_gcode_time": 5859,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 41923,
+                "infill_generate_time": 90,
+                "infill_time": 3012,
+                "ironing_time": 0,
+                "make_perimeters_time": 13708,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 59,
+                "prepare_infill_time": 2922,
+                "region_split_time": 3,
+                "skirt_brim_time": 64,
+                "slice_layers_time": 2638,
+                "sliced_time": 65565,
+                "sliced_time_with_cache": 5923,
+                "support_detect_time": 8846,
+                "support_interface_time": 28,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2094,
+                "support_tree_generate_time": 52495,
+                "toolpath_time": 167,
+                "wall_time": 11067,
+                "wipe_tower_time": 14
+            },
+            "total_predication": 12016.275390625,
+            "triangle_count": 733186,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 5300,
+        "export_slicedata_time": 0,
+        "export_time": 5302,
+        "import_time": 3885,
+        "load_slicedata_time": 0,
+        "prepare_time": 4005
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 4
+}

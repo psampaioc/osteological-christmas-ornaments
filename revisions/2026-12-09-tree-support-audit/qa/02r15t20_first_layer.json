@@ -1,0 +1,57 @@
+{
+  "project": "/workspace/scratch/tree-support-audit/02r15t20/sanitized.3mf",
+  "first_layer_z_mm": 0.2,
+  "notes": "G-code first layer. Length uses arc endpoints as straight chords. Presence or magnitude does not prove bed adhesion.",
+  "features": {
+    "femur.stl | Support": {
+      "segments": 729,
+      "path_length_mm_approx": 2142.828091743528,
+      "extruded_filament_mm": 80.68263
+    },
+    "femur.stl | Brim": {
+      "segments": 55,
+      "path_length_mm_approx": 19.304390275110755,
+      "extruded_filament_mm": 0.7190199999999999
+    },
+    "femur.stl | Outer wall": {
+      "segments": 12,
+      "path_length_mm_approx": 5.876616178886549,
+      "extruded_filament_mm": 0.22958
+    },
+    "femur.stl | Inner wall": {
+      "segments": 6,
+      "path_length_mm_approx": 2.512680199557819,
+      "extruded_filament_mm": 0.09946
+    },
+    "femur.stl | Gap infill": {
+      "segments": 5,
+      "path_length_mm_approx": 0.5404156572299363,
+      "extruded_filament_mm": 0.00735
+    },
+    "clavicle.stl | Support interface": {
+      "segments": 37,
+      "path_length_mm_approx": 28.109777049622434,
+      "extruded_filament_mm": 0.8798599999999999
+    },
+    "clavicle.stl | Support": {
+      "segments": 644,
+      "path_length_mm_approx": 1601.8775387872768,
+      "extruded_filament_mm": 60.57171000000004
+    },
+    "clavicle.stl | Brim": {
+      "segments": 154,
+      "path_length_mm_approx": 52.62125946943447,
+      "extruded_filament_mm": 1.9599100000000014
+    },
+    "clavicle.stl | Inner wall": {
+      "segments": 5,
+      "path_length_mm_approx": 1.870532366524571,
+      "extruded_filament_mm": 0.06989999999999999
+    },
+    "clavicle.stl | Outer wall": {
+      "segments": 13,
+      "path_length_mm_approx": 5.351470046874504,
+      "extruded_filament_mm": 0.20169999999999993
+    }
+  }
+}

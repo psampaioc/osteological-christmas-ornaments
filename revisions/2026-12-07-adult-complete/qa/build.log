@@ -1,0 +1,82 @@
+{
+  "source_cranium_sha256": "cbd75bace69d687d5cddf2fb9550818614ad277c692351ed747eaca426d487c5",
+  "source_mandible_sha256": "8095c784bf179f4daf4d979952840a12dfc2f150c5ae2901e2a682214e373e6f",
+  "base_ornament_sha256": "61e2562dddd4babd9c5d968159e347f5a1c5be34f47d2c2bf5a98096f7029072",
+  "rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0
+    ]
+  ],
+  "scale_factor_from_common_source": 0.35108890125341913,
+  "origin_source_mm": [
+    250.41658660913453,
+    207.90700352988225,
+    1786.4783647463978
+  ],
+  "separate_jaw_eyelet_used": false,
+  "connectors": [
+    {
+      "name": "left",
+      "center_mm": [
+        -20.1,
+        -14.325,
+        5.58
+      ],
+      "diameter_mm": 3.6,
+      "skull_intersection_mm3": 8.777805963659285,
+      "jaw_intersection_mm3": 7.849511230984366
+    },
+    {
+      "name": "right",
+      "center_mm": [
+        15.69,
+        -16.85,
+        4.34
+      ],
+      "diameter_mm": 3.6,
+      "skull_intersection_mm3": 8.9954415484697,
+      "jaw_intersection_mm3": 6.673620691220907
+    }
+  ],
+  "result_integrity": {
+    "vertices": 350517,
+    "faces": 701302,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 30770.715594646248,
+    "surface_area_mm2": 25104.616027297692,
+    "extents_mm": [
+      48.33714485168457,
+      82.11737823486328,
+      72.0
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "thread_probe_intersections_mm3": [
+    0.0,
+    0.0
+  ],
+  "eyelet_center_mm": [
+    -0.1954232936522912,
+    29.23716,
+    1.1150793550968647
+  ],
+  "stl_sha256": "b53511b0a87af3c7f750da69ea78d9f36863f67bb9d21faefaa5effceac50f63"
+}

@@ -1,0 +1,114 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 755.19921875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 18.64406967163086,
+                "Brim": 1.9863736629486084,
+                "Custom": 407.7066650390625,
+                "Flush": 28.0,
+                "Gap infill": 1893.1134033203125,
+                "Inner wall": 2191.048828125,
+                "Internal solid infill": 269.3809814453125,
+                "Outer wall": 5336.24267578125,
+                "Overhang wall": 44.09811782836914,
+                "Sparse infill": 1.7508444786071777,
+                "Support": 2405.0556640625,
+                "Support interface": 245.9536590576172,
+                "Support transition": 16.372257232666016,
+                "Top surface": 25.030303955078125,
+                "Travel": 3308.715576171875,
+                "Undefined": 3290.297607421875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 24.662118911743164,
+                    "total_used_g": 24.662118911743164
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 15729.94921875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 60.33955383300781,
+                        "height": 88.52080535888672,
+                        "width": 83.61347198486328,
+                        "x": 48.22562789916992,
+                        "y": 59.810951232910156,
+                        "z": -13.664520263671875
+                    },
+                    "id": 5,
+                    "name": "infant_cranium_13_months.stl",
+                    "triangle_count": 695544
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 604,
+                "export_gcode_time": 7607,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 13624,
+                "infill_generate_time": 461,
+                "infill_time": 3908,
+                "ironing_time": 0,
+                "make_perimeters_time": 18792,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 36,
+                "prepare_infill_time": 3446,
+                "region_split_time": 7,
+                "skirt_brim_time": 5,
+                "slice_layers_time": 2990,
+                "sliced_time": 45470,
+                "sliced_time_with_cache": 7612,
+                "support_detect_time": 7843,
+                "support_interface_time": 73,
+                "support_normal_generate_time": 5090,
+                "support_toolpath_time": 618,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 854,
+                "wall_time": 15795,
+                "wipe_tower_time": 33
+            },
+            "total_predication": 16175.2373046875,
+            "triangle_count": 695544,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 5225,
+        "export_slicedata_time": 0,
+        "export_time": 5227,
+        "import_time": 2544,
+        "load_slicedata_time": 0,
+        "prepare_time": 2610
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 3
+}

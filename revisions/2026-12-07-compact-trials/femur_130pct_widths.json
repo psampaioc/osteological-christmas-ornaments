@@ -1,0 +1,135 @@
+{
+  "plate_1.gcode": {
+    "Support": {
+      "segments": 13437,
+      "e_mm": 354.019,
+      "minimum": 0.42,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Outer wall": {
+      "segments": 19571,
+      "e_mm": 345.005,
+      "minimum": 0.419982,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Brim": {
+      "segments": 429,
+      "e_mm": 12.255,
+      "minimum": 0.5,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Inner wall": {
+      "segments": 29812,
+      "e_mm": 685.174,
+      "minimum": 0.413992,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Bottom surface": {
+      "segments": 46,
+      "e_mm": 3.664,
+      "minimum": 0.50842,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Overhang wall": {
+      "segments": 1158,
+      "e_mm": 12.622,
+      "minimum": 0.412266,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Internal solid infill": {
+      "segments": 8152,
+      "e_mm": 122.348,
+      "minimum": 0.261398,
+      "lt_04_segments": 909,
+      "lt_04_e_mm": 15.661,
+      "examples": [
+        {
+          "width": 0.396803,
+          "move": "G3 X91.812 Y66.398 I1.555 J6.134 E.0118"
+        },
+        {
+          "width": 0.376969,
+          "move": "G1 X91.719 Y66.108 E.00105"
+        }
+      ]
+    },
+    "Support interface": {
+      "segments": 1362,
+      "e_mm": 24.993,
+      "minimum": 0.42,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Sparse infill": {
+      "segments": 6700,
+      "e_mm": 234.492,
+      "minimum": 0.45,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Bridge": {
+      "segments": 270,
+      "e_mm": 16.502,
+      "minimum": 0.40171,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    },
+    "Floating vertical shell": {
+      "segments": 6997,
+      "e_mm": 90.628,
+      "minimum": 0.284779,
+      "lt_04_segments": 1218,
+      "lt_04_e_mm": 20.896,
+      "examples": [
+        {
+          "width": 0.383663,
+          "move": "G1 X95.976 Y67.823 E.05472"
+        },
+        {
+          "width": 0.383663,
+          "move": "G1 X95.948 Y67.961 E.00246"
+        }
+      ]
+    },
+    "Gap infill": {
+      "segments": 20,
+      "e_mm": 0.035,
+      "minimum": 0.0846435,
+      "lt_04_segments": 20,
+      "lt_04_e_mm": 0.035,
+      "examples": [
+        {
+          "width": 0.200464,
+          "move": "G1 X96.722 Y68.736 E.00312"
+        },
+        {
+          "width": 0.0846435,
+          "move": "G1 X90.597 Y69.332 E.00018"
+        }
+      ]
+    },
+    "Top surface": {
+      "segments": 39,
+      "e_mm": 3.861,
+      "minimum": 0.42,
+      "lt_04_segments": 0,
+      "lt_04_e_mm": 0.0,
+      "examples": []
+    }
+  }
+}

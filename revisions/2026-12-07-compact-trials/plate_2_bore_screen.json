@@ -1,0 +1,97 @@
+{
+  "method": "plate-local coordinates; coarse extrusion centerline screen, radial < 0.65 mm, axial < 0.8 mm; G2/G3 sampled along arcs; no nozzle width, no physical testing",
+  "plates": {
+    "1": [
+      {
+        "name": "mandible",
+        "center_mm": [
+          58.15307475041503,
+          44.092537337852676,
+          20.84472416357437
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "vertebra_T6",
+        "center_mm": [
+          116.06109320223668,
+          49.06129825364303,
+          25.359099527994793
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "sphenoid",
+        "center_mm": [
+          130.5186937911035,
+          96.71457264963321,
+          15.402647686964274
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "sternum",
+        "center_mm": [
+          31.951185559514734,
+          164.76171003827352,
+          8.515561932736997
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "femur",
+        "center_mm": [
+          93.66294578561268,
+          111.8642007984363,
+          4.34361115611142
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      },
+      {
+        "name": "clavicle",
+        "center_mm": [
+          58.37139841173919,
+          120.60174632598168,
+          10.014128703336182
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "hits": {},
+        "examples": {}
+      }
+    ]
+  }
+}

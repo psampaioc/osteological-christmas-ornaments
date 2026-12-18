@@ -1,0 +1,55 @@
+{
+  "description": "Boolean difference final reinforced mesh minus previous two-connector version. Positive components over 0.001 mm3 to ignore tiny negative numerical residue; verify side location without treating all rendered capsule as externally visible.",
+  "added_total_volume_mm3": 15.376247747346023,
+  "major_component_count": 2,
+  "major_bounds_mm": {
+    "min": [
+      11.14483642578125,
+      -30.244550704956055,
+      4.541196823120117
+    ],
+    "max": [
+      17.807788848876953,
+      -22.32846450805664,
+      12.147181510925293
+    ]
+  },
+  "centerline_endpoints_mm": [
+    [
+      16.28605156,
+      -23.63021851,
+      5.43601151
+    ],
+    [
+      12.68605156,
+      -29.03021851,
+      10.83601151
+    ]
+  ],
+  "capsule_nominal_diameter_mm": 3.0,
+  "left_and_right_previous_connectors": [
+    {
+      "name": "left",
+      "center_mm": [
+        -20.1,
+        -14.325,
+        5.58
+      ],
+      "diameter_mm": 3.6,
+      "skull_intersection_mm3": 8.777805963659285,
+      "jaw_intersection_mm3": 7.849511230984366
+    },
+    {
+      "name": "right",
+      "center_mm": [
+        15.69,
+        -16.85,
+        4.34
+      ],
+      "diameter_mm": 3.6,
+      "skull_intersection_mm3": 8.9954415484697,
+      "jaw_intersection_mm3": 6.673620691220907
+    }
+  ],
+  "image": "revisions/2026-12-08-jaw-visual-review/renders/mandibula_comparacao_raiox.png"
+}

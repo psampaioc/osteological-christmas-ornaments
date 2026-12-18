@@ -1,0 +1,52 @@
+{
+  "01_Plate_120_Trial.3mf": {
+    "bytes": 25435189,
+    "sha256": "6b8c9d2d119d338166650602f39a9baa9df69d19863bc794fc22f6025bbe6d24",
+    "gcode_sha256": "c3dbee890e5a25cae66dc5051927f131ad5d1cb8aa255ea3cda10ed7a9d05f9f",
+    "bed": "Textured PEI Plate",
+    "nozzle": [
+      "0.4"
+    ],
+    "layer_height": "0.12"
+  },
+  "02_Plate_120_Trial.3mf": {
+    "bytes": 25788028,
+    "sha256": "cb4e916ef527466867bc6424bdec6f18b6d295fe707f78751a4075ebff564fef",
+    "gcode_sha256": "05b75ea0e4f5131d0fb1c251aa43335286d8118405b31274be12b9943b0b1741",
+    "bed": "Textured PEI Plate",
+    "nozzle": [
+      "0.4"
+    ],
+    "layer_height": "0.12"
+  },
+  "03_Plate_120_Trial.3mf": {
+    "bytes": 30736355,
+    "sha256": "94c119620cd4cbb172e3a2303f1a7f4b2934eb124c0536abc7a0baa6450be0f1",
+    "gcode_sha256": "4fdcee80ff9114649fe701f729479b155242981355d114be0fa21cf83c3f40ba",
+    "bed": "Textured PEI Plate",
+    "nozzle": [
+      "0.4"
+    ],
+    "layer_height": "0.12"
+  },
+  "04_Plate_120_Trial.3mf": {
+    "bytes": 17309367,
+    "sha256": "cadfb3a0def97bced2949d86e8c8d6fd53214243d213bd7f0959b38bc3f1f363",
+    "gcode_sha256": "6c2c7c854c4b7fccc133c5fd382dcacf706604059726da604003c0ef63c96e8e",
+    "bed": "Textured PEI Plate",
+    "nozzle": [
+      "0.4"
+    ],
+    "layer_height": "0.12"
+  },
+  "05_Infant_120_Trial.3mf": {
+    "bytes": 22527144,
+    "sha256": "1d0de6aae38e5290d68218ff068d6f4536fafee51eb20655bf3e6dfe12a1b365",
+    "gcode_sha256": "ab85be59c2de3687df6d65d7fa005f6efb39666285d69058388006472ed0e117",
+    "bed": "Textured PEI Plate",
+    "nozzle": [
+      "0.4"
+    ],
+    "layer_height": "0.12"
+  }
+}

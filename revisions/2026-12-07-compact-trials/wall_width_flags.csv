@@ -1,0 +1,27 @@
+project,object,feature,minimum_nominal_width_mm,segments_under_0_4mm,filament_mm_in_under_0_4_segments
+plate_1,sacrum_ornament.stl,Outer wall,0.373712,2,0.0016
+plate_1,adult_cranium_ornament.stl,Outer wall,0.325822,272,1.9638
+plate_1,adult_cranium_ornament.stl,Inner wall,0.312032,450,5.2098
+plate_1,fibula_ornament.stl,Outer wall,0.392592,4,0.0341
+plate_1,adult_cranium_ornament.stl,Overhang wall,0.344443,7,0.0048
+plate_1,fibula_ornament.stl,Overhang wall,0.392762,2,0.0248
+plate_1,fibula_ornament.stl,Inner wall,0.348612,11,0.1011
+plate_1,scapula_ornament.stl,Inner wall,0.315892,180,1.9252
+plate_1,sacrum_ornament.stl,Inner wall,0.339502,26,0.0339
+plate_1,sacrum_ornament.stl,Overhang wall,0.366288,2,0.0022
+plate_2,sphenoid_ornament.stl,Outer wall,0.346712,8,0.005
+plate_2,mandible_ornament.stl,Inner wall,0.335312,27,0.2838
+plate_2,femur_ornament.stl,Inner wall,0.339652,41,0.5612
+plate_2,sphenoid_ornament.stl,Overhang wall,0.375452,2,0.0002
+plate_2,sphenoid_ornament.stl,Inner wall,0.348832,10,0.0824
+plate_2,vertebra_T6_ornament.stl,Inner wall,0.398882,1,0.0004
+plate_3,hip_bone_ornament.stl,Inner wall,0.374646,7,0.0635
+plate_3,axis_C2_ornament.stl,Inner wall,0.327437,3,0.0007
+plate_3,axis_C2_ornament.stl,Overhang wall,0.323925,3,0.0034
+plate_3,vertebra_L4_ornament.stl,Inner wall,0.355332,9,0.0604
+infant,upper_with_eyelet.stl,Outer wall,0.370872,206,1.9984
+infant,upper_with_eyelet.stl,Inner wall,0.323932,112,1.302
+infant,lower.stl,Outer wall,0.204172,579,4.5159
+infant,lower.stl,Inner wall,0.338932,55,0.4056
+infant,lower.stl,Overhang wall,0.215477,35,0.0125
+femur,femur_ornament.stl,Inner wall,0.339342,40,0.5593

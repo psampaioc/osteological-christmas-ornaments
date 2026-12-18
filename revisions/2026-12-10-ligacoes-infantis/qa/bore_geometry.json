@@ -1,0 +1,34 @@
+{
+  "center_source_mm": [
+    4.128955810546875,
+    32.185480000000005,
+    -6.010207305908204
+  ],
+  "method": "Intersection with local cylindrical probes; does not establish full access or physical fit.",
+  "results": {
+    "baseline": [
+      {
+        "radius_mm": 0.995,
+        "length_mm": 4.35,
+        "intersection_mm3": 0
+      },
+      {
+        "radius_mm": 0.4,
+        "length_mm": 20,
+        "intersection_mm3": 0.2320658180316276
+      }
+    ],
+    "candidate": [
+      {
+        "radius_mm": 0.995,
+        "length_mm": 4.35,
+        "intersection_mm3": 0
+      },
+      {
+        "radius_mm": 0.4,
+        "length_mm": 20,
+        "intersection_mm3": 0.23206554718403435
+      }
+    ]
+  }
+}

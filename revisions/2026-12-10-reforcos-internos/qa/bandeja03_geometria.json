@@ -1,0 +1,39 @@
+[
+  {
+    "name": "femur.stl",
+    "watertight": true,
+    "is_volume": true,
+    "components": 1,
+    "other_parts": []
+  },
+  {
+    "name": "clavicle.stl",
+    "watertight": true,
+    "is_volume": true,
+    "components": 1,
+    "other_parts": []
+  },
+  {
+    "name": "axis_C2.stl",
+    "watertight": true,
+    "is_volume": true,
+    "components": 1,
+    "other_parts": [
+      "support_blocker"
+    ]
+  },
+  {
+    "name": "vertebra_T6.stl",
+    "watertight": true,
+    "is_volume": true,
+    "components": 1,
+    "other_parts": []
+  },
+  {
+    "name": "sphenoid.stl",
+    "watertight": true,
+    "is_volume": true,
+    "components": 1,
+    "other_parts": []
+  }
+]

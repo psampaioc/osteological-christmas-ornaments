@@ -1,0 +1,39 @@
+{
+  "scale": 0.6047323408187054,
+  "orientation": "new (Y,Z,X) -> ornament (X,Y,Z), then center of mass at origin",
+  "bone_bounds": [
+    [
+      -33.86320147756928,
+      -19.187900576855522,
+      -21.946382199388108
+    ],
+    [
+      40.53679852243073,
+      21.28078771686966,
+      27.50065880936433
+    ]
+  ],
+  "bone_extents": [
+    74.4,
+    40.46868829372518,
+    49.447041008752436
+  ],
+  "root": [
+    0.0,
+    7.024268039299827,
+    1.0
+  ],
+  "eyelet_center": [
+    0.0,
+    8.824268039299827,
+    1.0
+  ],
+  "eyelet_outer_diameter_mm": 5.0,
+  "eyelet_bore_diameter_mm": 2.0,
+  "bone_eyelet_intersection_mm3": 3.0504426401157225,
+  "bone_bore_intersection_mm3": 0.0,
+  "local_vertical_chord_mm": 12.996469178291925,
+  "mesh_faces": 88672,
+  "mesh_watertight": true,
+  "mesh_components": 1
+}

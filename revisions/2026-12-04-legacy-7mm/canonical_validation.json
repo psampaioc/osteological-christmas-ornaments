@@ -1,0 +1,16 @@
+{
+  "outer_diameter_mm": 7.0,
+  "inner_diameter_mm": 4.0,
+  "wall_mm": 1.5,
+  "extrusion_mm": 2.8,
+  "clear_opening_mm": 2.5,
+  "gap_mid_angle_deg": 316.6582417727776,
+  "root_embed_mm": 3.0,
+  "exposed_stem_mm": 0.75,
+  "upper_arc_continuous": true,
+  "branch_2mm_insertion_path_intersection_area_mm2": 0.0,
+  "hook_watertight": true,
+  "hook_components": 1,
+  "coupon_watertight": true,
+  "coupon_components": 1
+}

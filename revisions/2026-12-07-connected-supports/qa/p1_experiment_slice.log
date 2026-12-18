@@ -1,0 +1,11 @@
+[2026-12-07 16:47:57.965994] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 34, 33 
+[2026-12-07 16:47:57.966146] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 34, 33 
+[2026-12-07 16:47:58.012099] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 32, 31 
+[2026-12-07 16:47:58.012248] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 32, 31 
+[2026-12-07 16:47:58.213424] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 33, 32 
+[2026-12-07 16:47:58.213509] [0x00007fc771e306c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 33, 32 
+[2026-12-07 16:47:59.453930] [0x00007fc7662f96c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 47, 46 
+[2026-12-07 16:47:59.454020] [0x00007fc7662f96c0] [error]   [FillFloatingConcentric.cpp:433 operator()] ZFiller: both point in subject : 1, 2, 47, 46 
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[2026-12-07 16:51:47.916955] [0x00007fc771e306c0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65544, description: Wayland: Failed to connect to display
+[2026-12-07 16:51:47.917084] [0x00007fc771e306c0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65544

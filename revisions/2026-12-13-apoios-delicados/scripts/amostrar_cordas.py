@@ -1,0 +1,4 @@
+import sys,json
+from pathlib import Path
+import numpy as np,trimesh
+m=trimesh.load_mesh(sys.argv[1]);N=5000;point,face=trimesh.sample.sample_surface(m,N,seed=np.random.default_rng(20261209));norm=m.face_normals[face];org=point-norm*.002;loc,ids,_=m.ray.intersects_location(org,-norm,multiple_hits=True);dist=np.einsum('ij,ij->i',loc-org[ids],-norm[ids]);d=np.full(N,np.inf);valid=(dist>.003)&(dist<max(m.extents)*1.05);np.minimum.at(d,ids[valid],dist[valid]);d+=.002;ok=np.isfinite(d);small=ok&(d<.4);res={'samples':N,'valid_rays':int(ok.sum()),'below_0_4_mm':int(small.sum()),'quantiles_mm':{str(k):float(np.quantile(d[ok],k)) for k in [0,.001,.01,.05,.5]},'method':'surface-area random samples, inward normal chords, not true min wall thickness; different triangulation means independent samples, not paired.'};Path(sys.argv[2]).write_text(json.dumps(res,indent=2));print(sys.argv[1],json.dumps(res))

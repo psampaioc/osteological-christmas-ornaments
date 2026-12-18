@@ -1,0 +1,51 @@
+jaw_left length 1.96 overlap 14.473
+jaw_right length 1.6 overlap 13.003
+posterior_base_left length 1.2 overlap 5.924
+posterior_base_right length 0.8 overlap 5.478
+spine_left length 1.5 overlap 11.929
+spine_right length 4.25 overlap 21.873
+cranial_shell_left length 1.65 overlap 4.697
+union 700248 1 True
+/workspace/osteological-christmas-ornaments/.venv/lib/python3.12/site-packages/trimesh/triangles.py:302: RuntimeWarning: invalid value encountered in divide
+  center_mass = integrated[1:4] / volume
+{
+  "source_sha256": "c618e2395eb06b18e5d8b1421202f77d12c19d515d9bb00a212a18336ed49bff",
+  "baseline_volume_mm3": 12281.431081488887,
+  "result_volume_mm3": 12304.701540116555,
+  "added_mm3": 23.27045862766863,
+  "source_material_removed_mm3": -8.886478604826682e-08,
+  "source_extents_mm": [
+    44.238813400268555,
+    67.95080947875977,
+    64.39507675170898
+  ],
+  "result_extents_mm": [
+    44.238813400268555,
+    67.95080947875977,
+    64.39507675170898
+  ],
+  "bore_thread_obstruction_mm3": [
+    0.0,
+    0.0
+  ],
+  "integrity": {
+    "vertices": 349792,
+    "faces": 700248,
+    "finite_vertices": true,
+    "watertight": true,
+    "winding_consistent": true,
+    "is_volume": true,
+    "components": 1,
+    "volume_mm3": 12304.701540116555,
+    "surface_area_mm2": 21426.570545120103,
+    "extents_mm": [
+      44.238813400268555,
+      67.95080947875977,
+      64.39507675170898
+    ],
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "non_two_face_edges": 0
+  },
+  "elapsed_seconds": 12.64
+}

@@ -1,0 +1,111 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.11999999731779099,
+    "peak_rss_mb": 958.8515625,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 6.273575782775879,
+                "Custom": 377.2887878417969,
+                "Flush": 28.0,
+                "Gap infill": 2.035754442214966,
+                "Inner wall": 2709.158203125,
+                "Internal solid infill": 160.91867065429688,
+                "Outer wall": 3745.22216796875,
+                "Overhang wall": 82.03996276855469,
+                "Support": 6070.95458984375,
+                "Support interface": 77.15326690673828,
+                "Top surface": 8.262434005737305,
+                "Travel": 4646.234375,
+                "Undefined": 4628.12890625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFL99",
+                    "id": 1,
+                    "main_used_g": 27.962879180908203,
+                    "total_used_g": 27.962879180908203
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 17480.498046875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 64.39508056640625,
+                        "height": 67.9508056640625,
+                        "width": 44.23881530761719,
+                        "x": 67.8805923461914,
+                        "y": 57.80168914794922,
+                        "z": -3.20312523172106e-08
+                    },
+                    "id": 5,
+                    "name": "infant_scaled120_minimal_core_clear_trial.stl",
+                    "triangle_count": 695968
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 405,
+                "export_gcode_time": 6631,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 33150,
+                "infill_generate_time": 76,
+                "infill_time": 1745,
+                "ironing_time": 0,
+                "make_perimeters_time": 7945,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 17,
+                "prepare_infill_time": 1669,
+                "region_split_time": 2,
+                "skirt_brim_time": 11,
+                "slice_layers_time": 1144,
+                "sliced_time": 50139,
+                "sliced_time_with_cache": 6642,
+                "support_detect_time": 2875,
+                "support_interface_time": 31,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 2399,
+                "support_tree_generate_time": 27811,
+                "toolpath_time": 219,
+                "wall_time": 6799,
+                "wipe_tower_time": 16
+            },
+            "total_predication": 17895.6796875,
+            "triangle_count": 695968,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 5848,
+        "export_slicedata_time": 0,
+        "export_time": 5850,
+        "import_time": 2105,
+        "load_slicedata_time": 0,
+        "prepare_time": 2171
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab P1S 0.4 nozzle",
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
+    ],
+    "wall_loops": 4
+}

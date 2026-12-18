@@ -1,0 +1,46 @@
+{
+  "connections": [
+    {
+      "name": "tip_natural_extension",
+      "endpoint_a_mm": [
+        -19.0,
+        3.1,
+        7.0
+      ],
+      "endpoint_b_mm": [
+        -18.9,
+        2.0,
+        8.15
+      ],
+      "radius_mm": 0.6,
+      "endpoint_intersection_mm3": [
+        0.36697094258281027,
+        0.3580617493731584
+      ]
+    }
+  ],
+  "local_components": [
+    {
+      "volume": 15.113851895028736,
+      "end_overlap": [
+        0.0,
+        0.3580617493731584
+      ]
+    },
+    {
+      "volume": 6.0744671453672865,
+      "end_overlap": [
+        0.36697094258281027,
+        0.0
+      ]
+    },
+    {
+      "volume": 0.9538394426764114,
+      "end_overlap": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "added_volume_mm3": 2.028677156629783
+}

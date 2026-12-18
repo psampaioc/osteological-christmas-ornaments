@@ -1,0 +1,105 @@
+{
+  "checks": "CRC, settings XML, matching embedded G-code SHA-256, STL and sliced triangle counts, unique names, one femur; these are not physical print validation",
+  "plates": [
+    {
+      "plate": 1,
+      "project": "01_Bandeja_Suportes.3mf",
+      "gcode_sha256": "8fc622238c255007fc4e0add99ed7426202a821f5b7446045bcb8bee0520b7a7",
+      "names": [
+        "sacrum_scaled120_trial.stl",
+        "vertebra_L4_scaled120_trial.stl",
+        "talus_scaled120_trial.stl",
+        "calcaneus_scaled120_trial.stl",
+        "sternum_scaled120_trial.stl"
+      ],
+      "nozzle_mm": [
+        "0.4"
+      ],
+      "layer_mm": "0.12",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "estimated_seconds": 34962.48828125,
+      "estimated_g": 90.20500183105469
+    },
+    {
+      "plate": 2,
+      "project": "02_Bandeja_Suportes.3mf",
+      "gcode_sha256": "4b340cc1d85656b11c809f2f3dcccdcd7d643f4b7fab1496a545208d7e2d092b",
+      "names": [
+        "hip_bone_scaled120_trial.stl",
+        "axis_C2_scaled120_trial.stl",
+        "femur_scaled120_trial.stl",
+        "tibia_scaled120_trial.stl",
+        "fibula_scaled120_trial.stl",
+        "clavicle_scaled120_trial.stl"
+      ],
+      "nozzle_mm": [
+        "0.4"
+      ],
+      "layer_mm": "0.12",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.18",
+      "support_bottom_z_distance": "0.18",
+      "estimated_seconds": 25120.169921875,
+      "estimated_g": 61.00226974487305
+    },
+    {
+      "plate": 3,
+      "project": "03_Bandeja_Suportes.3mf",
+      "gcode_sha256": "dcb54facdc88df5cedbfcf6574f4eeae3b880cf3cc129ef4ac9e5823a05d1f25",
+      "names": [
+        "mandible_scaled120_trial.stl",
+        "vertebra_T6_scaled120_trial.stl",
+        "adult_cranium_scaled120_trial.stl",
+        "patella_scaled120_trial.stl"
+      ],
+      "nozzle_mm": [
+        "0.4"
+      ],
+      "layer_mm": "0.12",
+      "support_type": "normal(auto)",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "estimated_seconds": 29625.232421875,
+      "estimated_g": 93.39131164550781
+    },
+    {
+      "plate": 4,
+      "project": "04_Bandeja_Suportes.3mf",
+      "gcode_sha256": "8f9a4194221cd70d95186f9b22a35eb2084b272910877e71500d5600bb349a84",
+      "names": [
+        "scapula_scaled120_trial.stl",
+        "sphenoid_scaled120_trial.stl",
+        "atlas_C1_scaled120_trial.stl",
+        "rib_1_scaled120_trial.stl"
+      ],
+      "nozzle_mm": [
+        "0.4"
+      ],
+      "layer_mm": "0.12",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "estimated_seconds": 24541.681640625,
+      "estimated_g": 51.30119705200195
+    },
+    {
+      "plate": 5,
+      "project": "05_Cranio_Infantil_Reforcado.3mf",
+      "gcode_sha256": "879813d7e4f3408e062782b802fccb89e966871311d04dc8cab5920a2f5486a5",
+      "names": [
+        "infant_scaled120_minimal_core_clear_trial.stl"
+      ],
+      "nozzle_mm": [
+        "0.4"
+      ],
+      "layer_mm": "0.12",
+      "support_type": "tree(auto)",
+      "support_top_z_distance": "0.24",
+      "support_bottom_z_distance": "0.24",
+      "estimated_seconds": 17953.3046875,
+      "estimated_g": 28.41245460510254
+    }
+  ]
+}

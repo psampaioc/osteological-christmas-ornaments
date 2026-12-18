@@ -1,0 +1,4 @@
+[2026-12-07 14:50:29.813449] [0x00007f3faf7486c0] [error]   [bbs_3mf.cpp:1072 log_errors] Error (not well-formed (invalid token)) while parsing xml file at line 18
+[2026-12-07 14:50:29.813561] [0x00007f3faf7486c0] [error]   [bbs_3mf.cpp:1072 log_errors] Archive does not contain a valid model config
+/workspace/scratch/inward-trials/infant_one_piece_candidate.3mf: Loading of a model file failed.
+run found error, return -6, exit...
